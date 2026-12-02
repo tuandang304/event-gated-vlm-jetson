@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.25)  3 DEC 2026 01:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.25)  3 DEC 2026 01:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2140,24 +2140,24 @@ LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/n' will be
 (Font)              scaled to size 10.95pt on input line 106.
 LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/n' will be
 (Font)              scaled to size 8.0pt on input line 106.
+ [2{/home/tuan/texmf/fonts/enc/dvips/libertine/lbtn_dhi6qf.enc}]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
 (Font)              scaled to size 11.0pt on input line 119.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/it' will be
 (Font)              scaled to size 11.0pt on input line 119.
- [2{/home/tuan/texmf/fonts/enc/dvips/libertine/lbtn_dhi6qf.enc}{/home/tuan/texm
-f/fonts/enc/dvips/libertinust1math/libusMR.enc}]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
 (Font)              scaled to size 10.95pt on input line 122.
- [3{/home/tuan/texmf/fonts/enc/dvips/libertine/lbtn_ki75ao.enc}{/home/tuan/texm
-f/fonts/enc/dvips/libertinust1math/libusMI.enc}{/home/tuan/texmf/fonts/enc/dvip
-s/libertine/lbtn_7grukw.enc}{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/
-libusEX.enc}{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/libusSYM.enc}]
+ [3{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/libusMR.enc}{/home/tuan/t
+exmf/fonts/enc/dvips/libertine/lbtn_ki75ao.enc}{/home/tuan/texmf/fonts/enc/dvip
+s/libertinust1math/libusMI.enc}{/home/tuan/texmf/fonts/enc/dvips/libertine/lbtn
+_7grukw.enc}{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/libusEX.enc}{/ho
+me/tuan/texmf/fonts/enc/dvips/libertinust1math/libusSYM.enc}]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.151 \begin{equation}
-                       [4]
+                       [4] [5]
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
 (Font)              scaled to size 10.0pt on input line 186.
 LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
@@ -2191,7 +2191,6 @@ Underfull \hbox (badness 10000) in paragraph at lines 12--189
 
  []
 
-[5]
 <paper/figs/pareto.pdf, id=166, 282.25133pt x 209.58301pt>
 File: paper/figs/pareto.pdf Graphic file (type pdf)
 <use paper/figs/pareto.pdf>
@@ -2202,31 +2201,31 @@ File: paper/figs/timeline.pdf Graphic file (type pdf)
 <use paper/figs/timeline.pdf>
 Package pdftex.def Info: paper/figs/timeline.pdf  used on input line 202.
 (pdftex.def)             Requested size: 469.75539pt x 268.47638pt.
- [6 <./paper/figs/pareto.pdf>]
+[6 <./paper/figs/pareto.pdf>]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 (Font)              scaled to size 7.0pt on input line 212.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 (Font)              scaled to size 5.0pt on input line 212.
  [7 <./paper/figs/timeline.pdf>]
 (./paper/tab_cost.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 12--234
+Underfull \hbox (badness 10000) in paragraph at lines 12--235
 
  []
 
 (./paper/tab_abl.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 10--244
+Underfull \hbox (badness 10000) in paragraph at lines 10--245
 
  []
 
-[8] [9]
+[8] [9] [10]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10> no
 t available
 (Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried ins
-tead on input line 272.
+tead on input line 273.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
-(Font)              scaled to size 10.0pt on input line 272.
+(Font)              scaled to size 10.0pt on input line 273.
 
-Overfull \hbox (21.38835pt too wide) in paragraph at lines 272--272
+Overfull \hbox (21.38835pt too wide) in paragraph at lines 273--273
 \T1/LinuxLibertineT-TLF/b/n/10 (-20) Supplementary Ma-te-ri-als: \T1/LinuxLiber
 tineT-TLF/m/n/10 (-20) The code re-lease (\T1/LinuxLibertineMonoT-TLF/regular/n
 /10 gate/\T1/LinuxLibertineT-TLF/m/n/10 (-20) , \T1/LinuxLibertineMonoT-TLF/reg
@@ -2237,7 +2236,7 @@ noT-TLF/regular/n/10 scripts/reproduce.py\T1/LinuxLibertineT-TLF/m/n/10 (-20) ,
 n/10 (-20) ,
  []
 
-[10] [11] 
+[11] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (./paper.aux)
  ***********
@@ -2248,23 +2247,23 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: B4BB6FEDF97A2F71B7F5759D9F5B3A52;3105.
  ) 
 Here is how much of TeX's memory you used:
- 39790 strings out of 468994
- 752418 string characters out of 5459060
- 1177347 words of memory out of 5000000
- 67428 multiletter control sequences out of 15000+600000
- 814144 words of font info for 413 fonts, out of 8000000 for 9000
+ 39851 strings out of 468994
+ 753460 string characters out of 5459060
+ 1180892 words of memory out of 5000000
+ 67471 multiletter control sequences out of 15000+600000
+ 815774 words of font info for 425 fonts, out of 8000000 for 9000
  264 hyphenation exceptions out of 8191
- 100i,15n,147p,1866b,909s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 100i,15n,147p,2353b,909s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </home/tuan/texmf/fonts/type1/public/libertinust1math/LibertinusT1Math.pfb></
 home/tuan/texmf/fonts/type1/public/libertine/LinBiolinumT.pfb></home/tuan/texmf
 /fonts/type1/public/libertine/LinLibertineMT.pfb></home/tuan/texmf/fonts/type1/
 public/libertine/LinLibertineT.pfb></home/tuan/texmf/fonts/type1/public/liberti
 ne/LinLibertineTB.pfb></home/tuan/texmf/fonts/type1/public/libertine/LinLiberti
 neTBI.pfb></home/tuan/texmf/fonts/type1/public/libertine/LinLibertineTI.pfb>
-Output written on paper.pdf (11 pages, 1147829 bytes).
+Output written on paper.pdf (11 pages, 1153354 bytes).
 PDF statistics:
- 304 PDF objects out of 1000 (max. 8388607)
- 245 compressed objects within 3 object streams
+ 305 PDF objects out of 1000 (max. 8388607)
+ 246 compressed objects within 3 object streams
  56 named destinations out of 1000 (max. 500000)
  86220 words of extra memory for PDF output out of 89155 (max. 10000000)
 

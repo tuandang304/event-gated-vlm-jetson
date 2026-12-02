@@ -1,0 +1,37 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "events": [
+  {
+   "t_start": 3.0,
+   "t_end": 10.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 18.0,
+   "t_end": 26.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 36.0,
+   "t_end": 43.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 53.0,
+   "t_end": 58.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  }
+ ]
+}

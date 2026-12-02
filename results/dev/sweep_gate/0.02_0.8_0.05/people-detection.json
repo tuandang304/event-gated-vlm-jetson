@@ -1,0 +1,104 @@
+{
+ "video": "people-detection.mp4",
+ "method": "gate",
+ "frames": 298,
+ "wall_s": 5.970613407997007,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 1.8333333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 15.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway with wooden floors and white walls.",
+   "confidence": 0.9,
+   "timestamp": 28.833333333333332
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a room with wooden floors and large windows.",
+   "confidence": 0.9,
+   "timestamp": 31.5
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with wooden flooring and two windows.",
+   "confidence": 0.9,
+   "timestamp": 44.166666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 1.8333333333333333,
+   "latency_s": 2.5887265920027858,
+   "n_images": 1
+  },
+  {
+   "t": 15.5,
+   "latency_s": 2.8438454720017035,
+   "n_images": 1
+  },
+  {
+   "t": 28.833333333333332,
+   "latency_s": 2.8399453120000544,
+   "n_images": 1
+  },
+  {
+   "t": 31.5,
+   "latency_s": 3.0014526399972965,
+   "n_images": 1
+  },
+  {
+   "t": 44.166666666666664,
+   "latency_s": 2.6172735359941726,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 297,
+  "fired": 10,
+  "stage_runs": {
+   "diff": 297,
+   "ssim": 83,
+   "detect": 83
+  },
+  "stage_s": {
+   "diff": 0.05989523194875801,
+   "ssim": 0.17932771199411945,
+   "detect": 2.2932248639845056
+  }
+ }
+}

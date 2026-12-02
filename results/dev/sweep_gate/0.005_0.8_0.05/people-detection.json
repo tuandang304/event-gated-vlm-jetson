@@ -1,0 +1,103 @@
+{
+ "video": "people-detection.mp4",
+ "method": "gate",
+ "frames": 298,
+ "wall_s": 3.990161216002889,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 15.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway with wooden floors and white walls.",
+   "confidence": 0.9,
+   "timestamp": 28.833333333333332
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in an empty room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 31.833333333333332
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with wooden flooring and two windows.",
+   "confidence": 0.9,
+   "timestamp": 44.166666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 2.0,
+   "latency_s": 2.544097599995439,
+   "n_images": 1
+  },
+  {
+   "t": 15.5,
+   "latency_s": 2.8438454720017035,
+   "n_images": 1
+  },
+  {
+   "t": 28.833333333333332,
+   "latency_s": 2.8399453120000544,
+   "n_images": 1
+  },
+  {
+   "t": 31.833333333333332,
+   "latency_s": 2.6902025599993067,
+   "n_images": 1
+  },
+  {
+   "t": 44.166666666666664,
+   "latency_s": 2.6172735359941726,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 297,
+  "fired": 10,
+  "stage_runs": {
+   "diff": 297,
+   "ssim": 123,
+   "detect": 123
+  },
+  "stage_s": {
+   "diff": 0.056350880055106245,
+   "ssim": 0.26654153595882235,
+   "detect": 3.257334432011703
+  }
+ }
+}

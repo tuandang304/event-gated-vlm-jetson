@@ -1,0 +1,86 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 8.232103488000575,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in an office hallway.",
+   "confidence": 0.9,
+   "timestamp": 4.333333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 19.5
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 37.333333333333336
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a window behind them.",
+   "confidence": 0.9,
+   "timestamp": 53.166666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 4.333333333333333,
+   "latency_s": 2.5252524799943785,
+   "n_images": 1
+  },
+  {
+   "t": 19.5,
+   "latency_s": 2.5326274239996565,
+   "n_images": 1
+  },
+  {
+   "t": 37.333333333333336,
+   "latency_s": 3.1323387200027355,
+   "n_images": 1
+  },
+  {
+   "t": 53.166666666666664,
+   "latency_s": 2.575727456001914,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 156,
+  "stage_runs": {
+   "diff": 365
+  },
+  "stage_s": {
+   "diff": 0.07705222404183587
+  }
+ }
+}

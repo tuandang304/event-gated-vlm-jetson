@@ -26,7 +26,7 @@ from eval.stats import f1_diff_ci
 from eval.sweep import pareto, select, sweep
 
 NUM = ["f1", "precision", "recall", "vlm_calls", "call_reduction_pct", "lat_p50_s", "lat_p95_s", "peak_ram_mb",
-       "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates"]
+       "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates", "wall_s"]
 
 
 def duration(videos):
@@ -123,7 +123,7 @@ def main():
         row["f1_identical_across_repeats"] = len({round(x[m]["f1"], 9) for x in per_rep}) == 1
         rows.append(row)
     cols = ["method", "f1", "precision", "recall", "vlm_calls", "call_reduction_pct", "lat_p50_s", "lat_p95_s",
-            "peak_ram_mb", "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates", "f1_identical_across_repeats"]
+            "peak_ram_mb", "wall_s", "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates", "f1_identical_across_repeats"]
     write_table([r for r in rows if not r["method"].startswith("abl")], cols, out / "table_main",
                 f"Test set, {len(per_rep)} repeats, mean ± SD (matched period {per_rep[0]['_pm']:.2f} s)")
     write_table([r for r in rows if r["method"] == "gate" or r["method"].startswith("abl")], cols, out / "table_ablation",

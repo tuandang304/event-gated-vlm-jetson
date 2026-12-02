@@ -86,7 +86,7 @@ def summarize(run_dir, gt_dir, ec, ref_dir=None):
         tp, fp, fn = tp + a, fp + b, fn + c
         calls += len(run["calls"])
         lat += [x["latency_s"] for x in run["calls"]]
-        energy.append(run["power"]["energy_j"])
+        energy.append(run["power"]["mean_power_w"] * run["wall_s"])  # mean tegrastats power x loop wall time (sample count x interval undercounts ~3%)
         ram.append(run["power"]["peak_ram_mb"])
         wall += run["wall_s"]
         if ref_dir:

@@ -1,0 +1,85 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 11.823859391995938,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 9.166666666666666
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people standing in a hallway, one wearing a white dress and the other wearing a black shirt with a patterned vest.",
+   "confidence": 0.9,
+   "timestamp": 22.333333333333332
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing in a room, two of them are facing the camera and one is facing away.",
+   "confidence": 1.0,
+   "timestamp": 39.166666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 55.666666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.166666666666666,
+   "latency_s": 2.3796901759997127,
+   "n_images": 1
+  },
+  {
+   "t": 22.333333333333332,
+   "latency_s": 3.188658592000138,
+   "n_images": 1
+  },
+  {
+   "t": 39.166666666666664,
+   "latency_s": 3.058307904000685,
+   "n_images": 1
+  },
+  {
+   "t": 55.666666666666664,
+   "latency_s": 2.543316032002622,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 126,
+  "stage_runs": {
+   "diff": 365
+  },
+  "stage_s": {
+   "diff": 0.08503612796630478
+  }
+ }
+}

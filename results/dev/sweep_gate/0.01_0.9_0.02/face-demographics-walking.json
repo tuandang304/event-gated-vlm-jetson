@@ -1,0 +1,133 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 4.387038464003126,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a hallway with a blue shirt and glasses.",
+   "confidence": 0.9,
+   "timestamp": 4.666666666666667
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 9.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the camera in an office setting.",
+   "confidence": 0.9,
+   "timestamp": 20.166666666666668
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking down a hallway.",
+   "confidence": 0.9,
+   "timestamp": 25.166666666666668
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing in a hallway, two of them facing the camera and one looking away.",
+   "confidence": 0.9,
+   "timestamp": 37.666666666666664
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway with another person following closely behind.",
+   "confidence": 0.9,
+   "timestamp": 42.333333333333336
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 53.666666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 4.666666666666667,
+   "latency_s": 2.7345939519946114,
+   "n_images": 1
+  },
+  {
+   "t": 9.5,
+   "latency_s": 2.399792735996016,
+   "n_images": 1
+  },
+  {
+   "t": 20.166666666666668,
+   "latency_s": 2.6865388799997163,
+   "n_images": 1
+  },
+  {
+   "t": 25.166666666666668,
+   "latency_s": 2.553660127996409,
+   "n_images": 1
+  },
+  {
+   "t": 37.666666666666664,
+   "latency_s": 3.0836938560023555,
+   "n_images": 1
+  },
+  {
+   "t": 42.333333333333336,
+   "latency_s": 2.773451136003132,
+   "n_images": 1
+  },
+  {
+   "t": 53.666666666666664,
+   "latency_s": 2.641074111998023,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 365,
+   "ssim": 126,
+   "detect": 126
+  },
+  "stage_s": {
+   "diff": 0.07101785602571908,
+   "ssim": 0.27243187208659947,
+   "detect": 3.5325346879762947
+  }
+ }
+}

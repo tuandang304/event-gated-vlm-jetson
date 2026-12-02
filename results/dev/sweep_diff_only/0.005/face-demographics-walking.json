@@ -1,0 +1,85 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 8.252400319994194,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing glasses is standing in a room with a white wall and a window.",
+   "confidence": 0.9,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person is walking in a hallway",
+   "confidence": 0.9,
+   "timestamp": 20.5
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing in a hallway, two of them facing the camera and one looking away.",
+   "confidence": 0.9,
+   "timestamp": 37.666666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 54.333333333333336
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "latency_s": 2.710583455998858,
+   "n_images": 1
+  },
+  {
+   "t": 20.5,
+   "latency_s": 2.532200607995037,
+   "n_images": 1
+  },
+  {
+   "t": 37.666666666666664,
+   "latency_s": 3.0836938560023555,
+   "n_images": 1
+  },
+  {
+   "t": 54.333333333333336,
+   "latency_s": 2.397321408003336,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 147,
+  "stage_runs": {
+   "diff": 365
+  },
+  "stage_s": {
+   "diff": 0.07512348799355095
+  }
+ }
+}

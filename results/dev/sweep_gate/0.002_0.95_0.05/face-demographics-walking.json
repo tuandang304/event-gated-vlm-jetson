@@ -1,0 +1,130 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 5.236040703995968,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a window to their left.",
+   "confidence": 0.9,
+   "timestamp": 3.5
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 9.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 25.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 37.166666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 42.666666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a window behind them.",
+   "confidence": 0.9,
+   "timestamp": 53.333333333333336
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.5,
+   "latency_s": 2.7390958719988703,
+   "n_images": 1
+  },
+  {
+   "t": 9.5,
+   "latency_s": 2.399792735996016,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.5437378880014876,
+   "n_images": 1
+  },
+  {
+   "t": 25.5,
+   "latency_s": 2.4917905920010526,
+   "n_images": 1
+  },
+  {
+   "t": 37.166666666666664,
+   "latency_s": 2.5572083520019078,
+   "n_images": 1
+  },
+  {
+   "t": 42.666666666666664,
+   "latency_s": 2.43529775999923,
+   "n_images": 1
+  },
+  {
+   "t": 53.333333333333336,
+   "latency_s": 2.594015072005277,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 15,
+  "stage_runs": {
+   "diff": 365,
+   "ssim": 156,
+   "detect": 156
+  },
+  "stage_s": {
+   "diff": 0.07295897605945356,
+   "ssim": 0.34033849601837574,
+   "detect": 4.3142806719843065
+  }
+ }
+}

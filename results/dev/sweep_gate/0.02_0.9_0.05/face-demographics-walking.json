@@ -1,0 +1,117 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 3.4758296639993205,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 9.333333333333334
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person in a white dress standing in a room, next to a person wearing a vest and a black shirt.",
+   "confidence": 0.9,
+   "timestamp": 20.833333333333332
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 25.5
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 42.666666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 54.666666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.333333333333334,
+   "latency_s": 2.4988826560002053,
+   "n_images": 1
+  },
+  {
+   "t": 20.833333333333332,
+   "latency_s": 3.1600760000001173,
+   "n_images": 1
+  },
+  {
+   "t": 25.5,
+   "latency_s": 2.4917905920010526,
+   "n_images": 1
+  },
+  {
+   "t": 38.0,
+   "latency_s": 2.7401281600032235,
+   "n_images": 1
+  },
+  {
+   "t": 42.666666666666664,
+   "latency_s": 2.43529775999923,
+   "n_images": 1
+  },
+  {
+   "t": 54.666666666666664,
+   "latency_s": 2.471117408000282,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 13,
+  "stage_runs": {
+   "diff": 365,
+   "ssim": 95,
+   "detect": 95
+  },
+  "stage_s": {
+   "diff": 0.06831903995771427,
+   "ssim": 0.20467027199629229,
+   "detect": 2.704482303990517
+  }
+ }
+}

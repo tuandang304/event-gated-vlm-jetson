@@ -1,0 +1,37 @@
+{
+ "video": "people-detection.mp4",
+ "events": [
+  {
+   "t_start": 2.0,
+   "t_end": 7.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 15.0,
+   "t_end": 21.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 29.0,
+   "t_end": 35.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 44.0,
+   "t_end": 47.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  }
+ ]
+}

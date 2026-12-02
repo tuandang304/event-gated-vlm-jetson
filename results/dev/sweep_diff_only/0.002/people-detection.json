@@ -1,0 +1,78 @@
+{
+ "video": "people-detection.mp4",
+ "method": "gate",
+ "frames": 298,
+ "wall_s": 9.700518591998843,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a wooden floor and two windows.",
+   "confidence": 1.0,
+   "timestamp": 1.5
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a wooden floor and two windows.",
+   "confidence": 1.0,
+   "timestamp": 14.833333333333334
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 28.166666666666668
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 43.5
+  }
+ ],
+ "calls": [
+  {
+   "t": 1.5,
+   "latency_s": 2.1048776320021716,
+   "n_images": 1
+  },
+  {
+   "t": 14.833333333333334,
+   "latency_s": 2.115562752005644,
+   "n_images": 1
+  },
+  {
+   "t": 28.166666666666668,
+   "latency_s": 2.3923223680030787,
+   "n_images": 1
+  },
+  {
+   "t": 43.5,
+   "latency_s": 2.499500095997064,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 297,
+  "fired": 132,
+  "stage_runs": {
+   "diff": 297
+  },
+  "stage_s": {
+   "diff": 0.07314640000549844
+  }
+ }
+}

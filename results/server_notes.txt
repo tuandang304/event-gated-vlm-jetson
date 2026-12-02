@@ -1,0 +1,6 @@
+llama-server memory notes (Jetson Orin Nano 8 GB)
+1) Kernel log (journalctl -k) at the first protocol attempt, default prompt cache (--cache-ram 8192 MiB):
+   "Out of memory: Killed process 21364 (llama-server) total-vm:78732784kB, anon-rss:6431516kB, file-rss:278524kB"
+2) After restarting with --cache-ram 0 (reported runs): resident size of llama-server read with `ps -o rss=`:
+   4391xxx kB at start, 4394352 kB and 4395660 kB during the dev phase, 4449956 kB after the whole protocol run.
+Idle power (server resident, nothing running): idle_tegrastats.log, 300 samples at 200 ms, mean VDD_IN 4.566 W.

@@ -1,0 +1,24 @@
+{
+ "video": "people-detection.mp4",
+ "method": "gate",
+ "frames": 298,
+ "wall_s": 0.3843258560009417,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 297,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 297
+  },
+  "stage_s": {
+   "diff": 0.04396723195532104
+  }
+ }
+}

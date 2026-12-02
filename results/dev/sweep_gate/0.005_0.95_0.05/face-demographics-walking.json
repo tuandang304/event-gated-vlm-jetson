@@ -1,0 +1,132 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "gate",
+ "frames": 366,
+ "wall_s": 4.947311071999138,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 4.166666666666667
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 9.5
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 25.5
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 37.333333333333336
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 42.666666666666664
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 53.666666666666664
+  }
+ ],
+ "calls": [
+  {
+   "t": 4.166666666666667,
+   "latency_s": 2.670270079994225,
+   "n_images": 1
+  },
+  {
+   "t": 9.5,
+   "latency_s": 2.399792735996016,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.5437378880014876,
+   "n_images": 1
+  },
+  {
+   "t": 25.5,
+   "latency_s": 2.4917905920010526,
+   "n_images": 1
+  },
+  {
+   "t": 37.333333333333336,
+   "latency_s": 3.1323387200027355,
+   "n_images": 1
+  },
+  {
+   "t": 42.666666666666664,
+   "latency_s": 2.43529775999923,
+   "n_images": 1
+  },
+  {
+   "t": 53.666666666666664,
+   "latency_s": 2.641074111998023,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 365,
+  "fired": 17,
+  "stage_runs": {
+   "diff": 365,
+   "ssim": 147,
+   "detect": 147
+  },
+  "stage_s": {
+   "diff": 0.07318591999501223,
+   "ssim": 0.31816854402131867,
+   "detect": 4.053597536003508
+  }
+ }
+}
