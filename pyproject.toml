@@ -1,0 +1,13 @@
+[project]
+name = "event-gated-vlm"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python-headless", "pyyaml", "matplotlib"]
+
+[project.optional-dependencies]
+# YOLO-nano + ByteTrack; weights must be copied to the device beforehand (offline).
+yolo = ["ultralytics"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["gate", "vlm", "eval", "data"]

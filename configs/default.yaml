@@ -1,0 +1,61 @@
+# Every gate threshold lives here (sweeps/ablations override these via dotted keys).
+video:
+  gate_fps: 5            # frames/s fed to the gate (video is subsampled)
+  gate_width: 320        # gate works on frames resized to this width
+
+gate:
+  stages: {diff: true, ssim: true, detect: true}   # ablation switches
+  diff:                  # stage 1: frame differencing
+    pixel_threshold: 25  # |gray_t - gray_{t-1}| above this = changed pixel
+    min_changed_frac: 0.01   # fire if changed fraction >= this
+  ssim:                  # stage 2: SSIM vs previous gate frame
+    grid: 8              # SSIM pooled over grid x grid cells; the worst cell is used (1 = global mean)
+    threshold: 0.90      # fire if (worst-cell) SSIM < this
+  detect:                # stage 3: YOLO-nano + ByteTrack
+    backend: ultralytics # ultralytics | motion_proxy (NO weights needed; smoke tests only)
+    weights: models/yolov8n.pt
+    tracker: bytetrack.yaml
+    conf: 0.30
+    imgsz: 320
+    classes: null        # COCO ids to keep, null = all (e.g. [0, 2, 7])
+    min_hits: 2          # track must be seen this many times to count as "new"
+    min_motion: 0.02     # fire if a known track moved > this fraction of frame width
+
+scoring:                 # event score of a fired frame = weighted sum of stage evidence
+  w_diff: 1.0            # min(changed_frac / (4*min_changed_frac), 1)
+  w_ssim: 1.0            # 1 - ssim
+  w_detect: 1.0          # new tracks + moved tracks
+  event_gap_s: 1.5       # an event closes after this long without a fired frame
+  max_event_s: 10.0      # force-close long events
+  keyframes_per_event: 1 # top-k frames by score, >= min_keyframe_gap_s apart
+  min_keyframe_gap_s: 0.5
+  min_event_score: 0.0   # drop events whose peak score is below this
+
+vlm:
+  backend: mock          # mock | llamacpp | ollama   (all local HTTP; no cloud)
+  url: http://127.0.0.1:8080   # llama-server; ollama default is http://127.0.0.1:11434
+  model: qwen2-vl-2b     # ollama model tag (llamacpp ignores it)
+  max_tokens: 200
+  temperature: 0.0
+  timeout_s: 60
+  image_width: 448       # keyframes are downscaled to this before sending
+  jpeg_quality: 85
+  mock_latency_s: 0.0    # mock only: simulated latency
+  prompt: >
+    You are a surveillance event describer. Look at the image(s) and reply with ONE JSON
+    object only, keys: "objects" (list of strings), "action" (short verb phrase, or "none"
+    if nothing is happening), "description" (one sentence), "confidence" (0..1).
+
+eval:
+  tolerance_s: 1.0       # pred matches GT if t in [t_start - tol, t_end + tol]
+  merge_gap_s: 2.0       # consecutive positive records closer than this = one predicted event
+  min_confidence: 0.3    # records below this are "no event"
+  no_event_actions: [none, nothing, idle, "no action"]
+  reference_period_s: 1.0    # call reduction is relative to this periodic baseline
+  periods_s: [1, 2, 5]
+  power: true            # run tegrastats (skipped with a warning if not installed)
+  tegrastats_interval_ms: 200
+
+sweep:                   # cartesian grid; written to CSV, Pareto-plotted
+  gate.diff.min_changed_frac: [0.002, 0.005, 0.01, 0.02, 0.05]
+  gate.ssim.threshold: [0.80, 0.90, 0.95, 0.98]
