@@ -34,7 +34,7 @@ scoring:                 # event score of a fired frame = weighted sum of stage 
 vlm:
   backend: mock          # mock | llamacpp | ollama   (all local HTTP; no cloud)
   url: http://127.0.0.1:8080   # llama-server; ollama default is http://127.0.0.1:11434
-  model: qwen2-vl-2b     # ollama model tag (llamacpp ignores it)
+  model: qwen2.5-vl-3b   # ollama tag (llamacpp ignores it)
   max_tokens: 200
   temperature: 0.0
   timeout_s: 60
@@ -42,9 +42,9 @@ vlm:
   jpeg_quality: 85
   mock_latency_s: 0.0    # mock only: simulated latency
   prompt: >
-    You are a surveillance event describer. Look at the image(s) and reply with ONE JSON
-    object only, keys: "objects" (list of strings), "action" (short verb phrase, or "none"
-    if nothing is happening), "description" (one sentence), "confidence" (0..1).
+    Describe what is happening in this surveillance image as JSON with keys: "objects" (list of
+    visible moving things, e.g. person, car), "action" (e.g. "walking"; use "none" if nothing is
+    moving or no people/vehicles are visible), "description" (one short sentence), "confidence" (0 to 1).
 
 eval:
   tolerance_s: 1.0       # pred matches GT if t in [t_start - tol, t_end + tol]

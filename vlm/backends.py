@@ -25,6 +25,11 @@ class Backend:
         raise NotImplementedError
 
 
+SCHEMA = {"type": "object", "required": ["objects", "action", "description", "confidence"], "properties": {
+    "objects": {"type": "array", "maxItems": 5, "items": {"type": "string"}}, "action": {"type": "string", "maxLength": 30},
+    "description": {"type": "string", "maxLength": 160}, "confidence": {"type": "number"}}}
+
+
 class LlamaCpp(Backend):
     """llama.cpp `llama-server -m model.gguf --mmproj mmproj.gguf` (OpenAI-compatible route)."""
 
@@ -33,7 +38,10 @@ class LlamaCpp(Backend):
                    for j in jpegs] + [{"type": "text", "text": prompt}]
         r = _post(self.c["url"] + "/v1/chat/completions",
                   {"messages": [{"role": "user", "content": content}], "max_tokens": self.c["max_tokens"],
-                   "temperature": self.c["temperature"]}, self.c["timeout_s"])
+                   "temperature": self.c["temperature"],
+                   # grammar-constrained decoding: small VLMs otherwise ignore the JSON instruction
+                   "response_format": {"type": "json_schema", "json_schema": {"name": "event", "schema": SCHEMA}}},
+                  self.c["timeout_s"])
         return r["choices"][0]["message"]["content"]
 
 
