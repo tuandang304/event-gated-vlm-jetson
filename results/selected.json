@@ -1,0 +1,10 @@
+{
+ "gate": {
+  "gate.diff.min_changed_frac": 0.02,
+  "gate.ssim.threshold": 0.8,
+  "gate.detect.min_motion": 0.02
+ },
+ "diff_only": {
+  "gate.diff.min_changed_frac": 0.05
+ }
+}

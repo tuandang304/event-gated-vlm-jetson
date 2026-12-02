@@ -1,0 +1,82 @@
+%Tech Science Press
+
+%=================================================================
+\documentclass[journal,article,submit,moreauthors,pdftex]{Definitions/tsp} 
+\input{Definitions/package}
+\include{Definitions/unicode}
+
+%----------
+% journal
+%----------
+% % Choose between the following TSP journals:
+%biocell, chd, cju, cl, cmc, cmes, csse, dedt, ecn, ee, fdmp, fhmt, iasc, icces, ijimh, jai, jbd, jbic, jcs, jihpp, jimh, jiot, jnm, jpa, jpm, jqc, jrm, oncologie, or, phyton, rig, sdhm, zkg.
+%--------------
+% article type
+%--------------
+% The default manuscript type is article; alternative options include:
+%abstract, analysis, article, biographicalitem, casereport, commentary, communication, correction, editorial, guideline, howidoiit, introduction, letter, legends, minireview, openforum, perspective, proceedings, protocol, retraction, review, shortcommunication, technicalreport, theory, tutorial, viewpoint
+
+%---------------
+% submit status
+%---------------
+%Upon acceptance, the Editorial Office will switch the class option from "submit" to "accept". This change applies only to the front page, headings, and copyright information, and will remove line numbering. Journal information and pagination will be assigned by the Editorial Office.
+
+%------------------
+% moreauthors
+%------------------
+% If there is only one author the class option oneauthor should be used. Otherwise use the class option moreauthors.
+
+%---------
+% pdftex
+%---------
+% The option "pdftex" should be used only with pdfLaTeX. For compilation with LaTeX + dvi2pdf (e.g., when using EPS figures) or XeLaTeX, this option must be removed.
+
+%=================================================================
+% Internal commands: Article information and pagination will be assigned by the Editorial Office
+\continuouspages{}
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{0}
+\issuenum{0}
+\elocationid{0}
+\articlenumber{0}
+\pubyear{2026}
+\doiyear{2026}
+\copyrightyear{2026}
+\datereceived{Day Month Year}
+\dateaccepted{Day Month Year}
+\dateonlinefirst{}
+\datepublished{Day Month Year}
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{}  % For corrected papers: "Retracted: XXX" date in the original paper.
+
+%=================================================================
+% Please add packages and commands here. The following packages are loaded in the class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, lineno, float, amsmath, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, soul, multirow, microtype, tikz, refcount, totcount, attrib, amsthm, upgreek, array, tabularx, pbox, ragged2e, tocloft, adjustbox, enotez, subfig
+%\usepackage{combelow}
+\usepackage[T1]{fontenc}
+
+%=================================================================
+%% Please use the following mathematics environments: Theorem, Lemma, Corollary, Proposition, Characterization, Property, Problem, Example, ExamplesandDefinitions, Hypothesis, Remark, Definition, Notation, Assumption
+%% For proofs, please use the proof environment (the amsthm package is loaded by the TSP class).
+%\begin{Theorem}
+%\end{Theorem}
+%\begin{proof}
+%\end{proof}
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\input{paper/numbers}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+\Title{Event-Gated Invocation of a Small Vision-Language Model on a Jetson Orin Nano: A Measured Comparison with Periodic Inference}
+\Author{Author Name\textsuperscript{1,*}}
+\AuthorNames{Author Name}
+\address{\textsuperscript{1}Affiliation (Department, University/Institute), City, Country}
+\corres{Corresponding Author: Author Name. Email: author@institute.xxx}
+\abstract{%%ABSTRACT%%}
+\keyword{vision-language models; edge computing; event-driven inference; video surveillance; keyframe selection; Jetson Orin Nano; energy efficiency}
+
+\begin{document}

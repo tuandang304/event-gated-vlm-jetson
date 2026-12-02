@@ -1,0 +1,667 @@
+{
+ "video": "people-detection.mp4",
+ "method": "periodic:1",
+ "frames": 596,
+ "wall_s": 115.47832617600216,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and two windows.",
+   "confidence": 0.9,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway with wooden floors and large windows.",
+   "confidence": 0.9,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway with wooden flooring and two windows on the wall.",
+   "confidence": 0.9,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in an empty room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with a wooden floor.",
+   "confidence": 0.9,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a room with wooden floors and white walls.",
+   "confidence": 0.9,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the door, while another person is standing near the door.",
+   "confidence": 0.9,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in an empty room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "running",
+   "description": "A person is running across a room with wooden flooring and two windows in the background.",
+   "confidence": 0.9,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 49.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.0758348800009117,
+   "n_images": 1
+  },
+  {
+   "t": 1.0,
+   "latency_s": 2.08589158399991,
+   "n_images": 1
+  },
+  {
+   "t": 2.0,
+   "latency_s": 2.5011371200016583,
+   "n_images": 1
+  },
+  {
+   "t": 3.0,
+   "latency_s": 2.6131136959957075,
+   "n_images": 1
+  },
+  {
+   "t": 4.0,
+   "latency_s": 2.504845823998039,
+   "n_images": 1
+  },
+  {
+   "t": 5.0,
+   "latency_s": 2.5022859840028104,
+   "n_images": 1
+  },
+  {
+   "t": 6.0,
+   "latency_s": 2.5002048000023933,
+   "n_images": 1
+  },
+  {
+   "t": 7.0,
+   "latency_s": 2.0880512639996596,
+   "n_images": 1
+  },
+  {
+   "t": 8.0,
+   "latency_s": 2.084299488000397,
+   "n_images": 1
+  },
+  {
+   "t": 9.0,
+   "latency_s": 2.0832801920041675,
+   "n_images": 1
+  },
+  {
+   "t": 10.0,
+   "latency_s": 2.0849368639974273,
+   "n_images": 1
+  },
+  {
+   "t": 11.0,
+   "latency_s": 2.0793223039945588,
+   "n_images": 1
+  },
+  {
+   "t": 12.0,
+   "latency_s": 2.088099743996281,
+   "n_images": 1
+  },
+  {
+   "t": 13.0,
+   "latency_s": 2.0878627839992987,
+   "n_images": 1
+  },
+  {
+   "t": 14.0,
+   "latency_s": 2.089355775999138,
+   "n_images": 1
+  },
+  {
+   "t": 15.0,
+   "latency_s": 2.391251007997198,
+   "n_images": 1
+  },
+  {
+   "t": 16.0,
+   "latency_s": 2.763997856003698,
+   "n_images": 1
+  },
+  {
+   "t": 17.0,
+   "latency_s": 2.8890545920003206,
+   "n_images": 1
+  },
+  {
+   "t": 18.0,
+   "latency_s": 2.690922399997362,
+   "n_images": 1
+  },
+  {
+   "t": 19.0,
+   "latency_s": 2.5447245440009283,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.393212160000985,
+   "n_images": 1
+  },
+  {
+   "t": 21.0,
+   "latency_s": 2.087817631996586,
+   "n_images": 1
+  },
+  {
+   "t": 22.0,
+   "latency_s": 2.0822143359982874,
+   "n_images": 1
+  },
+  {
+   "t": 23.0,
+   "latency_s": 2.093159359996207,
+   "n_images": 1
+  },
+  {
+   "t": 24.0,
+   "latency_s": 2.0878046399957384,
+   "n_images": 1
+  },
+  {
+   "t": 25.0,
+   "latency_s": 2.08906339200621,
+   "n_images": 1
+  },
+  {
+   "t": 26.0,
+   "latency_s": 2.086276319998433,
+   "n_images": 1
+  },
+  {
+   "t": 27.0,
+   "latency_s": 2.090137663995847,
+   "n_images": 1
+  },
+  {
+   "t": 28.0,
+   "latency_s": 2.0876439999992726,
+   "n_images": 1
+  },
+  {
+   "t": 29.0,
+   "latency_s": 2.544029536002199,
+   "n_images": 1
+  },
+  {
+   "t": 30.0,
+   "latency_s": 2.6829341759948875,
+   "n_images": 1
+  },
+  {
+   "t": 31.0,
+   "latency_s": 2.9252468480044627,
+   "n_images": 1
+  },
+  {
+   "t": 32.0,
+   "latency_s": 2.8912807359956787,
+   "n_images": 1
+  },
+  {
+   "t": 33.0,
+   "latency_s": 2.694980095999199,
+   "n_images": 1
+  },
+  {
+   "t": 34.0,
+   "latency_s": 2.394046976005484,
+   "n_images": 1
+  },
+  {
+   "t": 35.0,
+   "latency_s": 2.084203359998355,
+   "n_images": 1
+  },
+  {
+   "t": 36.0,
+   "latency_s": 2.100785663998977,
+   "n_images": 1
+  },
+  {
+   "t": 37.0,
+   "latency_s": 2.0851419200043892,
+   "n_images": 1
+  },
+  {
+   "t": 38.0,
+   "latency_s": 2.084969887997431,
+   "n_images": 1
+  },
+  {
+   "t": 39.0,
+   "latency_s": 2.0872373759993934,
+   "n_images": 1
+  },
+  {
+   "t": 40.0,
+   "latency_s": 2.0851488640037132,
+   "n_images": 1
+  },
+  {
+   "t": 41.0,
+   "latency_s": 2.0863817279969226,
+   "n_images": 1
+  },
+  {
+   "t": 42.0,
+   "latency_s": 2.0915123200029484,
+   "n_images": 1
+  },
+  {
+   "t": 43.0,
+   "latency_s": 2.086448128000484,
+   "n_images": 1
+  },
+  {
+   "t": 44.0,
+   "latency_s": 2.7231525759998476,
+   "n_images": 1
+  },
+  {
+   "t": 45.0,
+   "latency_s": 2.508404927997617,
+   "n_images": 1
+  },
+  {
+   "t": 46.0,
+   "latency_s": 2.5003923199983547,
+   "n_images": 1
+  },
+  {
+   "t": 47.0,
+   "latency_s": 2.0809874560000026,
+   "n_images": 1
+  },
+  {
+   "t": 48.0,
+   "latency_s": 2.0928397759998916,
+   "n_images": 1
+  },
+  {
+   "t": 49.0,
+   "latency_s": 2.086236287999782,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": null
+}

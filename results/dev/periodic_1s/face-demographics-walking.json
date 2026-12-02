@@ -1,0 +1,823 @@
+{
+ "video": "face-demographics-walking.mp4",
+ "method": "periodic:1",
+ "frames": 732,
+ "wall_s": 146.15714812799706,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway.",
+   "confidence": 0.9,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an office space.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a blue shirt and glasses.",
+   "confidence": 1.0,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with white walls and a door in the background.",
+   "confidence": 1.0,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a blue shirt on.",
+   "confidence": 1.0,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing glasses is standing in a room with a white wall and a window.",
+   "confidence": 0.9,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a light fixture.",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office hallway with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.9,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person in a white dress stands in a hallway, while another person in a black shirt and jeans stands nearby.",
+   "confidence": 0.9,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people standing in a hallway, one wearing a white dress and the other wearing a black shirt with a vest.",
+   "confidence": 0.9,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking down a hallway.",
+   "confidence": 0.9,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people standing side by side in a hallway.",
+   "confidence": 1.0,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a room, one wearing a white shirt with a floral pattern and the other wearing a dark shirt with a badge or emblem on the left side.",
+   "confidence": 0.9,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty hallway with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.8,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.9,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person is walking in a hallway",
+   "confidence": 0.9,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing in a room, two of them are facing the camera and one is facing away.",
+   "confidence": 0.9,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing in a room, two on either side of a man in the center.",
+   "confidence": 1.0,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people are standing in a hallway, facing the camera.",
+   "confidence": 1.0,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a room with a white wall and a glass door in the background.",
+   "confidence": 0.9,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway.",
+   "confidence": 0.9,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office hallway with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office hallway with a large window on the right side.",
+   "confidence": 1.0,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with a window and a light fixture.",
+   "confidence": 1.0,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 49.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a large window and a door.",
+   "confidence": 1.0,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office hallway with a large window on the right side.",
+   "confidence": 1.0,
+   "timestamp": 51.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room, facing the camera.",
+   "confidence": 0.9,
+   "timestamp": 53.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in an office building.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 57.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office space with a window and a light fixture.",
+   "confidence": 1.0,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office hallway with a window and a door.",
+   "confidence": 1.0,
+   "timestamp": 60.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.629573408004944,
+   "n_images": 1
+  },
+  {
+   "t": 1.0,
+   "latency_s": 2.09399494399986,
+   "n_images": 1
+  },
+  {
+   "t": 2.0,
+   "latency_s": 2.0943059519995586,
+   "n_images": 1
+  },
+  {
+   "t": 3.0,
+   "latency_s": 2.3988535680036875,
+   "n_images": 1
+  },
+  {
+   "t": 4.0,
+   "latency_s": 2.3920958079979755,
+   "n_images": 1
+  },
+  {
+   "t": 5.0,
+   "latency_s": 2.4369159679990844,
+   "n_images": 1
+  },
+  {
+   "t": 6.0,
+   "latency_s": 2.552694944002724,
+   "n_images": 1
+  },
+  {
+   "t": 7.0,
+   "latency_s": 2.744342112004233,
+   "n_images": 1
+  },
+  {
+   "t": 8.0,
+   "latency_s": 2.587407359998906,
+   "n_images": 1
+  },
+  {
+   "t": 9.0,
+   "latency_s": 2.727891520000412,
+   "n_images": 1
+  },
+  {
+   "t": 10.0,
+   "latency_s": 2.1230687359930016,
+   "n_images": 1
+  },
+  {
+   "t": 11.0,
+   "latency_s": 2.131549247998919,
+   "n_images": 1
+  },
+  {
+   "t": 12.0,
+   "latency_s": 2.0859319679948385,
+   "n_images": 1
+  },
+  {
+   "t": 13.0,
+   "latency_s": 2.0845860479967087,
+   "n_images": 1
+  },
+  {
+   "t": 14.0,
+   "latency_s": 2.123728224003571,
+   "n_images": 1
+  },
+  {
+   "t": 15.0,
+   "latency_s": 2.0919233599997824,
+   "n_images": 1
+  },
+  {
+   "t": 16.0,
+   "latency_s": 2.1347984640015056,
+   "n_images": 1
+  },
+  {
+   "t": 17.0,
+   "latency_s": 2.167035455997393,
+   "n_images": 1
+  },
+  {
+   "t": 18.0,
+   "latency_s": 2.3920481919994927,
+   "n_images": 1
+  },
+  {
+   "t": 19.0,
+   "latency_s": 2.3959667199960677,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.5386493439946207,
+   "n_images": 1
+  },
+  {
+   "t": 21.0,
+   "latency_s": 3.099068128001818,
+   "n_images": 1
+  },
+  {
+   "t": 22.0,
+   "latency_s": 3.1023106560023734,
+   "n_images": 1
+  },
+  {
+   "t": 23.0,
+   "latency_s": 2.5381425919986214,
+   "n_images": 1
+  },
+  {
+   "t": 24.0,
+   "latency_s": 2.609914207998372,
+   "n_images": 1
+  },
+  {
+   "t": 25.0,
+   "latency_s": 3.500766144003137,
+   "n_images": 1
+  },
+  {
+   "t": 26.0,
+   "latency_s": 2.093869792006444,
+   "n_images": 1
+  },
+  {
+   "t": 27.0,
+   "latency_s": 2.1724900799963507,
+   "n_images": 1
+  },
+  {
+   "t": 28.0,
+   "latency_s": 2.1696742400017683,
+   "n_images": 1
+  },
+  {
+   "t": 29.0,
+   "latency_s": 2.1557856319996063,
+   "n_images": 1
+  },
+  {
+   "t": 30.0,
+   "latency_s": 2.081760352004494,
+   "n_images": 1
+  },
+  {
+   "t": 31.0,
+   "latency_s": 2.160888992002583,
+   "n_images": 1
+  },
+  {
+   "t": 32.0,
+   "latency_s": 2.0817883839990827,
+   "n_images": 1
+  },
+  {
+   "t": 33.0,
+   "latency_s": 2.1512243199977092,
+   "n_images": 1
+  },
+  {
+   "t": 34.0,
+   "latency_s": 2.125394912000047,
+   "n_images": 1
+  },
+  {
+   "t": 35.0,
+   "latency_s": 2.395709087999421,
+   "n_images": 1
+  },
+  {
+   "t": 36.0,
+   "latency_s": 2.389106015994912,
+   "n_images": 1
+  },
+  {
+   "t": 37.0,
+   "latency_s": 2.5491674880031496,
+   "n_images": 1
+  },
+  {
+   "t": 38.0,
+   "latency_s": 2.6987337919999845,
+   "n_images": 1
+  },
+  {
+   "t": 39.0,
+   "latency_s": 3.146116992000316,
+   "n_images": 1
+  },
+  {
+   "t": 40.0,
+   "latency_s": 3.0013858880047337,
+   "n_images": 1
+  },
+  {
+   "t": 41.0,
+   "latency_s": 2.775029855998582,
+   "n_images": 1
+  },
+  {
+   "t": 42.0,
+   "latency_s": 2.964012639997236,
+   "n_images": 1
+  },
+  {
+   "t": 43.0,
+   "latency_s": 2.395396416002768,
+   "n_images": 1
+  },
+  {
+   "t": 44.0,
+   "latency_s": 2.1341499199988903,
+   "n_images": 1
+  },
+  {
+   "t": 45.0,
+   "latency_s": 2.0993030719982926,
+   "n_images": 1
+  },
+  {
+   "t": 46.0,
+   "latency_s": 2.2095088320056675,
+   "n_images": 1
+  },
+  {
+   "t": 47.0,
+   "latency_s": 2.13345097599813,
+   "n_images": 1
+  },
+  {
+   "t": 48.0,
+   "latency_s": 2.169194016001711,
+   "n_images": 1
+  },
+  {
+   "t": 49.0,
+   "latency_s": 2.11549580800056,
+   "n_images": 1
+  },
+  {
+   "t": 50.0,
+   "latency_s": 2.156734624004457,
+   "n_images": 1
+  },
+  {
+   "t": 51.0,
+   "latency_s": 2.192871520004701,
+   "n_images": 1
+  },
+  {
+   "t": 52.0,
+   "latency_s": 2.119252479998977,
+   "n_images": 1
+  },
+  {
+   "t": 53.0,
+   "latency_s": 2.5355036159962765,
+   "n_images": 1
+  },
+  {
+   "t": 54.0,
+   "latency_s": 2.386887968001247,
+   "n_images": 1
+  },
+  {
+   "t": 55.0,
+   "latency_s": 2.537559295997198,
+   "n_images": 1
+  },
+  {
+   "t": 56.0,
+   "latency_s": 2.3874237120035104,
+   "n_images": 1
+  },
+  {
+   "t": 57.0,
+   "latency_s": 2.390015872006188,
+   "n_images": 1
+  },
+  {
+   "t": 58.0,
+   "latency_s": 2.121251807999215,
+   "n_images": 1
+  },
+  {
+   "t": 59.0,
+   "latency_s": 2.157993599998008,
+   "n_images": 1
+  },
+  {
+   "t": 60.0,
+   "latency_s": 2.1209416639976553,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": null
+}

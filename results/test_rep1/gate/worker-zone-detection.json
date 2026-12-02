@@ -1,0 +1,158 @@
+{
+ "video": "worker-zone-detection.mp4",
+ "method": "gate",
+ "frames": 379,
+ "wall_s": 39.1107313600005,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a hard hat and safety vest is standing in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 3.6036
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing an orange safety vest and a yellow hard hat is walking through an empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 5.6056
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a yellow hard hat and an orange safety vest is standing in a warehouse or industrial area.",
+   "confidence": 0.9,
+   "timestamp": 13.2132
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person in an orange vest and hard hat is walking across a warehouse floor.",
+   "confidence": 0.9,
+   "timestamp": 30.2302
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two individuals wearing safety vests and hard hats are walking in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 35.4354
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two individuals wearing safety vests and hard hats are walking in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 40.04
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a hard hat and safety vest is standing in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 48.848800000000004
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a hard hat and an orange safety vest is walking through an empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 59.059000000000005
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing an orange safety vest and a yellow hard hat is walking across a marked floor in a large, empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 72.2722
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.6036,
+   "latency_s": 2.698230591995525,
+   "n_images": 1
+  },
+  {
+   "t": 5.6056,
+   "latency_s": 2.812389056001848,
+   "n_images": 1
+  },
+  {
+   "t": 13.2132,
+   "latency_s": 2.8916145600014715,
+   "n_images": 1
+  },
+  {
+   "t": 30.2302,
+   "latency_s": 2.7337254400044912,
+   "n_images": 1
+  },
+  {
+   "t": 35.4354,
+   "latency_s": 2.7935239680009545,
+   "n_images": 1
+  },
+  {
+   "t": 40.04,
+   "latency_s": 2.8033946880022995,
+   "n_images": 1
+  },
+  {
+   "t": 48.848800000000004,
+   "latency_s": 2.7183696959982626,
+   "n_images": 1
+  },
+  {
+   "t": 59.059000000000005,
+   "latency_s": 2.7745722879990353,
+   "n_images": 1
+  },
+  {
+   "t": 72.2722,
+   "latency_s": 3.0796649280018755,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 590.0068,
+  "peak_ram_mb": 6508,
+  "mean_power_w": 15.608645502645503,
+  "samples": 189
+ },
+ "gate": {
+  "frames": 378,
+  "fired": 128,
+  "stage_runs": {
+   "diff": 378,
+   "ssim": 193,
+   "detect": 193
+  },
+  "stage_s": {
+   "diff": 0.11149724802089622,
+   "ssim": 0.5003566719678929,
+   "detect": 5.525413503986783
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "method": "gate",
+ "frames": 697,
+ "wall_s": 34.38298838400078,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 6.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the room.",
+   "confidence": 0.9,
+   "timestamp": 19.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white top and a wooden base.",
+   "confidence": 0.9,
+   "timestamp": 23.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the room.",
+   "confidence": 0.9,
+   "timestamp": 44.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white surface and a black base.",
+   "confidence": 0.9,
+   "timestamp": 50.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with a small round table in the background.",
+   "confidence": 0.9,
+   "timestamp": 69.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a table with a white top and a black base.",
+   "confidence": 0.9,
+   "timestamp": 75.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a small table in the background.",
+   "confidence": 0.9,
+   "timestamp": 86.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an empty room with a round table in front of them.",
+   "confidence": 0.9,
+   "timestamp": 93.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a round table in front of them.",
+   "confidence": 0.9,
+   "timestamp": 119.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white surface and a small square object on it, in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a small round table in a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 135.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 6.8,
+   "latency_s": 2.686863071998232,
+   "n_images": 1
+  },
+  {
+   "t": 19.2,
+   "latency_s": 2.393961408000905,
+   "n_images": 1
+  },
+  {
+   "t": 23.2,
+   "latency_s": 2.8008871679994627,
+   "n_images": 1
+  },
+  {
+   "t": 44.2,
+   "latency_s": 2.406151007999142,
+   "n_images": 1
+  },
+  {
+   "t": 50.8,
+   "latency_s": 2.7962007999958587,
+   "n_images": 1
+  },
+  {
+   "t": 69.2,
+   "latency_s": 2.702869920001831,
+   "n_images": 1
+  },
+  {
+   "t": 75.2,
+   "latency_s": 2.7688840639966656,
+   "n_images": 1
+  },
+  {
+   "t": 86.2,
+   "latency_s": 2.659797056003299,
+   "n_images": 1
+  },
+  {
+   "t": 93.2,
+   "latency_s": 2.7335957440009224,
+   "n_images": 1
+  },
+  {
+   "t": 119.0,
+   "latency_s": 2.7082421439990867,
+   "n_images": 1
+  },
+  {
+   "t": 124.0,
+   "latency_s": 3.2482609920043615,
+   "n_images": 1
+  },
+  {
+   "t": 135.4,
+   "latency_s": 2.691179296001792,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 621.7618,
+  "peak_ram_mb": 6461,
+  "mean_power_w": 18.727765060240962,
+  "samples": 166
+ },
+ "gate": {
+  "frames": 696,
+  "fired": 88,
+  "stage_runs": {
+   "diff": 696
+  },
+  "stage_s": {
+   "diff": 0.19896547195094172
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "video": "worker-zone-detection.mp4",
+ "method": "periodic:5",
+ "frames": 4548,
+ "wall_s": 51.957362112007104,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty warehouse with red tape marking the floor, no people or vehicles visible.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a safety vest and hard hat is walking through an industrial or warehouse space.",
+   "confidence": 0.9,
+   "timestamp": 5.005
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty warehouse with marked areas on the floor.",
+   "confidence": 1.0,
+   "timestamp": 10.01
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a safety vest and helmet is walking through a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 15.015
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a safety vest and hard hat is standing in a warehouse with a yellow and black striped tape on the floor.",
+   "confidence": 0.9,
+   "timestamp": 20.003316666666667
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a safety vest and hard hat is standing in a warehouse with a yellow and black striped tape on the floor.",
+   "confidence": 0.9,
+   "timestamp": 25.008316666666666
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a warehouse with a safety vest on.",
+   "confidence": 0.9,
+   "timestamp": 30.013316666666668
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two individuals wearing safety vests and hard hats are walking in an industrial or warehouse setting.",
+   "confidence": 0.9,
+   "timestamp": 35.00163333333333
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two individuals wearing safety vests and hard hats are walking in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 40.00663333333333
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty warehouse with marked floor sections and a tape measure laid out.",
+   "confidence": 1.0,
+   "timestamp": 45.011633333333336
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a hard hat and safety vest is walking through an industrial or warehouse area.",
+   "confidence": 0.9,
+   "timestamp": 50.01663333333333
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a warehouse.",
+   "confidence": 0.9,
+   "timestamp": 55.00495
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a safety vest and a hard hat is walking through an empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 60.00995
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a safety vest and hard hat is walking in a large, empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 65.01495
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a safety vest and helmet is walking in a large, empty warehouse.",
+   "confidence": 0.9,
+   "timestamp": 70.00326666666666
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty warehouse with marked floor sections and a yellow caution tape.",
+   "confidence": 1.0,
+   "timestamp": 75.00826666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.3028773440018995,
+   "n_images": 1
+  },
+  {
+   "t": 5.005,
+   "latency_s": 2.772118656001112,
+   "n_images": 1
+  },
+  {
+   "t": 10.01,
+   "latency_s": 2.093029663999914,
+   "n_images": 1
+  },
+  {
+   "t": 15.015,
+   "latency_s": 2.6139987200003816,
+   "n_images": 1
+  },
+  {
+   "t": 20.003316666666667,
+   "latency_s": 3.0536835200036876,
+   "n_images": 1
+  },
+  {
+   "t": 25.008316666666666,
+   "latency_s": 3.0301349759974983,
+   "n_images": 1
+  },
+  {
+   "t": 30.013316666666668,
+   "latency_s": 2.5947235519997776,
+   "n_images": 1
+  },
+  {
+   "t": 35.00163333333333,
+   "latency_s": 2.877704063997953,
+   "n_images": 1
+  },
+  {
+   "t": 40.00663333333333,
+   "latency_s": 2.7763567040019552,
+   "n_images": 1
+  },
+  {
+   "t": 45.011633333333336,
+   "latency_s": 2.2334783039987087,
+   "n_images": 1
+  },
+  {
+   "t": 50.01663333333333,
+   "latency_s": 2.769899072001863,
+   "n_images": 1
+  },
+  {
+   "t": 55.00495,
+   "latency_s": 2.40120265600126,
+   "n_images": 1
+  },
+  {
+   "t": 60.00995,
+   "latency_s": 2.7357263680023607,
+   "n_images": 1
+  },
+  {
+   "t": 65.01495,
+   "latency_s": 2.7656972160039004,
+   "n_images": 1
+  },
+  {
+   "t": 70.00326666666666,
+   "latency_s": 2.7335781439978746,
+   "n_images": 1
+  },
+  {
+   "t": 75.00826666666667,
+   "latency_s": 2.216253152000718,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 904.5933999999999,
+  "peak_ram_mb": 6485,
+  "mean_power_w": 18.019788844621516,
+  "samples": 251
+ },
+ "gate": null
+}

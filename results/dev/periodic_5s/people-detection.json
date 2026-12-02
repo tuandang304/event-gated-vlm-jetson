@@ -1,0 +1,149 @@
+{
+ "video": "people-detection.mp4",
+ "method": "periodic:5",
+ "frames": 596,
+ "wall_s": 23.51661401599995,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty room with wooden flooring and two windows.",
+   "confidence": 1.0,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.0749794240036863,
+   "n_images": 1
+  },
+  {
+   "t": 5.0,
+   "latency_s": 2.494265759996779,
+   "n_images": 1
+  },
+  {
+   "t": 10.0,
+   "latency_s": 2.0789555840019602,
+   "n_images": 1
+  },
+  {
+   "t": 15.0,
+   "latency_s": 2.401288511995517,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.3912998720043106,
+   "n_images": 1
+  },
+  {
+   "t": 25.0,
+   "latency_s": 2.081489119998878,
+   "n_images": 1
+  },
+  {
+   "t": 30.0,
+   "latency_s": 2.6824646720051533,
+   "n_images": 1
+  },
+  {
+   "t": 35.0,
+   "latency_s": 2.0819004160002805,
+   "n_images": 1
+  },
+  {
+   "t": 40.0,
+   "latency_s": 2.0885437760007335,
+   "n_images": 1
+  },
+  {
+   "t": 45.0,
+   "latency_s": 2.4940638719999697,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": null
+}

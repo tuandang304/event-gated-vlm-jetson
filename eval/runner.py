@@ -64,11 +64,13 @@ def run_video(path, method, cfg, vlm, power=True):
             "gate": {"frames": gate.frames, "fired": gate.fired, "stage_runs": gate.runs, "stage_s": gate.secs} if gate else None}
 
 
-def run_all(video_dir, method, tag, cfg, out_root="runs", cache=None, power=True):
+def run_all(video_dir, method, tag, cfg, out_root="runs", cache=None, power=True, resume=False):
     out = Path(out_root) / tag
     out.mkdir(parents=True, exist_ok=True)
     vlm = VLM(cfg["vlm"], cache)
     for v in sorted(Path(video_dir).glob("*.mp4")):
+        if resume and (out / f"{v.stem}.json").exists():  # rescoring: raw outputs already on disk
+            continue
         (out / f"{v.stem}.json").write_text(json.dumps(run_video(v, method, cfg, vlm, power), indent=1))
     return out
 

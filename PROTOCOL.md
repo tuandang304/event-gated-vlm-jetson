@@ -35,3 +35,22 @@ over repeats and check that F1 is identical. This is *not* a seed analysis of da
 and predicted events (independent per method, conservative), computed from repeat 1.
 
 **Not run:** other VLMs/scales, other scenes, moving cameras, energy idle-subtraction, multi-stream load.
+
+## Deviation log (written after the held-out run; the locked rules above are unchanged)
+1. **Locked metric kept as primary and reported as locked.** Selection on dev, pass rules P1-P4 and the CI procedure are
+   unchanged and are evaluated on it. All locked numbers were reproduced bit-for-bit by rescoring the raw run outputs.
+2. **Defect found in the locked evaluation (after seeing test results).** The merge rule (records closer than 2 s are one
+   predicted event) coincides with the 2 s polling period and is shorter than the 5 s period, so with floating-point frame
+   times periodic 2 s / 5 s calls inside one long ground-truth event were not merged and the one-to-one matcher counted
+   the extras as false positives (periodic 2 s precision 0.32 although every record was correct). The gate suffers
+   similarly from its own departure calls. This penalises any method by call spacing, not by error.
+3. **Secondary metric added post-hoc:** a predicted event that overlaps an already-matched ground-truth event is a
+   *duplicate* (neither TP nor FP) (`f1_dup`). Pass rules are reported under both metrics; neither is used for selection.
+   It was designed after seeing which events were affected, so it is exploratory, not a pre-registered result.
+4. **Energy per event:** the locked denominator (predicted events) inherits the same artefact; *energy per ground-truth
+   event* (`energy_j_per_gt_event`, fixed denominator) and total energy were added post-hoc and are the quantities
+   compared in the paper; the locked quantity stays in the CSVs.
+5. **Serving bug:** two earlier runs lost the VLM server to out-of-memory kills (llama.cpp prompt cache, default 8 GiB);
+   the reported runs use `--cache-ram 0` and were run from scratch. Earlier runs are not used.
+6. Rescoring of the Jetson outputs was done on a different (x86) machine with `scripts/reproduce.py --resume`; no model
+   was run there.

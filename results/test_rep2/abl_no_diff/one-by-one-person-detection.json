@@ -1,0 +1,210 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "method": "gate",
+ "frames": 697,
+ "wall_s": 42.9222122880019,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table.",
+   "confidence": 0.9,
+   "timestamp": 18.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor.",
+   "confidence": 0.9,
+   "timestamp": 23.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across the room.",
+   "confidence": 0.9,
+   "timestamp": 44.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in an indoor space with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 51.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room, holding a piece of paper.",
+   "confidence": 0.9,
+   "timestamp": 65.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a round table in front of them.",
+   "confidence": 0.9,
+   "timestamp": 75.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a small table in the background.",
+   "confidence": 0.9,
+   "timestamp": 86.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a round table on their head.",
+   "confidence": 0.9,
+   "timestamp": 92.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a small round table in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 119.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 135.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 7.0,
+   "latency_s": 2.6985181760028354,
+   "n_images": 1
+  },
+  {
+   "t": 18.8,
+   "latency_s": 2.441206688003149,
+   "n_images": 1
+  },
+  {
+   "t": 23.4,
+   "latency_s": 2.69103766400076,
+   "n_images": 1
+  },
+  {
+   "t": 44.4,
+   "latency_s": 2.4068835840007523,
+   "n_images": 1
+  },
+  {
+   "t": 51.4,
+   "latency_s": 2.728614624000329,
+   "n_images": 1
+  },
+  {
+   "t": 65.6,
+   "latency_s": 2.626263423997443,
+   "n_images": 1
+  },
+  {
+   "t": 69.0,
+   "latency_s": 2.7639823999998043,
+   "n_images": 1
+  },
+  {
+   "t": 75.6,
+   "latency_s": 2.7070156159970793,
+   "n_images": 1
+  },
+  {
+   "t": 86.2,
+   "latency_s": 2.659743615993648,
+   "n_images": 1
+  },
+  {
+   "t": 92.8,
+   "latency_s": 2.664329056002316,
+   "n_images": 1
+  },
+  {
+   "t": 119.4,
+   "latency_s": 2.8298682880049455,
+   "n_images": 1
+  },
+  {
+   "t": 125.0,
+   "latency_s": 2.6570679679934983,
+   "n_images": 1
+  },
+  {
+   "t": 135.2,
+   "latency_s": 2.658324256000924,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 706.6787999999999,
+  "peak_ram_mb": 6468,
+  "mean_power_w": 16.98747115384615,
+  "samples": 208
+ },
+ "gate": {
+  "frames": 696,
+  "fired": 60,
+  "stage_runs": {
+   "ssim": 696,
+   "detect": 221
+  },
+  "stage_s": {
+   "ssim": 1.7516192960174521,
+   "detect": 5.8689042879705084
+  }
+ }
+}

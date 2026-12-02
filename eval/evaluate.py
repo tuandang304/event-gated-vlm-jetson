@@ -49,9 +49,29 @@ def match_flags(pred, gt, tol):
     return pf, [j in used for j in range(len(gt))]
 
 
+def match_dup(pred, gt, tol):
+    """Secondary metric (post-hoc, see PROTOCOL.md deviation log): a predicted event that overlaps an
+    already-matched GT event is a duplicate, neither TP nor FP. Returns (tp, fp, dup, gt_hit, pred_flags
+    for non-duplicate predictions)."""
+    used, flags, dup = set(), [], 0
+    for a, b in pred:
+        ov = [j for j, g in enumerate(gt) if a <= g["t_end"] + tol and b >= g["t_start"] - tol]
+        free = [j for j in ov if j not in used]
+        if free:
+            used.add(free[0])
+            flags.append(True)
+        elif ov:
+            dup += 1
+        else:
+            flags.append(False)
+    return sum(flags), len(flags) - sum(flags), dup, [j in used for j in range(len(gt))], flags
+
+
 def summarize(run_dir, gt_dir, ec, ref_dir=None):
     tp = fp = fn = calls = ref_calls = 0
     lat, energy, ram, wall, perr, pflags, gflags = [], [], [], 0.0, 0, [], []
+    dtp = dfp = ddup = 0
+    dpf, dgf = [], []
     for f in sorted(Path(run_dir).glob("*.json")):
         run = json.loads(f.read_text())
         gt = json.loads((Path(gt_dir) / f.name).read_text())["events"]
@@ -60,6 +80,8 @@ def summarize(run_dir, gt_dir, ec, ref_dir=None):
         pf, gf = match_flags(pe, gt, ec["tolerance_s"])
         pflags += pf
         gflags += gf
+        x, y, z, g2, f2 = match_dup(pe, gt, ec["tolerance_s"])
+        dtp, dfp, ddup, dpf, dgf = dtp + x, dfp + y, ddup + z, dpf + f2, dgf + g2
         perr += sum(bool(r.get("parse_error")) for r in run["records"])
         tp, fp, fn = tp + a, fp + b, fn + c
         calls += len(run["calls"])
@@ -76,7 +98,9 @@ def summarize(run_dir, gt_dir, ec, ref_dir=None):
             "lat_p50_s": float(np.percentile(lat, 50)) if lat else NAN,
             "lat_p95_s": float(np.percentile(lat, 95)) if lat else NAN,
             "peak_ram_mb": float(np.max(ram)), "energy_j": total_e,
-            "energy_j_per_event": total_e / max(tp + fp, 1), "wall_s": wall, "parse_errors": perr,
+            "energy_j_per_event": total_e / max(tp + fp, 1), "energy_j_per_gt_event": total_e / max(tp + fn, 1), "wall_s": wall, "parse_errors": perr,
+            "precision_dup": dtp / max(dtp + dfp, 1), "f1_dup": 2 * (dtp / max(dtp + dfp, 1)) * r / max(dtp / max(dtp + dfp, 1) + r, 1e-9),
+            "duplicates": ddup, "pred_tp_dup": dpf, "gt_hit_dup": dgf,
             "pred_tp": pflags, "gt_hit": gflags}
 
 

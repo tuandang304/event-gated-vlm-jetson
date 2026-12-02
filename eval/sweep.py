@@ -9,7 +9,7 @@ from eval import config as C
 from eval.evaluate import summarize
 from eval.runner import run_all
 
-LISTS = ("pred_tp", "gt_hit")
+LISTS = ("pred_tp", "gt_hit", "pred_tp_dup", "gt_hit_dup")
 
 
 def pareto(rows):
@@ -27,12 +27,12 @@ def select(rows, min_f1):
     return max(ok, key=lambda r: (r["call_reduction_pct"], r["f1"]))  # max() keeps the first of equals
 
 
-def sweep(cfg, grid, videos, ref_dir, out_dir, cache, name):
+def sweep(cfg, grid, videos, ref_dir, out_dir, cache, name, resume=False):
     rows = []
     for vals in itertools.product(*grid.values()):
         ov = dict(zip(grid, vals))
         c = C.override(cfg, ov)
-        d = run_all(videos, "gate", f"{name}/" + "_".join(map(str, vals)), c, out_root=out_dir, cache=cache, power=False)
+        d = run_all(videos, "gate", f"{name}/" + "_".join(map(str, vals)), c, out_root=out_dir, cache=cache, power=False, resume=resume)
         rows.append({**ov, **summarize(d, videos, c["eval"], ref_dir)})
     with open(Path(out_dir) / f"{name}.csv", "w", newline="") as f:
         w = csv.DictWriter(f, [k for k in rows[0] if k not in LISTS])

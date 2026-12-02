@@ -1,0 +1,53 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "events": [
+  {
+   "t_start": 7.0,
+   "t_end": 20.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 24.0,
+   "t_end": 45.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 51.0,
+   "t_end": 70.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 75.0,
+   "t_end": 87.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 94.0,
+   "t_end": 120.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 124.0,
+   "t_end": 136.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  }
+ ]
+}

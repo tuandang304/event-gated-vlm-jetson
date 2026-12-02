@@ -1,0 +1,961 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "method": "periodic:2",
+ "frames": 1394,
+ "wall_s": 192.50902806399972,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A small round table with a white top and a metal base is placed on a wooden floor against a white wall.",
+   "confidence": 1.0,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with white walls and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the room.",
+   "confidence": 0.9,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a minimalist room.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 0.9,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with white walls and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A small round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 0.9,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with white walls and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor against a white wall.",
+   "confidence": 1.0,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed in the center of a room with wooden flooring and a white wall.",
+   "confidence": 1.0,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 0.9,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an empty room, holding a piece of paper.",
+   "confidence": 0.9,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an indoor space with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a whiteboard in a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a whiteboard and a chair.",
+   "confidence": 0.9,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a whiteboard, holding a piece of paper.",
+   "confidence": 0.9,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed in a room with wooden flooring and a white wall.",
+   "confidence": 1.0,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed in a room with a wooden floor and a white wall.",
+   "confidence": 1.0,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor against a white wall.",
+   "confidence": 1.0,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a table with a white board.",
+   "confidence": 0.9,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, holding a white object in their right hand.",
+   "confidence": 0.9,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, holding a white object.",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, holding a white object.",
+   "confidence": 0.9,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, holding a white object.",
+   "confidence": 0.9,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a round table in the center.",
+   "confidence": 0.9,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor against a white wall.",
+   "confidence": 1.0,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed in the center of a room with wooden flooring and white walls.",
+   "confidence": 1.0,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an empty room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and white walls.",
+   "confidence": 0.9,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a white wall, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a white wall, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a wooden base is placed in the center of a room with wooden flooring and white walls.",
+   "confidence": 1.0,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metallic base is placed on a wooden floor in a room with white walls.",
+   "confidence": 1.0,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white surface and a small square object on it, in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a room with white walls and a black-framed picture on the wall.",
+   "confidence": 0.9,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a room with white walls and a black-framed window.",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with white walls and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A small round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed object on the left side.",
+   "confidence": 1.0,
+   "timestamp": 138.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.8633260159986094,
+   "n_images": 1
+  },
+  {
+   "t": 2.0,
+   "latency_s": 2.5752563839996583,
+   "n_images": 1
+  },
+  {
+   "t": 4.0,
+   "latency_s": 2.830879039996944,
+   "n_images": 1
+  },
+  {
+   "t": 6.0,
+   "latency_s": 2.1572022719992674,
+   "n_images": 1
+  },
+  {
+   "t": 8.0,
+   "latency_s": 2.619991232000757,
+   "n_images": 1
+  },
+  {
+   "t": 10.0,
+   "latency_s": 2.5826574719976634,
+   "n_images": 1
+  },
+  {
+   "t": 12.0,
+   "latency_s": 2.692460319995007,
+   "n_images": 1
+  },
+  {
+   "t": 14.0,
+   "latency_s": 2.6952918079987285,
+   "n_images": 1
+  },
+  {
+   "t": 16.0,
+   "latency_s": 2.919899840002472,
+   "n_images": 1
+  },
+  {
+   "t": 18.0,
+   "latency_s": 2.6941778239997802,
+   "n_images": 1
+  },
+  {
+   "t": 20.0,
+   "latency_s": 2.8350104639976053,
+   "n_images": 1
+  },
+  {
+   "t": 22.0,
+   "latency_s": 2.9047688319988083,
+   "n_images": 1
+  },
+  {
+   "t": 24.0,
+   "latency_s": 2.908607008001127,
+   "n_images": 1
+  },
+  {
+   "t": 26.0,
+   "latency_s": 2.6518398719999823,
+   "n_images": 1
+  },
+  {
+   "t": 28.0,
+   "latency_s": 2.649655167995661,
+   "n_images": 1
+  },
+  {
+   "t": 30.0,
+   "latency_s": 2.6120703679989674,
+   "n_images": 1
+  },
+  {
+   "t": 32.0,
+   "latency_s": 2.648769983999955,
+   "n_images": 1
+  },
+  {
+   "t": 34.0,
+   "latency_s": 2.681535295996582,
+   "n_images": 1
+  },
+  {
+   "t": 36.0,
+   "latency_s": 2.6541588159961975,
+   "n_images": 1
+  },
+  {
+   "t": 38.0,
+   "latency_s": 2.6583334720053244,
+   "n_images": 1
+  },
+  {
+   "t": 40.0,
+   "latency_s": 2.687292320006236,
+   "n_images": 1
+  },
+  {
+   "t": 42.0,
+   "latency_s": 2.684992639995471,
+   "n_images": 1
+  },
+  {
+   "t": 44.0,
+   "latency_s": 2.760443456005305,
+   "n_images": 1
+  },
+  {
+   "t": 46.0,
+   "latency_s": 2.8277915840008063,
+   "n_images": 1
+  },
+  {
+   "t": 48.0,
+   "latency_s": 2.527849887999764,
+   "n_images": 1
+  },
+  {
+   "t": 50.0,
+   "latency_s": 2.715535743998771,
+   "n_images": 1
+  },
+  {
+   "t": 52.0,
+   "latency_s": 2.9154595519939903,
+   "n_images": 1
+  },
+  {
+   "t": 54.0,
+   "latency_s": 2.6595869439988746,
+   "n_images": 1
+  },
+  {
+   "t": 56.0,
+   "latency_s": 2.727662080003938,
+   "n_images": 1
+  },
+  {
+   "t": 58.0,
+   "latency_s": 2.701289632001135,
+   "n_images": 1
+  },
+  {
+   "t": 60.0,
+   "latency_s": 2.7334416960002272,
+   "n_images": 1
+  },
+  {
+   "t": 62.0,
+   "latency_s": 2.701938271995459,
+   "n_images": 1
+  },
+  {
+   "t": 64.0,
+   "latency_s": 2.6538216959961574,
+   "n_images": 1
+  },
+  {
+   "t": 66.0,
+   "latency_s": 2.72445539200271,
+   "n_images": 1
+  },
+  {
+   "t": 68.0,
+   "latency_s": 2.689830367999093,
+   "n_images": 1
+  },
+  {
+   "t": 70.0,
+   "latency_s": 2.616635424004926,
+   "n_images": 1
+  },
+  {
+   "t": 72.0,
+   "latency_s": 2.6447732800006634,
+   "n_images": 1
+  },
+  {
+   "t": 74.0,
+   "latency_s": 2.533900000002177,
+   "n_images": 1
+  },
+  {
+   "t": 76.0,
+   "latency_s": 2.53642294400197,
+   "n_images": 1
+  },
+  {
+   "t": 78.0,
+   "latency_s": 3.0262976000012713,
+   "n_images": 1
+  },
+  {
+   "t": 80.0,
+   "latency_s": 2.877311008000106,
+   "n_images": 1
+  },
+  {
+   "t": 82.0,
+   "latency_s": 2.8741177280026022,
+   "n_images": 1
+  },
+  {
+   "t": 84.0,
+   "latency_s": 2.876856064001913,
+   "n_images": 1
+  },
+  {
+   "t": 86.0,
+   "latency_s": 2.6475491840028553,
+   "n_images": 1
+  },
+  {
+   "t": 88.0,
+   "latency_s": 2.530223167996155,
+   "n_images": 1
+  },
+  {
+   "t": 90.0,
+   "latency_s": 2.690885439995327,
+   "n_images": 1
+  },
+  {
+   "t": 92.0,
+   "latency_s": 2.877411456000118,
+   "n_images": 1
+  },
+  {
+   "t": 94.0,
+   "latency_s": 2.7339783999996143,
+   "n_images": 1
+  },
+  {
+   "t": 96.0,
+   "latency_s": 2.6525284480012488,
+   "n_images": 1
+  },
+  {
+   "t": 98.0,
+   "latency_s": 2.6961834559988347,
+   "n_images": 1
+  },
+  {
+   "t": 100.0,
+   "latency_s": 2.6865345599944703,
+   "n_images": 1
+  },
+  {
+   "t": 102.0,
+   "latency_s": 2.7238639360002708,
+   "n_images": 1
+  },
+  {
+   "t": 104.0,
+   "latency_s": 2.6480009280057857,
+   "n_images": 1
+  },
+  {
+   "t": 106.0,
+   "latency_s": 2.685044959995139,
+   "n_images": 1
+  },
+  {
+   "t": 108.0,
+   "latency_s": 2.690288096004224,
+   "n_images": 1
+  },
+  {
+   "t": 110.0,
+   "latency_s": 2.6879969279980287,
+   "n_images": 1
+  },
+  {
+   "t": 112.0,
+   "latency_s": 2.6864751360044465,
+   "n_images": 1
+  },
+  {
+   "t": 114.0,
+   "latency_s": 2.6804157119986485,
+   "n_images": 1
+  },
+  {
+   "t": 116.0,
+   "latency_s": 2.6101844800068648,
+   "n_images": 1
+  },
+  {
+   "t": 118.0,
+   "latency_s": 2.7181262399972184,
+   "n_images": 1
+  },
+  {
+   "t": 120.0,
+   "latency_s": 2.6844113920014934,
+   "n_images": 1
+  },
+  {
+   "t": 122.0,
+   "latency_s": 2.6139941119981813,
+   "n_images": 1
+  },
+  {
+   "t": 124.0,
+   "latency_s": 3.245108096001786,
+   "n_images": 1
+  },
+  {
+   "t": 126.0,
+   "latency_s": 2.988166047995037,
+   "n_images": 1
+  },
+  {
+   "t": 128.0,
+   "latency_s": 2.624259456002619,
+   "n_images": 1
+  },
+  {
+   "t": 130.0,
+   "latency_s": 2.8796907200012356,
+   "n_images": 1
+  },
+  {
+   "t": 132.0,
+   "latency_s": 2.654435743999784,
+   "n_images": 1
+  },
+  {
+   "t": 134.0,
+   "latency_s": 2.6908339520014124,
+   "n_images": 1
+  },
+  {
+   "t": 136.0,
+   "latency_s": 2.8395667520017014,
+   "n_images": 1
+  },
+  {
+   "t": 138.0,
+   "latency_s": 3.0592898879986024,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 3615.1366000000003,
+  "peak_ram_mb": 6449,
+  "mean_power_w": 19.35297965738758,
+  "samples": 934
+ },
+ "gate": null
+}

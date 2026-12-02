@@ -1,0 +1,205 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "method": "periodic:10.251",
+ "frames": 1394,
+ "wall_s": 39.84461548800027,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor in a minimalist room.",
+   "confidence": 0.9,
+   "timestamp": 10.3
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A small round table with a white top and a metal base is placed on a wooden floor in a room with white walls.",
+   "confidence": 1.0,
+   "timestamp": 20.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 30.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 41.1
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in an indoor setting with a wooden floor and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 51.3
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a whiteboard in front of them.",
+   "confidence": 0.9,
+   "timestamp": 61.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A round table with a white top and a black base is placed on a wooden floor in a room with a white wall and a black-framed television mounted on it.",
+   "confidence": 1.0,
+   "timestamp": 71.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor, holding a white object in their hands.",
+   "confidence": 0.9,
+   "timestamp": 82.1
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the table.",
+   "confidence": 0.9,
+   "timestamp": 92.3
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a white wall, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 102.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 112.8
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A small round table with a white top and a metal base is placed on a wooden floor in a room with a white wall and a black-framed window.",
+   "confidence": 1.0,
+   "timestamp": 123.1
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor.",
+   "confidence": 0.9,
+   "timestamp": 133.3
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "latency_s": 2.861583295998571,
+   "n_images": 1
+  },
+  {
+   "t": 10.3,
+   "latency_s": 2.579099263995886,
+   "n_images": 1
+  },
+  {
+   "t": 20.6,
+   "latency_s": 2.6421028159966227,
+   "n_images": 1
+  },
+  {
+   "t": 30.8,
+   "latency_s": 2.69270403200062,
+   "n_images": 1
+  },
+  {
+   "t": 41.1,
+   "latency_s": 2.9067984640059876,
+   "n_images": 1
+  },
+  {
+   "t": 51.3,
+   "latency_s": 2.7231819840017124,
+   "n_images": 1
+  },
+  {
+   "t": 61.6,
+   "latency_s": 2.68722259200149,
+   "n_images": 1
+  },
+  {
+   "t": 71.8,
+   "latency_s": 2.985143648002122,
+   "n_images": 1
+  },
+  {
+   "t": 82.1,
+   "latency_s": 2.995181951999257,
+   "n_images": 1
+  },
+  {
+   "t": 92.3,
+   "latency_s": 2.166128992001177,
+   "n_images": 1
+  },
+  {
+   "t": 102.6,
+   "latency_s": 2.73034201599512,
+   "n_images": 1
+  },
+  {
+   "t": 112.8,
+   "latency_s": 2.647667616001854,
+   "n_images": 1
+  },
+  {
+   "t": 123.1,
+   "latency_s": 2.8968733759975294,
+   "n_images": 1
+  },
+  {
+   "t": 133.3,
+   "latency_s": 2.4294244480042835,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 729.6302,
+  "peak_ram_mb": 6472,
+  "mean_power_w": 18.902336787564767,
+  "samples": 193
+ },
+ "gate": null
+}

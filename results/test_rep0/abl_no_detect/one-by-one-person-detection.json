@@ -1,0 +1,224 @@
+{
+ "video": "one-by-one-person-detection.mp4",
+ "method": "gate",
+ "frames": 697,
+ "wall_s": 39.826294655998936,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a minimalist room.",
+   "confidence": 0.9,
+   "timestamp": 6.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table.",
+   "confidence": 0.9,
+   "timestamp": 18.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room with a white wall and a wooden floor.",
+   "confidence": 0.9,
+   "timestamp": 23.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the room.",
+   "confidence": 0.9,
+   "timestamp": 44.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white surface and a black base.",
+   "confidence": 0.9,
+   "timestamp": 50.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a whiteboard.",
+   "confidence": 0.9,
+   "timestamp": 60.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a room, holding a piece of paper.",
+   "confidence": 0.9,
+   "timestamp": 65.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table with a white top and a black base.",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a small table in the background.",
+   "confidence": 0.9,
+   "timestamp": 86.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an empty room with a round table in front of them.",
+   "confidence": 0.9,
+   "timestamp": 93.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a small round table in a room with wooden flooring and white walls.",
+   "confidence": 0.9,
+   "timestamp": 119.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a round table with a white surface and a small square object on it, in a room with wooden flooring and a white wall.",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a round table in a room with wooden flooring.",
+   "confidence": 0.9,
+   "timestamp": 135.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 6.6,
+   "latency_s": 2.5651319680036977,
+   "n_images": 1
+  },
+  {
+   "t": 18.8,
+   "latency_s": 2.4394882880005753,
+   "n_images": 1
+  },
+  {
+   "t": 23.4,
+   "latency_s": 2.693278912003734,
+   "n_images": 1
+  },
+  {
+   "t": 44.2,
+   "latency_s": 2.4134380480027176,
+   "n_images": 1
+  },
+  {
+   "t": 50.8,
+   "latency_s": 2.807853760001308,
+   "n_images": 1
+  },
+  {
+   "t": 60.4,
+   "latency_s": 2.48598268799833,
+   "n_images": 1
+  },
+  {
+   "t": 65.2,
+   "latency_s": 2.626408256001014,
+   "n_images": 1
+  },
+  {
+   "t": 69.0,
+   "latency_s": 2.7686647360023926,
+   "n_images": 1
+  },
+  {
+   "t": 75.0,
+   "latency_s": 2.718512223997095,
+   "n_images": 1
+  },
+  {
+   "t": 86.2,
+   "latency_s": 2.660343264004041,
+   "n_images": 1
+  },
+  {
+   "t": 93.2,
+   "latency_s": 2.7273607359966263,
+   "n_images": 1
+  },
+  {
+   "t": 119.4,
+   "latency_s": 2.808274431998143,
+   "n_images": 1
+  },
+  {
+   "t": 124.0,
+   "latency_s": 3.2377495679975254,
+   "n_images": 1
+  },
+  {
+   "t": 135.2,
+   "latency_s": 2.6652317760017468,
+   "n_images": 1
+  }
+ ],
+ "power": {
+  "energy_j": 719.5551999999999,
+  "peak_ram_mb": 6450,
+  "mean_power_w": 18.641326424870467,
+  "samples": 193
+ },
+ "gate": {
+  "frames": 696,
+  "fired": 142,
+  "stage_runs": {
+   "diff": 696,
+   "ssim": 143
+  },
+  "stage_s": {
+   "diff": 0.20094000003882684,
+   "ssim": 0.5476730879890965
+  }
+ }
+}

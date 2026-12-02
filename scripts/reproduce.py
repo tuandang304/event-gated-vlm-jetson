@@ -26,7 +26,7 @@ from eval.stats import f1_diff_ci
 from eval.sweep import pareto, select, sweep
 
 NUM = ["f1", "precision", "recall", "vlm_calls", "call_reduction_pct", "lat_p50_s", "lat_p95_s", "peak_ram_mb",
-       "energy_j", "energy_j_per_event", "parse_errors"]
+       "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates"]
 
 
 def duration(videos):
@@ -56,6 +56,7 @@ def main():
     ap.add_argument("--out", default="results")
     ap.add_argument("--config", default="configs/default.yaml")
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--resume", action="store_true", help="reuse existing run outputs (rescoring only)")
     ap.add_argument("--set", nargs="*")
     a = ap.parse_args()
     ov = C.parse_set(a.set)
@@ -75,13 +76,13 @@ def main():
     # ---- dev: select operating points
     runs = out / "dev"
     for p in ec["periods_s"]:
-        run_all(dev, f"periodic:{p}", f"periodic_{p}s", cfg, out_root=runs, power=False)
+        run_all(dev, f"periodic:{p}", f"periodic_{p}s", cfg, out_root=runs, power=False, resume=a.resume)
     ref = runs / ref_p
     dev_rows = [{"method": f"periodic_{p}s", **summarize(runs / f"periodic_{p}s", dev, ec, ref)} for p in ec["periods_s"]]
     cache = str(out / "vlm_cache_dev.jsonl")
-    g_rows = sweep(cfg, cfg["sweep"], dev, ref, runs, cache, "sweep_gate")
+    g_rows = sweep(cfg, cfg["sweep"], dev, ref, runs, cache, "sweep_gate", a.resume)
     base_d = C.override(cfg, {"gate.stages.ssim": False, "gate.stages.detect": False})
-    d_rows = sweep(base_d, cfg["sweep_diff_only"], dev, ref, runs, cache, "sweep_diff_only")
+    d_rows = sweep(base_d, cfg["sweep_diff_only"], dev, ref, runs, cache, "sweep_diff_only", a.resume)
     sel_g, sel_d = select(g_rows, pr["min_dev_f1"]), select(d_rows, pr["min_dev_f1"])
     pick = lambda r, grid: {k: r[k] for k in grid}
     sel = {"gate": pick(sel_g, cfg["sweep"]), "diff_only": pick(sel_d, cfg["sweep_diff_only"])}
@@ -95,7 +96,7 @@ def main():
     diff_cfg = C.override(C.override(cfg, {"gate.stages.ssim": False, "gate.stages.detect": False}), sel["diff_only"])
     T, per_rep = duration(test), []
     for r in range(pr["repeats"]):
-        rd, go = out / f"test_rep{r}", lambda tag, m, c: run_all(test, m, tag, c, out_root=out / f"test_rep{r}", power=ec["power"])
+        rd, go = out / f"test_rep{r}", lambda tag, m, c: run_all(test, m, tag, c, out_root=out / f"test_rep{r}", power=ec["power"], resume=a.resume)
         for p in ec["periods_s"]:
             go(f"periodic_{p}s", f"periodic:{p}", cfg)
         go("gate", "gate", gate_cfg)
@@ -122,7 +123,7 @@ def main():
         row["f1_identical_across_repeats"] = len({round(x[m]["f1"], 9) for x in per_rep}) == 1
         rows.append(row)
     cols = ["method", "f1", "precision", "recall", "vlm_calls", "call_reduction_pct", "lat_p50_s", "lat_p95_s",
-            "peak_ram_mb", "energy_j_per_event", "parse_errors", "f1_identical_across_repeats"]
+            "peak_ram_mb", "energy_j", "energy_j_per_event", "energy_j_per_gt_event", "parse_errors", "f1_dup", "precision_dup", "duplicates", "f1_identical_across_repeats"]
     write_table([r for r in rows if not r["method"].startswith("abl")], cols, out / "table_main",
                 f"Test set, {len(per_rep)} repeats, mean ± SD (matched period {per_rep[0]['_pm']:.2f} s)")
     write_table([r for r in rows if r["method"] == "gate" or r["method"].startswith("abl")], cols, out / "table_ablation",
@@ -130,19 +131,28 @@ def main():
 
     # ---- CIs and pass rules (repeat 0)
     r0 = per_rep[0]
-    ci = {b: f1_diff_ci(r0["gate"], r0[b], pr["bootstrap_n"]) for b in [ref_p, "periodic_2s", "periodic_matched", "diff_only"]}
+    others = [ref_p, "periodic_2s", "periodic_matched", "diff_only"]
+    dupv = lambda x: {"pred_tp": x["pred_tp_dup"], "gt_hit": x["gt_hit_dup"]}
+    ci = {b: f1_diff_ci(r0["gate"], r0[b], pr["bootstrap_n"]) for b in others}
+    ci_d = {b: f1_diff_ci(dupv(r0["gate"]), dupv(r0[b]), pr["bootstrap_n"]) for b in others}
     e = lambda m: np.mean([x[m]["energy_j_per_event"] for x in per_rep])
     p1 = r0["gate"]["call_reduction_pct"] >= pr["min_call_reduction_pct"]
-    p2 = ci[ref_p][1] >= -pr["noninferiority_margin"]
-    p3 = ci["periodic_matched"][1] > 0
     p4 = e("gate") < e(ref_p) if not np.isnan(e("gate")) else None
-    md = ["### F1 difference, gate minus X (point, 95% bootstrap CI, repeat 1)", ""] + \
-         [f"- vs {b}: {v[0]:+.3f} [{v[1]:+.3f}, {v[2]:+.3f}]" for b, v in ci.items()] + \
-         ["", "### Pass rules (PROTOCOL.md)", "",
-          f"- P1 call reduction >= {pr['min_call_reduction_pct']}%: **{p1}** ({r0['gate']['call_reduction_pct']:.1f}%)",
-          f"- P2 non-inferior to {ref_p} (CI lower bound >= -{pr['noninferiority_margin']}): **{p2}**",
-          f"- P3 beats periodic_matched (CI lower bound > 0): **{p3}**",
-          f"- P4 energy/event below {ref_p}: **{p4}**"]
+    eg = lambda m: np.mean([x[m]["energy_j_per_gt_event"] for x in per_rep])
+    p4b = eg("gate") < eg(ref_p) if not np.isnan(eg("gate")) else None
+    md = []
+    for title, c in [("locked metric (duplicates count as false positives)", ci),
+                     ("duplicate-tolerant metric (post-hoc, secondary; see PROTOCOL.md deviation log)", ci_d)]:
+        p2, p3 = c[ref_p][1] >= -pr["noninferiority_margin"], c["periodic_matched"][1] > 0
+        tag = "" if c is ci else "_dup"
+        md += [f"### F1 difference, gate minus X, {title} (point, 95% bootstrap CI, repeat 1)", ""] + \
+              [f"- vs {b}{tag}: {v[0]:+.3f} [{v[1]:+.3f}, {v[2]:+.3f}]" for b, v in c.items()] + \
+              ["", f"### Pass rules, {title}", "",
+               f"- P1{tag} call reduction >= {pr['min_call_reduction_pct']}%: **{p1}** ({r0['gate']['call_reduction_pct']:.1f}%)",
+               f"- P2{tag} non-inferior to {ref_p} (CI lower bound >= -{pr['noninferiority_margin']}): **{p2}**",
+               f"- P3{tag} beats periodic_matched (CI lower bound > 0): **{p3}**",
+               f"- P4{tag} energy per predicted event below {ref_p}: **{p4}**",
+               f"- P4b{tag} energy per ground-truth event below {ref_p} (added post-hoc, see deviation log): **{p4b}**", ""]
     (out / "pass_rules.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
 

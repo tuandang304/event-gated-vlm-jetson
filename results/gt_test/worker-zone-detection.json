@@ -1,0 +1,45 @@
+{
+ "video": "worker-zone-detection.mp4",
+ "events": [
+  {
+   "t_start": 3.0,
+   "t_end": 10.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 13.0,
+   "t_end": 31.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 34.0,
+   "t_end": 45.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 48.0,
+   "t_end": 56.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  },
+  {
+   "t_start": 58.0,
+   "t_end": 75.0,
+   "action": "present",
+   "objects": [
+    "person"
+   ]
+  }
+ ]
+}
