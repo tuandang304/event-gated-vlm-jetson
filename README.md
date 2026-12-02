@@ -8,19 +8,26 @@ configs/default.yaml   every threshold          scripts/reproduce.py   everythin
 ```
 
 ## Setup (on the Jetson, no internet needed at run time)
-Copy to the device beforehand: a wheel set for `numpy opencv-python-headless pyyaml matplotlib` (JetPack's
-system OpenCV also works), `ultralytics` + `models/yolov8n.pt` (the weights path is in the config), and a
-VLM served locally, e.g.
-`llama-server -m qwen2-vl-2b-q4.gguf --mmproj mmproj.gguf --port 8080` (set `vlm.backend: llamacpp`)
-or Ollama (`vlm.backend: ollama`, `vlm.model: <tag>`). Python >= 3.10.
+Copy to the device beforehand: Python >= 3.10 with `numpy opencv-python-headless pyyaml matplotlib ultralytics`
+(ByteTrack needs `lap`/`lapx`; install the wheel offline), `models/yolov8n.pt`, a llama.cpp `llama-server` built with
+CUDA, and a VLM GGUF + mmproj. Start the server with the **prompt cache disabled** (the default 8 GiB cache grows
+until the 8 GB board OOM-kills the server):
+```bash
+llama-server -m Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf --mmproj mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf \
+  --port 8080 -c 2048 -np 1 -ngl 99 --cache-ram 0
+```
+(or Ollama: `vlm.backend: ollama`, `vlm.model: <tag>`).
 
 ## Run
 ```bash
 pip install -e .[yolo]
-python -m pytest tests                                   # self-checks (SSIM, matching, tegrastats parser, JSON parse)
-python scripts/reproduce.py --smoke --out results_smoke  # synthetic video, mock VLM, proxy detector: pipeline test only
-sudo -v   # tegrastats needs root on some images
-python scripts/reproduce.py --videos DATA --out results  # real: DATA/<name>.mp4 + DATA/<name>.json (GT)
+python -m pytest tests                                    # self-checks
+python scripts/reproduce.py --smoke --out results_smoke   # synthetic video, mock VLM, proxy detector: pipeline test only
+# real run (protocol in PROTOCOL.md): DEV/TEST dirs hold <name>.mp4 + <name>.json (GT)
+python scripts/reproduce.py --dev DEV --test TEST --out results --set vlm.backend=llamacpp
+python scripts/reproduce.py --dev DEV --test TEST --out results --resume --set vlm.backend=llamacpp eval.power=false  # rescore saved outputs only
+python scripts/make_paper.py --results results --test results/gt_test   # tables/figures/numbers for paper.tex
+pdflatex paper.tex && pdflatex paper.tex
 ```
 Single pieces:
 ```bash
@@ -28,11 +35,18 @@ python -m eval.runner --videos DATA --method gate --tag gate --set gate.ssim.thr
 python -m eval.runner --videos DATA --method periodic:2 --tag periodic_2s
 python -m eval.evaluate --runs runs/gate --gt DATA --ref runs/periodic_1s
 ```
-`reproduce.py` writes `table_main.{csv,md}` (periodic 1/2/5 s + gate), `table_ablation.{csv,md}`
-(full, no_diff, no_ssim, no_detect), `sweep.csv`, `pareto.png`, and raw per-video outputs in `runs/`.
+`reproduce.py` runs: dev (periodic 1/2/5 s, gate sweep, diff-only sweep -> operating points by the written rule),
+test (3 repeats of periodic 1/2/5, periodic-matched, diff-only, gate, three ablations), then writes
+`table_main`, `table_ablation`, `table_dev`, `pass_rules.md`, `selected.json`, `pareto.png` and raw outputs.
+
+## Data used in the paper
+Clips from https://github.com/intel-iot-devkit/sample-videos (dev: `people-detection`, `face-demographics-walking`;
+test: `one-by-one-person-detection`, `worker-zone-detection`). GT = "a person is present" intervals proposed by
+`data/make_gt.py` (YOLOv8m, not the gate's detector) and checked by eye. `data/compose_real.py` and `data/synth.py`
+are debugging aids only.
 
 ## GT format
-`DATA/<video-stem>.json`: `{"events": [{"t_start": 8.0, "t_end": 12.0, "action": "...", "objects": [...]}]}`
+`<video-stem>.json` next to each video: `{"events": [{"t_start": 8.0, "t_end": 12.0, "action": "...", "objects": [...]}]}`
 
 ## Definitions (same for every method)
 - **Predicted event**: VLM records with confidence >= `min_confidence` and action not in `no_event_actions`,
@@ -55,3 +69,4 @@ python -m eval.evaluate --runs runs/gate --gt DATA --ref runs/periodic_1s
 - Periodic baselines are decoded/handled in the same process; ByteTrack state spans gate gaps (frames it
   never saw), a consequence of cascading.
 - Single run, no seeds: pipeline is deterministic given the VLM (temperature 0); report variance if the VLM is sampled.
+- Post-hoc secondary metric (`f1_dup`) and energy per ground-truth event are documented in the deviation log of PROTOCOL.md.

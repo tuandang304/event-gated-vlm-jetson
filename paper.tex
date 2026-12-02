@@ -1,7 +1,7 @@
 %Tech Science Press
 
 %=================================================================
-\documentclass[journal,article,submit,moreauthors,pdftex]{Definitions/tsp} 
+\documentclass[cmc,article,submit,moreauthors,pdftex]{Definitions/tsp} 
 \input{Definitions/package}
 \include{Definitions/unicode}
 
@@ -76,7 +76,214 @@
 \AuthorNames{Author Name}
 \address{\textsuperscript{1}Affiliation (Department, University/Institute), City, Country}
 \corres{Corresponding Author: Author Name. Email: author@institute.xxx}
-\abstract{%%ABSTRACT%%}
+\abstract{Small vision-language models (VLMs) can run offline on embedded GPUs, but calling one on a timer wastes energy on static scenes. We build and measure a fully offline pipeline on an NVIDIA Jetson Orin Nano 8~GB that compares periodic VLM inference (every 1, 2 and 5~s) with event-gated inference. The gate is a cascade of frame differencing, structural similarity (SSIM) and a YOLO-nano detector with ByteTrack, where each stage runs only if the previous one fired. Fired frames are scored and grouped into events, and only the best key-frame of each event is sent to a local 3B-parameter VLM that returns a JSON event record. Thresholds were selected on two development clips by a rule written in advance and then frozen; the held-out test used two further real static-camera clips with \nTestEvents{} annotated events, three repeats on the board, tegrastats energy and memory, and a bootstrap interval for F1 differences. Compared with periodic 1~s, the gate used \Tv{gate}{call_reduction_pct}\% fewer VLM calls and \EnergyRatioGate{} times less energy, detected every event, and changed per-call latency and peak memory by less than 1\%. Under the pre-registered event metric the gate failed the non-inferiority rule against periodic 1~s (F1 \Tv{gate}{f1} versus \Tv{periodic_1s}{f1}); under a duplicate-tolerant metric that we defined after seeing the results it passed (F1 \Tv{gate}{f1_dup}), so this part of the claim is exploratory. The gate was not distinguishable from a periodic schedule with the same call budget or from a one-stage frame-difference gate, and the SSIM and detection stages did not change the call schedule on these clips. We also report a memory-growth failure of the model server on 8~GB and its fix. The results are limited to four clips in two scenes and one VLM. Code, configuration and raw outputs are released.}
 \keyword{vision-language models; edge computing; event-driven inference; video surveillance; keyframe selection; Jetson Orin Nano; energy efficiency}
 
 \begin{document}
+
+\section{Introduction}\label{sec:intro}
+Small vision-language models (VLMs) can now run entirely on embedded GPUs, which makes private, offline scene description possible for cameras that cannot or should not stream to the cloud. The cost of doing so is high, however. A recent profiling study of edge VLMs reports that, when a model is queried continuously and answers briefly, the energy of encoding the image dominates the energy of generating the answer, at 92--97\% of the total [1]. Each additional frame sent to the model therefore costs close to a full model invocation, and a camera that is queried on a timer pays this cost whether or not anything is happening in the scene.
+
+The obvious remedy is to let a cheap detector decide when the VLM is needed. Gating an expensive model behind cheap motion or detection cues is a long-standing idea in video analytics, and recent work on keyframe selection and on VLM-based surveillance analytics pursues related goals [2,3]. What is less often available is a complete, reproducible, offline implementation with a fixed measurement protocol on a specific low-power board, in which the gate, the VLM and the power measurement are all run on the device and compared with periodic querying under identical conditions. This paper provides one, and reports what it measures. We make no claim that the cascade itself is a new algorithm; it combines standard components, and its contribution is the pipeline, the protocol, and the measurements.
+
+The work is organised around three questions. (Q1) How many VLM calls, how much energy per detected event, and how much latency does a three-stage gate (frame differencing, structural similarity, detection with tracking) save relative to calling the VLM every 1, 2 or 5 s? (Q2) What does this cost in event-level F1, compared with periodic querying and with a periodic schedule given the same number of VLM calls as the gate? (Q3) Which gate stages matter? We state our claim in advance as ``equal event F1 at far lower cost'' (Section~\ref{sec:protocol}) and report the outcome against pass rules that were written before the held-out run.
+
+\textbf{Contributions.} (i) A modular, YAML-configured, fully offline pipeline (\texttt{gate/}, \texttt{vlm/}, \texttt{eval/}) with pluggable local VLM back-ends. (ii) An evaluation protocol with event-level matching rules shared by all methods, tegrastats-based energy and memory measurement, development-set threshold selection by a written rule, and a bootstrap interval for F1 differences. (iii) A measured comparison on an NVIDIA Jetson Orin Nano 8~GB with a 3B-parameter VLM, including two custom baselines and a stage ablation. (iv) A documented failure mode of the serving stack on 8~GB (prompt-cache growth in the VLM server) and its fix, which affects any long-running deployment of this kind.
+
+\section{Related Work}\label{sec:related}
+\textbf{Edge VLM cost.} Liao et al.\ characterise the energy of Qwen2-VL-2B on a Jetson Orin Nano Super and a Raspberry Pi~5 with an NPU, separating per-request fixed energy from output-length-dependent energy [4]. Duan et al.\ profile nine VLMs on Jetson Orin and AGX Thor and show that visual prefill dominates energy under continuous perception, and they propose frame reuse and routing as remedies [1]. Both motivate gating the model; neither implements and evaluates a gate end to end on event ground truth.
+
+\textbf{Reducing VLM calls on video.} Keyframe-selection methods for long-video understanding choose a small set of informative frames for a model that is queried about a stored video [2]; they address an offline, query-conditioned setting, not an always-on camera that must decide when to call the model. BLUE suppresses static background in fixed-camera surveillance video and evaluates the effect on VLM captioning of VIRAT and CHAD clips [3]. Our setting differs in that we decide online, per frame, whether to invoke the model at all, and we measure calls, latency and energy on the target board.
+
+\textbf{Components we reuse.} Frame differencing and the structural similarity index (SSIM) [5] are classical change cues. We use a YOLOv8-nano detector [6] with the ByteTrack association scheme [7] to turn detections into persistent identities, and Qwen2.5-VL-3B-Instruct [8] served by llama.cpp [9] as the VLM.
+
+\section{Method}\label{sec:method}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize, node distance=7mm,
+  box/.style={draw, rounded corners=1pt, minimum height=8mm, minimum width=17mm, align=center, fill=gray!8},
+  arr/.style={-{Stealth[length=1.6mm]}, thick}]
+\node[box] (in) {Video\\frames};
+\node[box, right=of in] (s1) {1. Frame\\difference};
+\node[box, right=of s1] (s2) {2. SSIM\\(8$\times$8 grid)};
+\node[box, right=of s2] (s3) {3. YOLO-n\\+ ByteTrack};
+\node[box, right=of s3] (ev) {Event score,\\key-frames};
+\node[box, right=of ev, fill=gray!25] (vlm) {Local VLM\\(JSON record)};
+\draw[arr] (in)--(s1); \draw[arr] (s1)--(s2); \draw[arr] (s2)--(s3); \draw[arr] (s3)--(ev); \draw[arr] (ev)--(vlm);
+\node[below=3mm of s2, align=center] (no) {a stage runs only if every earlier stage fired;\\otherwise the frame is dropped};
+\end{tikzpicture}
+\caption{Pipeline. Frames are sampled at 5~Hz and passed through a cascade of three stages. Frames that pass all stages are scored and grouped into events; only the highest-scoring key-frame of each event is sent to the VLM.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Cascaded Event Gate}\label{sec:gate}
+Frames are sampled at $f_g = 5$~Hz and resized to 320 px width for the gate. Let $g_t$ be the grey-scale frame at time $t$ and $g_{t-1}$ the previous sampled frame. A stage fires or not; the next stage is evaluated only if the current one fired.
+
+\textit{Stage 1, frame differencing.} Let $c_t$ be the fraction of pixels with $|g_t - g_{t-1}| > \tau_p$ ($\tau_p=25$). The stage fires if $c_t \ge \theta_d$.
+
+\textit{Stage 2, SSIM.} We compute the SSIM map [5] (11$\times$11 Gaussian window, $\sigma = 1.5$) between $g_t$ and $g_{t-1}$, average it in each cell of an $8 \times 8$ grid, and take the worst cell $s_t$. The stage fires if $s_t < \theta_s$. Pooling per cell is necessary: the global mean of the SSIM map barely moves when a small object enters a large scene, whereas global illumination changes lower every cell only mildly because SSIM is normalised for luminance and contrast.
+
+\textit{Stage 3, detection and tracking.} A YOLOv8-nano detector (input 320 px, confidence 0.30) feeds ByteTrack as implemented in the Ultralytics library. The stage fires when a track is confirmed (seen in $m=2$ evaluated frames) or when the horizontal centre of an existing track moved by more than $\theta_m$ of the frame width since its last evaluation. Because the stage runs only on frames that passed stages 1--2, the tracker sees a subsampled stream; this is a property of any cascade and is reported, not corrected.
+
+\subsection{Event Scoring and Key-Frame Selection}\label{sec:events}
+A frame that passes all enabled stages receives the score
+\begin{equation}
+ e_t = w_d \min\!\left(\frac{c_t}{4\theta_d},1\right) + w_s\,(1-s_t) + w_t\,n_t,
+ \tag{1}
+\end{equation}
+where $n_t$ is the number of newly confirmed plus moved tracks, and terms of stages that did not run are omitted ($w_d=w_s=w_t=1$). Fired frames are grouped into events: an event closes when no frame has fired for 1.5~s or after 10~s. Of the frames in an event, the top-scoring one is kept (the configuration allows $k$ key-frames at least 0.5~s apart; we use $k=1$), so the VLM is called at most once per event and its record is stamped with the key-frame time. Because an event closes only after the quiet interval, the call happens about 1.5~s after the last activity; Section~\ref{sec:discussion} discusses this latency.
+
+\subsection{VLM Back-End and Event Record}\label{sec:vlm}
+The \texttt{vlm/} package defines a back-end interface that maps JPEG bytes and a prompt to text, with llama.cpp (OpenAI-compatible server), Ollama, and a mock back-end for tests; all communicate over localhost. The record is a JSON object with the fields \textit{timestamp, objects, action, description, confidence}. In the llama.cpp back-end the output is constrained by a JSON schema (bounded list length and string length), because in preliminary runs small models otherwise ignored the format instruction or looped on repeated list items until the token limit. Output that still fails to parse is stored as a no-event record flagged \texttt{parse\_error}, and the number of such records is reported.
+
+\subsection{Baselines and Ablation}\label{sec:baselines}
+\textit{Periodic} baselines send the frame nearest to $t = 0, T, 2T,\dots$ with $T \in \{1,2,5\}$~s. We add two custom baselines built from the same parts: \textit{periodic-matched}, a periodic schedule whose period is the video duration divided by the number of VLM calls the full gate made, so both use the same VLM budget; and \textit{diff-only}, stage 1 alone with its threshold selected on the development set by the same rule as the gate. The ablation removes each stage in turn from the chain with all other thresholds fixed (removing stage 1 means SSIM runs on every sampled frame).
+
+\section{Experimental Setup}\label{sec:setup}
+\subsection{Hardware and Software}
+All timings, memory and energy figures were measured on one NVIDIA Jetson Orin Nano 8~GB (JetPack 6, MAXN\_SUPER power mode, no internet access). The VLM is Qwen2.5-VL-3B-Instruct in Q4\_K\_M quantisation with a Q8\_0 vision projector, served by llama.cpp (\texttt{llama-server}, all layers on the GPU, context 2048, one slot, temperature 0, at most 200 new tokens, input images resized to 448 px width). The prompt-cache of the server is disabled (Section~\ref{sec:discussion}). The detector and tracker run on the same board via Ultralytics 8.4. The same server instance and configuration serve every method.
+
+\subsection{Data}\label{sec:data}
+We use four real, static-camera clips from the public Intel IoT sample-video collection [10]. The event type is ``a person is present'', and an event is a maximal interval with a person visible, with gaps of up to 1~s merged. Candidate intervals were proposed from per-second person counts of a different, larger detector (YOLOv8m) than the one in the gate, and boundaries were then checked by eye on one-frame-per-second contact sheets; the annotation is by the author and has no second annotator. The \emph{development} set (two clips, 111~s, 8 events: \texttt{people-detection} and \texttt{face-demographics-walking}) was used for all selection. The \emph{test} set (two clips, 215~s, \nTestEvents{} events: \texttt{one-by-one-person-detection} and \texttt{worker-zone-detection}) was run only with frozen settings. The clips depict two scenes (an indoor hall and an industrial floor); persons often stand still for tens of seconds, so events are long relative to the matching tolerance.
+
+\subsection{Metrics}\label{sec:metrics}
+VLM records with confidence $\ge 0.3$ whose action is not ``none'' (or a synonym) are positive. Positive records closer than 2~s are merged into one predicted event, the same rule for every method, so that dense periodic polling cannot inflate the false-positive count by repetition. A predicted event is a true positive if it overlaps a not-yet-matched ground-truth interval extended by $\pm 1$~s (greedy one-to-one matching; labels are not compared). Precision $P$, recall $R$ and $F_1 = 2PR/(P+R)$ are pooled over the test videos. \emph{Call reduction} is
+\begin{equation}
+ \rho = 100\,\bigl(1 - N_{\text{calls}} / N_{\text{calls}}^{1\,\text{s}}\bigr),
+ \tag{2}
+\end{equation}
+relative to the periodic 1~s run on the same videos. Latency is the wall time of one VLM request (P50 and P95 over all calls). Peak RAM is the maximum of the ``RAM used'' field of \texttt{tegrastats} (system-wide, so it includes the VLM server) sampled every 200~ms during the processing loop. Energy is $E=\sum_i P_i\,\Delta t$ with $P_i$ the VDD\_IN power reading and $\Delta t=0.2$~s; energy per event is $E$ divided by the number of predicted events (true plus false positives). Energy covers the whole loop, is not idle-subtracted, and includes the VLM server's idle draw while it waits.
+
+\subsection{Protocol}\label{sec:protocol}
+The claim, thresholds, selection rule and pass rules were written down (file \texttt{PROTOCOL.md} in the code release) before the held-out run. The grid in Table~\ref{tab:grid} was swept on the development set only. The selection rule picks the grid point with the highest development call reduction among points with development $F_1 \ge 0.85$. Pass rules on the test set are: (P1) call reduction $\ge 80\%$ against periodic 1~s; (P2) the lower bound of the 95\% interval of $F_1(\text{gate})-F_1(\text{periodic 1 s})$ is at least $-0.15$ (non-inferiority); (P3) for the word ``beats'', the lower bound of $F_1(\text{gate})-F_1(\text{periodic-matched})$ exceeds zero; (P4) energy per event below periodic 1~s. The interval is a bootstrap (2000 resamples) that resamples ground-truth events jointly for the two methods (paired recall) and predicted events independently per method (conservative). The test pipeline is repeated three times on the same board; because decoding is deterministic, $F_1$ and call counts are expected to be identical across repeats, which we check, and the repeats quantify variation in latency, memory and energy. There is a single data split, so this is not an analysis of data variability.
+
+\begin{table}[H]
+\tablesize{\footnotesize}
+\caption{Development-set grid. The gate grid is the Cartesian product; the diff-only grid is one-dimensional.}
+\label{tab:grid}
+\begin{tabularx}{\textwidth}{lC}
+\toprule
+\textbf{Parameter} & \textbf{Values}\\
+\midrule
+Diff.\ changed fraction $\theta_d$ (gate and diff-only) & 0.002, 0.005, 0.01, 0.02 (diff-only also 0.05, 0.1)\\
+SSIM threshold $\theta_s$ (gate) & 0.80, 0.90, 0.95\\
+Track motion $\theta_m$ (gate) & 0.02, 0.05\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Results}\label{sec:results}
+All numbers in this section are generated from the run outputs by \texttt{scripts/make\_paper.py}. Test-set rows are the mean $\pm$ standard deviation over three repeats on the same board. ``F1'' is the locked metric of Section~\ref{sec:metrics}. ``F1 (dup-tol.)'' is a secondary metric added after the held-out run (Section~\ref{sec:deviation}): a predicted event that overlaps an already-matched ground-truth event is treated as a duplicate instead of a false positive.
+
+\subsection{Development-Set Selection}
+On the development set the selection rule chose $\theta_d = \Tsel{gate}{min_changed_frac}$, $\theta_s = \Tsel{gate}{threshold}$ and $\theta_m = \Tsel{gate}{min_motion}$ for the gate, and $\theta_d = \Tsel{diff_only}{min_changed_frac}$ for the diff-only baseline. At these settings the development F1 was \Td{gate(sel)}{f1} for the gate with \Td{gate(sel)}{vlm_calls} calls (\Td{gate(sel)}{call_reduction_pct}\% reduction) and \Td{diff_only(sel)}{f1} for diff-only with \Td{diff_only(sel)}{vlm_calls} calls. The SSIM threshold did not change any development result within the swept range. These figures only document the selection; they are not results.
+
+\subsection{Test Set: Accuracy and Calls}
+Table~\ref{tab:main} compares the methods on the held-out clips (\nTestEvents{} events). Periodic 1~s detects every event and produces no false positive under the locked metric ($F_1 = \Tv{periodic_1s}{f1}$), at the price of \Tv{periodic_1s}{vlm_calls} VLM calls. The gate cut the number of calls to \Tv{gate}{vlm_calls}, a reduction of \Tv{gate}{call_reduction_pct}\%, and retained full recall (\Tv{gate}{recall}) but with lower precision (\Tv{gate}{precision}), giving a locked F1 of \Tv{gate}{f1}. The periodic schedules with 2~s and 5~s periods also reach recall 1 but have the lowest locked precision (\Tv{periodic_2s}{precision} and \Tv{periodic_5s}{precision}). This low precision does not come from wrong VLM answers but from the evaluation rule: records of one long event that are spaced further apart than the merge gap are counted as separate predicted events (Section~\ref{sec:deviation}), which is why the duplicate-tolerant column is shown. Under it, the periodic schedules score \Tv{periodic_2s}{f1_dup} and \Tv{periodic_5s}{f1_dup}, the gate \Tv{gate}{f1_dup}, the diff-only baseline \Tv{diff_only}{f1_dup} and periodic-matched \Tv{periodic_matched}{f1_dup}.
+
+\begin{table}[H]
+\tablesize{\footnotesize}
+\caption{Test-set accuracy and VLM calls (mean $\pm$ SD over three repeats; F1 and call counts do not vary between repeats). F1 is the locked metric. F1 (dup-tol.) counts repeated positive predictions inside an already-matched ground-truth event as duplicates rather than false positives; it was added after the held-out run. Call reduction is relative to periodic 1~s.}
+\label{tab:main}
+\input{paper/tab_main}
+\end{table}
+
+Figure~\ref{fig:pareto} places the frozen test points against the development sweep, and Fig.~\ref{fig:timeline} shows when each method called the VLM. As the timeline shows, the gate calls the VLM when a person arrives and, in many cases, again when one leaves; between these, a person who stands still produces no change and no call.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.62\textwidth]{paper/figs/pareto.pdf}
+\caption{Call reduction versus event F1 (locked metric). Grey: gate configurations of the development sweep; line: their Pareto front. Markers: frozen configurations on the held-out test set (repeat 1).}
+\label{fig:pareto}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{paper/figs/timeline.pdf}
+\caption{VLM calls on the test videos (repeat 1). Grey bands are ground-truth events; each tick is one VLM call. P5: periodic 5~s; Pm: periodic-matched; D: diff-only; Gate: full gate.}
+\label{fig:timeline}
+\end{figure}
+
+\subsection{Test Set: Pass Rules}
+Table~\ref{tab:rules} lists the outcome of the pre-registered rules. P1 and P4 hold under both metrics. P2 (non-inferiority to periodic 1~s, margin 0.15) \textbf{fails} under the locked metric: the F1 difference is \Tci{periodic_1s}. Under the duplicate-tolerant metric the difference is \Tci{periodic_1s_dup} and P2 holds, but that metric was defined after the results were known and is therefore exploratory. P3 fails under both: the gate is not distinguishable from a periodic schedule with the same number of calls (difference \Tci{periodic_matched} locked, \Tci{periodic_matched_dup} duplicate-tolerant) or from the diff-only baseline (\Tci{diff_only} and \Tci{diff_only_dup}). We therefore do not claim that the gate beats a cheaper schedule, and the stated claim ``equal F1 at far lower cost'' is supported only under the post-hoc metric.
+
+\begin{table}[H]
+\tablesize{\footnotesize}
+\caption{Pass rules from the locked protocol. P1: call reduction $\ge 80\%$. P2: lower 95\% bound of $F_1(\text{gate})-F_1(\text{periodic 1 s}) \ge -0.15$. P3: lower bound of $F_1(\text{gate})-F_1(\text{periodic-matched}) > 0$. P4: energy per predicted event below periodic 1~s.}
+\label{tab:rules}
+\begin{tabularx}{\textwidth}{lCC}
+\toprule
+\textbf{Rule} & \textbf{Locked metric} & \textbf{Duplicate-tolerant (post-hoc)}\\
+\midrule
+P1 call reduction & \Trule{P1} & \Trule{P1_dup}\\
+P2 non-inferior to periodic 1~s & \Trule{P2} & \Trule{P2_dup}\\
+P3 beats periodic-matched & \Trule{P3} & \Trule{P3_dup}\\
+P4 energy per predicted event & \Trule{P4} & \Trule{P4_dup}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Test Set: Latency, Memory and Energy}
+Table~\ref{tab:cost} gives the on-device costs. VLM latency per call is the same for every method (median about \Tv{periodic_1s}{lat_p50_s}~s, P95 about \Tv{periodic_1s}{lat_p95_s}~s for periodic 1~s), because one call always encodes one image and generates one short record; the gate changes how often the model is called, not what a call costs. System-wide peak RAM is about 6.5~GB for all methods, i.e.\ most of the 8~GB, which is consistent with the resident model and its projector dominating; the gate adds no measurable memory (\Tv{gate}{peak_ram_mb} MB against \Tv{periodic_1s}{peak_ram_mb} MB). Total energy of the processing loop falls with the number of calls: \Tv{gate}{energy_j}~J for the gate against \Tv{periodic_1s}{energy_j}~J for periodic 1~s, a factor of \EnergyRatioGate, and \Tv{diff_only}{energy_j}~J for diff-only (factor \EnergyRatioDiff). The gate's energy equals that of the periodic-matched schedule with the same call budget (\Tv{periodic_matched}{energy_j}~J): the gating computation is negligible next to the VLM calls, so the energy saving is the call saving. Dividing by the fixed number of ground-truth events gives \Tv{gate}{energy_j_per_gt_event}~J per event for the gate and \Tv{periodic_1s}{energy_j_per_gt_event}~J for periodic 1~s. Energy is the whole-board VDD\_IN reading including the idle draw of the model server, not idle-subtracted.
+
+\begin{table}[H]
+\tablesize{\footnotesize}
+\caption{Test-set cost on the Jetson Orin Nano 8~GB (mean $\pm$ SD over three repeats). Latency is per VLM call. Peak RAM is system-wide (tegrastats). Energy is the sum of VDD\_IN power over the processing loop; the last column divides it by the number of ground-truth events in the test set.}
+\label{tab:cost}
+\input{paper/tab_cost}
+\end{table}
+
+\subsection{Ablation}
+Table~\ref{tab:abl} removes one stage at a time at the frozen thresholds. Removing SSIM or detection leaves the number of calls and the locked F1 unchanged (\Tv{abl_no_ssim}{vlm_calls} and \Tv{abl_no_detect}{vlm_calls} calls against \Tv{gate}{vlm_calls}); removing frame differencing changes it by one call (\Tv{abl_no_diff}{vlm_calls}). In other words, on these clips the later stages left the VLM call schedule unchanged. The cost of the later stages is small but not zero: per evaluated frame, stage 1 takes \Tms{diff}~ms, SSIM \Tms{ssim}~ms and detection with tracking \Tms{detect}~ms; the gate fired on \FireRate\% of the \gateFrames{} sampled frames, and the detector ran on \DetectShare\% of them.
+
+\begin{table}[H]
+\tablesize{\footnotesize}
+\caption{Stage ablation on the test set at frozen thresholds (mean $\pm$ SD over three repeats). ``Gate $-$ X'' removes stage X from the chain.}
+\label{tab:abl}
+\input{paper/tab_abl}
+\end{table}
+
+\section{Deviations from the Protocol}\label{sec:deviation}
+After the held-out run we found that the locked merge rule (records closer than 2~s form one predicted event) coincides with the 2~s polling period and is shorter than the 5~s period, so repeated correct calls inside one long event were counted as false positives by the one-to-one matcher. We kept the locked metric as primary and added the duplicate-tolerant metric as a secondary, exploratory one; the locked numbers were reproduced exactly by rescoring the raw outputs. We also added energy per ground-truth event because the locked denominator (predicted events) inherits the same artefact. All deviations are listed in the deviation log of \texttt{PROTOCOL.md}.
+
+
+\section{Discussion}\label{sec:discussion}
+\textbf{What the evidence supports.} On four real clips the gate reduced VLM calls by about \Tv{gate}{call_reduction_pct}\% and total energy by a factor of \EnergyRatioGate{} relative to calling the VLM every second, and it detected all \nTestEvents{} test events. These cost savings are large, certain (they are counts and measured energy) and expected, since periodic 1~s calls the model on every second of mostly static footage. The accuracy side is weaker. Under the locked metric the gate loses precision and fails the non-inferiority rule; the duplicate-tolerant metric attributes most of this to repeated or departure-triggered calls rather than to wrong answers, but that conclusion rests on a metric defined after the fact and on \nTestEvents{} events, and the confidence intervals are wide.
+
+\textbf{Gate versus a cheaper schedule.} The most informative comparisons are those at equal budget. The gate is statistically indistinguishable from a periodic schedule with the same number of calls and from a one-stage frame-difference gate, in accuracy and in energy. We therefore have no evidence that the full cascade is better than its first stage on this data. A plausible reason is that the clips are static-camera scenes with large, slowly appearing foreground objects, the case in which frame differencing is already almost sufficient; scenes with lighting changes, moving foliage or camera shake are where SSIM and detection are expected to matter, and our data cannot say whether they do. The detection stage ran on \DetectShare\% of frames at \Tms{detect}~ms each, so it did not pay for itself here in either accuracy or energy.
+
+\textbf{Event semantics.} The gate fires on change: when a person arrives, and again when one leaves. The ground truth marks presence. A person standing still for twenty seconds is therefore a single event for the annotator, one call for the gate (at arrival), and many positive calls for periodic polling. This mismatch is inherent to change-based gating and is not an evaluation quirk that can be tuned away; a deployment that must report how long a person stays needs a second trigger (a heartbeat call, or a slow periodic schedule that runs only while a track is active), which we did not evaluate.
+
+\textbf{Latency of the alert.} The gate closes an event after 1.5~s without activity, so the VLM call and its roughly \Tv{gate}{lat_p50_s}~s of generation begin about 1.5~s after the last change. Periodic polling has no such grouping delay but, on average, waits half its period for the next sample. We did not measure alert delay and do not claim one is lower.
+
+\textbf{Memory and serving.} On an 8~GB board the resident 3B model and its projector use most of the memory. During this work the llama.cpp server was killed by the kernel out-of-memory handler in long runs (the kernel log shows the kill, with a resident size of 6.4~GB). We attribute this to its default prompt cache (8~GiB), which grows with the number of requests: after starting the server with the cache disabled its resident size stayed near 4.4~GB for the whole run. Any always-on deployment of this kind should bound the server cache explicitly.
+
+\textbf{Limitations.} There are four clips in two scenes, \nTestEvents{} test events and one VLM. Ground truth was annotated by the author with machine assistance and no second annotator. Event matching uses time only; the VLM's text was not graded. The three repeats share the same data and decoding is deterministic, so they measure device variation only. The energy figures include the model server's idle draw and cover only the processing loop. The detector and VLM were used as released, with no fine-tuning, and the gate thresholds were selected on only 8 development events, which is why several grid points tie.
+
+\section{Conclusions}\label{sec:conclusions}
+We built and measured a fully offline pipeline on a Jetson Orin Nano 8~GB that sends only key-frames of detected events to a local 3B VLM. Compared with calling the VLM every second, it used about \Tv{gate}{call_reduction_pct}\% fewer calls and \EnergyRatioGate{} times less energy on held-out real footage, while detecting every event. Whether it keeps accuracy depends on the metric: it fails the pre-registered non-inferiority rule under the locked event metric and passes under a duplicate-tolerant metric defined after the fact. It did not beat a periodic schedule or a single-stage difference gate with the same call budget, and the SSIM and detection stages had no measurable effect on these clips. The practical conclusion is narrow: for static cameras and long-lived events, a frame-difference trigger with a local VLM captures most of the saving on this board; the benefit of the heavier stages, and the accuracy cost under other event definitions, remain to be shown on larger and more varied data. All code, configuration, annotations and raw outputs are released to reproduce every number.
+
+\section*{Statements}
+\acknowledgement{Parts of the pipeline code, the analysis scripts and the wording of this manuscript were produced with the assistance of an AI coding assistant (Claude, Anthropic) operated by the author, who reviewed and is responsible for all content. The assistant was not used to create or alter any data; every number in the paper is generated by a script from the recorded run outputs. Experiments in this work were run and tracked with OpenResearch [11]. An independent review of the code and raw outputs was obtained from a second AI model on a different vendor's platform; its findings were checked by the author against the code and data.}
+\funding{The author received no specific funding for this study.}
+\availabilityofdataandmaterials{The code, configuration, annotations, locked protocol and raw run outputs (all VLM records, call logs and tegrastats summaries) are provided as Supplementary Materials. The video clips are publicly available from the Intel IoT sample-video collection [10] and the annotations refer to their file names.}
+\ethicsapproval{Not applicable. The study uses publicly available video clips; no new data on human subjects were collected.}
+\conflictsofinterest{The author declares no conflicts of interest.}
+\supplementary{The code release (\texttt{gate/}, \texttt{vlm/}, \texttt{eval/}, \texttt{scripts/reproduce.py}, \texttt{PROTOCOL.md}, \texttt{configs/default.yaml}), the ground-truth annotation files and the raw run outputs used for every table and figure.}
+
+\reftitle{References}
+\begin{thebibliography}{99}
+\bibitem{ref-1} Duan Y, Wang M, Guo A, Peng B. From single-shot QA to continuous perception: revisiting the energy composition and optimization boundary of edge VLMs. arXiv:2611.00036. 2026.
+\bibitem{ref-2} Zhang J, Luo P, Tang C, Shi Y, Li XY. Coverage-driven adaptive keyframe selection for video understanding. arXiv:2608.00714. 2026.
+\bibitem{ref-3} Baid S, James A, Chachra S, Sinha N, Kislay K. BLUE: semantics-preserving video compression for efficient vision-language surveillance analytics. arXiv:2607.19515. 2026.
+\bibitem{ref-4} Liao J, Kondle H, Liu D, Gu Z. Seeing at the edge: energy characterization of vision-language model inference on edge platforms. arXiv:2610.20136. 2026.
+\bibitem{ref-5} Wang Z, Bovik AC, Sheikh HR, Simoncelli EP. Image quality assessment: from error visibility to structural similarity. IEEE Trans Image Process. 2004;13(4):600--12. doi:10.1109/TIP.2003.819861.
+\bibitem{ref-6} Jocher G, Chaurasia A, Qiu J. Ultralytics YOLOv8 [software]. 2023. Available from: \url{https://github.com/ultralytics/ultralytics}.
+\bibitem{ref-7} Zhang Y, Sun P, Jiang Y, Yu D, Weng F, Yuan Z, et al. ByteTrack: multi-object tracking by associating every detection box. In: Avidan S, Brostow G, Ciss\'e M, Farinella GM, Hassner T, editors. Computer Vision -- ECCV 2022. Cham: Springer; 2022. p. 1--21. doi:10.1007/978-3-031-20047-2\_1.
+\bibitem{ref-8} Bai S, Chen K, Liu X, Wang J, Ge W, Song S, et al. Qwen2.5-VL technical report. arXiv:2502.13923. 2025.
+\bibitem{ref-9} Gerganov G, et al. llama.cpp: LLM inference in C/C++ [software]. Available from: \url{https://github.com/ggml-org/llama.cpp}.
+\bibitem{ref-10} Intel IoT DevKit. sample-videos [dataset]. Available from: \url{https://github.com/intel-iot-devkit/sample-videos}.
+\bibitem{ref-11} alphaXiv. OpenResearch: the local-first harness and workspace for research agents [software]. 2026. Available from: \url{https://github.com/alphaXiv/OpenResearch}.
+\end{thebibliography}
+
+\end{document}
