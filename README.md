@@ -26,7 +26,7 @@ python scripts/reproduce.py --smoke --out results_smoke   # synthetic video, moc
 # real run (protocol in PROTOCOL.md): DEV/TEST dirs hold <name>.mp4 + <name>.json (GT)
 python scripts/reproduce.py --dev DEV --test TEST --out results --set vlm.backend=llamacpp
 python scripts/reproduce.py --dev DEV --test TEST --out results --resume --set vlm.backend=llamacpp eval.power=false  # rescore saved outputs only
-python scripts/make_paper.py --results results --test results/gt_test   # tables/figures/numbers for paper.tex
+python scripts/make_paper.py --results results --test results/gt_test --videos TEST   # TEST holds the test .mp4 files (durations)   # tables/figures/numbers for paper.tex
 pdflatex paper.tex && pdflatex paper.tex
 ```
 Single pieces:

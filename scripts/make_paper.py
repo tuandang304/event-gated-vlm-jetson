@@ -79,12 +79,14 @@ def main():
     ev = sum(len(json.loads(v.read_text())["events"]) for v in vids)
     m.append(rf"\def\nTestEvents{{{ev}}}")
     # per-stage cost and gate fire rates, from the full-gate runs of repeat 0
-    gr = [json.loads(f.read_text())["gate"] for f in sorted((R / "test_rep0" / "gate").glob("*.json"))]
+    gr = [json.loads(f.read_text())["gate"] for rep in sorted(R.glob("test_rep*")) for f in sorted((rep / "gate").glob("*.json"))]
     for st in ("diff", "ssim", "detect"):
         n, t = sum(g["stage_runs"][st] for g in gr), sum(g["stage_s"][st] for g in gr)
         m.append(rf"\expandafter\def\csname ms@{st}\endcsname{{{1000 * t / n:.2f}}}")
         m.append(rf"\expandafter\def\csname runs@{st}\endcsname{{{n}}}")
-    m.append(rf"\def\gateFrames{{{sum(g['frames'] for g in gr)}}}\def\gateFired{{{sum(g['fired'] for g in gr)}}}")
+    nrep = len(sorted(R.glob("test_rep*")))
+    m.append(rf"\def\gateFrames{{{sum(g['frames'] for g in gr) // nrep}}}\def\gateFired{{{sum(g['fired'] for g in gr) // nrep}}}")
+    m.append(rf"\def\SsimRej{{{sum(g['stage_runs']['ssim'] - g['stage_runs']['detect'] for g in gr) // nrep}}}\def\SsimRuns{{{sum(g['stage_runs']['ssim'] for g in gr) // nrep}}}")
     import cv2
     from math import comb
     T = sum(cv2.VideoCapture(str(v)).get(7) / cv2.VideoCapture(str(v)).get(5) for v in sorted(Path(a.videos).glob("*.mp4")))
@@ -115,8 +117,12 @@ def main():
     m.append(rf"\def\GatePos{{{pos}}}\def\GateCalls{{{len(recs)}}}")
     gt_n = sum(len(json.loads(f.read_text())["events"]) for f in Path(R / "gt_test").glob("*.json"))
     m.append(rf"\def\RecallLo{{{cp_lo(gt_n, gt_n):.2f}}}")
+    ev_all = [e for f in Path(R / "gt_test").glob("*.json") for e in json.loads(f.read_text())["events"]]
+    m.append(rf"\def\NLong{{{sum(e['t_end'] - e['t_start'] >= 11 for e in ev_all)}}}")
     mm_ = {r["method"]: r for r in main_r}
     wl = lambda k: mean(mm_[k]["energy_j"]) + idle * max(0.0, T - mean(mm_[k]["wall_s"]))
+    vnames = [v.stem for v in sorted(Path(a.videos).glob("*.mp4"))]
+    m.append(rf"\def\DiffVsGatePct{{{100 * (1 - wl('diff_only') / wl('gate')):.0f}}}\def\PeriodMatched{{{T / sum(len(json.loads((R / 'test_rep0' / 'gate' / f'{vn}.json').read_text())['calls']) for vn in vnames):.2f}}}")
     m.append(rf"\def\RatioWinOne{{{wl('periodic_1s') / wl('gate'):.1f}}}\def\RatioWinFive{{{wl('periodic_5s') / wl('gate'):.2f}}}")
     for k_, r_ in mm_.items():
         wall = mean(r_["wall_s"])
@@ -149,7 +155,7 @@ def main():
     table(main_r, cols, ["Method", "F1", "F1 (dup-tol.)", "Prec.", "Recall", "VLM calls", "Call red. (\\%)"], "tab_main.tex")
     table(abl_r, cols, ["Variant", "F1", "F1 (dup-tol.)", "Prec.", "Recall", "VLM calls", "Call red. (\\%)"], "tab_abl.tex")
     cols2 = ["method", "lat_p50_s", "peak_ram_mb", "wall_s", "rtf", "energy_j", "energy_win", "energy_j_per_gt_event"]
-    table(main_r, cols2, ["Method", "P50 lat. (s)", "Peak RAM (MB)", "Wall (s)", "Wall / video", "Energy loop (J)", "Energy 215 s window (J)", "J / GT event"], "tab_cost.tex")
+    table(main_r, cols2, ["Method", "P50 lat. (s)", "Peak RAM (MiB)", "Wall (s)", "Wall / video", "Energy loop (J)", "Energy 215 s window (J)", "J / GT event"], "tab_cost.tex")
 
     # --- Pareto
     sw = rows(R / "dev" / "sweep_gate.csv")
@@ -157,7 +163,7 @@ def main():
     ax.scatter([float(r["call_reduction_pct"]) for r in sw], [float(r["f1"]) for r in sw], c="0.75", s=14, label="Gate, dev sweep")
     pts = sorted(((float(r["call_reduction_pct"]), float(r["f1"])) for r in sw))
     front = [p for p in pts if not any(q[0] >= p[0] and q[1] >= p[1] and q != p for q in pts)]
-    ax.plot(*zip(*front), "-", c="0.4", lw=0.8, label="Dev Pareto front")
+    ax.scatter(*zip(*front), s=60, facecolors="none", edgecolors="0.3", lw=0.8, label="Dev Pareto front (non-dominated)")
     mk = {"Periodic 1 s": "s", "Periodic 2 s": "s", "Periodic 5 s": "s", "Periodic (matched)": "D", "Diff-only gate": "^", "Full gate": "o"}
     for r in main_r:
         ax.scatter(mean(r["call_reduction_pct"]), mean(r["f1"]), marker=mk[r["method"]], s=34, zorder=3, label=f"Test: {r['method']}")
@@ -179,7 +185,7 @@ def main():
             ax.vlines([c["t"] for c in run["calls"]], i - 0.35, i + 0.35, lw=0.9, color=f"C{i}")
         ax.set_yticks(range(len(meths)), [l for _, l in meths])
         ax.set_title(v.stem, fontsize=7, loc="left")
-        ax.set_xlim(0, None)
+        ax.set_xlim(-3, None)
     axes[-1, 0].set_xlabel("Time (s); grey = ground-truth events, ticks = VLM calls")
     fig.tight_layout()
     fig.savefig(out / "figs/timeline.pdf")

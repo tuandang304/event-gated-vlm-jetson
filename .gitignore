@@ -3,3 +3,8 @@ __pycache__/
 runs/
 *.egg-info/
 models/
+*.aux
+*.log
+*.out
+*.synctex.gz
+paper.pdf

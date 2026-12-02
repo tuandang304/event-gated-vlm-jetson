@@ -1,0 +1,6 @@
+Device: NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super (8 GB), power mode MAXN_SUPER
+OS/BSP: nvidia-l4t-core 39.2.1-20260806224157 (/etc/nv_tegra_release: R39, REVISION 2.1), kernel 6.8.12-1021-tegra, no internet
+Python 3.12.3; venv: ultralytics 8.4.192, torch 2.12.0+cu132, opencv 5.1.0, numpy 2.5.5, lapx 0.13.1 (offline wheel)
+llama.cpp llama-server: version 1.0.0-dev (build 1, commit 12d47ba), CUDA, GNU 13.3.0 aarch64
+Server flags: -m Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf --mmproj mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf --port 8080 -c 2048 -np 1 -ngl 99 --cache-ram 0
+Detector: yolov8n.pt (Ultralytics release v8.3.0 asset); ByteTrack: ultralytics bytetrack.yaml defaults
