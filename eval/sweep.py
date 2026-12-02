@@ -1,16 +1,15 @@
-"""Threshold sweep -> CSV + Pareto plot (call reduction vs F1). VLM outputs are cached on disk
-per (image, prompt), so a sweep calls the VLM only for new keyframes. Power is off in sweeps."""
+"""Threshold sweep on the DEV set -> CSV rows. VLM outputs are cached on disk per (image, prompt), so a
+sweep calls the VLM only for new keyframes. Cached latency is replayed and power is off: only F1 and
+call counts from sweeps are measurements."""
 import csv
 import itertools
 from pathlib import Path
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-
 from eval import config as C
 from eval.evaluate import summarize
 from eval.runner import run_all
+
+LISTS = ("pred_tp", "gt_hit")
 
 
 def pareto(rows):
@@ -21,29 +20,22 @@ def pareto(rows):
         key=lambda r: r["call_reduction_pct"])
 
 
-def sweep(cfg, videos, gt, ref_dir, out_dir, cache):
-    grid = cfg["sweep"]
+def select(rows, min_f1):
+    """Protocol rule: max call reduction among rows with F1 >= min_f1; ties -> higher F1, then grid order."""
+    ok = [r for r in rows if r["f1"] >= min_f1]
+    assert ok, f"no sweep point reaches dev F1 >= {min_f1}"
+    return max(ok, key=lambda r: (r["call_reduction_pct"], r["f1"]))  # max() keeps the first of equals
+
+
+def sweep(cfg, grid, videos, ref_dir, out_dir, cache, name):
     rows = []
     for vals in itertools.product(*grid.values()):
         ov = dict(zip(grid, vals))
         c = C.override(cfg, ov)
-        tag = "sweep/" + "_".join(f"{v}" for v in vals)
-        d = run_all(videos, "gate", tag, c, out_root=out_dir, cache=cache, power=False)
-        s = summarize(d, gt, c["eval"], ref_dir)
-        rows.append({**ov, **s})
-    out = Path(out_dir)
-    with open(out / "sweep.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, rows[0].keys())
+        d = run_all(videos, "gate", f"{name}/" + "_".join(map(str, vals)), c, out_root=out_dir, cache=cache, power=False)
+        rows.append({**ov, **summarize(d, videos, c["eval"], ref_dir)})
+    with open(Path(out_dir) / f"{name}.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, [k for k in rows[0] if k not in LISTS])
         w.writeheader()
-        w.writerows(rows)
-    front = pareto(rows)
-    plt.figure(figsize=(5, 4))
-    plt.scatter([r["call_reduction_pct"] for r in rows], [r["f1"] for r in rows], c="lightgray", label="sweep point")
-    plt.plot([r["call_reduction_pct"] for r in front], [r["f1"] for r in front], "o-", c="C0", label="Pareto front")
-    plt.xlabel("VLM call reduction vs periodic (%)")
-    plt.ylabel("event F1")
-    plt.legend()
-    plt.tight_layout()
-    plt.savefig(out / "pareto.png", dpi=150)
-    plt.close()
+        w.writerows({k: v for k, v in r.items() if k not in LISTS} for r in rows)
     return rows

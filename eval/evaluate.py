@@ -38,13 +38,29 @@ def match(pred, gt, tol):
     return tp, len(pred) - tp, len(gt) - tp
 
 
+def match_flags(pred, gt, tol):
+    """(pred_is_tp list, gt_is_hit list) for bootstrap."""
+    used, pf = set(), []
+    for a, b in pred:
+        hit = next((j for j, g in enumerate(gt) if j not in used and a <= g["t_end"] + tol and b >= g["t_start"] - tol), None)
+        if hit is not None:
+            used.add(hit)
+        pf.append(hit is not None)
+    return pf, [j in used for j in range(len(gt))]
+
+
 def summarize(run_dir, gt_dir, ec, ref_dir=None):
     tp = fp = fn = calls = ref_calls = 0
-    lat, energy, ram, wall = [], [], [], 0.0
+    lat, energy, ram, wall, perr, pflags, gflags = [], [], [], 0.0, 0, [], []
     for f in sorted(Path(run_dir).glob("*.json")):
         run = json.loads(f.read_text())
         gt = json.loads((Path(gt_dir) / f.name).read_text())["events"]
-        a, b, c = match(predicted_events(run["records"], ec), gt, ec["tolerance_s"])
+        pe = predicted_events(run["records"], ec)
+        a, b, c = match(pe, gt, ec["tolerance_s"])
+        pf, gf = match_flags(pe, gt, ec["tolerance_s"])
+        pflags += pf
+        gflags += gf
+        perr += sum(bool(r.get("parse_error")) for r in run["records"])
         tp, fp, fn = tp + a, fp + b, fn + c
         calls += len(run["calls"])
         lat += [x["latency_s"] for x in run["calls"]]
@@ -60,7 +76,8 @@ def summarize(run_dir, gt_dir, ec, ref_dir=None):
             "lat_p50_s": float(np.percentile(lat, 50)) if lat else NAN,
             "lat_p95_s": float(np.percentile(lat, 95)) if lat else NAN,
             "peak_ram_mb": float(np.max(ram)), "energy_j": total_e,
-            "energy_j_per_event": total_e / max(tp + fp, 1), "wall_s": wall}
+            "energy_j_per_event": total_e / max(tp + fp, 1), "wall_s": wall, "parse_errors": perr,
+            "pred_tp": pflags, "gt_hit": gflags}
 
 
 if __name__ == "__main__":
@@ -71,4 +88,5 @@ if __name__ == "__main__":
     ap.add_argument("--config", default="configs/default.yaml")
     a = ap.parse_args()
     ec = C.load(a.config)["eval"]
-    print(json.dumps(summarize(a.runs, a.gt, ec, a.ref or Path(a.runs).parent / "periodic_1s"), indent=1))
+    r = summarize(a.runs, a.gt, ec, a.ref or Path(a.runs).parent / "periodic_1s")
+    print(json.dumps({k: v for k, v in r.items() if k not in ("pred_tp", "gt_hit")}, indent=1))
