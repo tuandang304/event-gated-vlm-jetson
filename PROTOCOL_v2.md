@@ -142,4 +142,14 @@ definitions, distinct cameras per part, regime-C instance floor, instance-level 
 fixes, heartbeat/decoding/timing bugs, P2/P3/P5 statistics and recall guard, dev fallback, robustness of the run. Tables and figures are generated from the raw outputs.
 
 ## Deviation log
-(empty at freeze)
+All entries below were made after the freeze commit (0d12ff8). None changes a metric, a method, a split, a grid or a pass rule.
+1. (before any clip was processed) Python environment on the Jetson: the venv named at freeze (`~/venvs/bench`) was no longer
+   on the board, so every phase runs in `~/venvs/u830` (Python 3.12.3, ultralytics 8.3.0) with lapx and
+   matplotlib wheels in `~/evg/pylib` (commit a816809). The llama.cpp build, models, config and code are unchanged.
+2. (before any clip was processed) Data download: some MEVA clips sit in the next hour's folder on the public bucket;
+   `data/meva.py fetch` now tries hour and hour+1 (commit a816809). The clip list (`data/meva_split.json`) is unchanged.
+3. (dev phase, recorded as it happened) The pre-registered selection fallback (§4) was taken for all three swept methods:
+   no grid point reached pooled dev onset-F1 ≥ 0.8 (best: gate 0.781, diff-only 0.636, hist-only 0.067). This is the
+   written rule, not a deviation; it is listed here so the paper reports it.
+4. (operational) The full run was started by an on-board script after the dev-only run exited; it re-entered the dev
+   phase, which resumed from the saved outputs and selected the same points (`selected.json` unchanged).

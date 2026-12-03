@@ -1,0 +1,188 @@
+%Tech Science Press
+\documentclass[cmc,article,submit,oneauthor,pdftex]{Definitions/tsp}
+\input{Definitions/package}
+\include{Definitions/unicode}
+\continuouspages{}
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{0}
+\issuenum{0}
+\elocationid{0}
+\articlenumber{0}
+\pubyear{2026}
+\doiyear{2026}
+\copyrightyear{2026}
+\datereceived{Day Month Year}
+\dateaccepted{Day Month Year}
+\dateonlinefirst{}
+\datepublished{Day Month Year}
+\usepackage[T1]{fontenc}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+% Every number below comes from paper/v2/numbers2.tex, written by scripts/make_paper_v2.py from the run outputs.
+% Until that file exists, each number prints as a red "pending" marker.
+\newcommand{\pending}[1]{\textcolor{red}{[pending: #1]}}
+\IfFileExists{paper/v2/numbers2.tex}{\input{paper/v2/numbers2.tex}}{}
+\providecommand{\N}[1]{\pending{\detokenize{#1}}}
+\newcommand{\inputorpending}[2]{\IfFileExists{#1}{\input{#1}}{\pending{#2}}}
+\newcommand{\figorpending}[3]{\IfFileExists{#1}{\includegraphics[width=#2]{#1}}{\fbox{\parbox{0.9\linewidth}{\centering\pending{#3}}}}}
+
+\Title{Event-Gated Invocation of Small Vision-Language Models on a Jetson Orin Nano: A Pre-Registered Evaluation on Multi-Regime Surveillance Video}
+\Author{Author Name\textsuperscript{1,*}}
+\AuthorNames{Author Name}
+\address{\textsuperscript{1}Affiliation (Department, University/Institute), City, Country}
+\corres{Corresponding Author: Author Name. Email: author@institute.xxx}
+\abstract{\pending{abstract is written after the held-out results are generated}}
+\keyword{vision-language models; edge computing; event-driven inference; video surveillance; Jetson Orin Nano; energy efficiency; MEVA}
+
+\begin{document}
+
+\section{Introduction}\label{sec:intro}
+A vision-language model (VLM) of two to three billion parameters, quantised to four bits, now runs on an 8~GB embedded board such as the NVIDIA Jetson Orin Nano. On such a board it can turn a camera frame into a short structured description without sending video off the device. Each call is expensive, however. On our board the median call of a 3B model on a single 448-pixel frame takes \N{qwen25vl3b@periodic_5s@call_lat_p50}~s (Section~\ref{sec:res-cost}). A camera that asks the model about every frame, or about one frame per second, pays this cost whether or not anything is happening in the scene. In fixed-camera surveillance, the scene is empty or unchanged for much of the time.
+
+The usual answer in video analytics is to place cheap filters in front of the expensive model: frame differencing, background models, small classifiers or a detector decide which frames deserve the expensive model~\cite{kang2017noscope,li2020reducto,canel2019filterforward}. These systems were built for convolutional detectors and classifiers that answer a fixed query. A generative VLM is used differently: it is asked an open question (what is happening?), its output is text that must be parsed and checked, and on an embedded board one call costs far more than running a small detector on the same frame (Section~\ref{sec:res-cost}). Whether the old filtering recipe carries over to this setting, and at what loss in what the system reports, is an empirical question that depends on the scene. A filter that saves most calls in a quiet corridor may save nothing in a busy hall, and may fire constantly on foliage outdoors.
+
+This paper measures that trade-off on the target hardware under a protocol fixed before the test data were processed. We compare periodic invocation of a local VLM (every 1, 2 or 5~s) with an event gate: a cascade of an adaptive frame-difference test, a grid-pooled structural-similarity (SSIM) test and a YOLOv8-nano detector with ByteTrack, in which each stage runs only if the previous one fired. The gate groups fired frames into events and sends one key-frame per event to the VLM. We evaluate on twelve five-minute clips from twelve cameras of the MEVA dataset~\cite{corona2021meva}, selected in advance to cover three regimes: sparse activity, outdoor scenes with distractors, and dense activity. Ground truth is MEVA's activity annotation (\N{nInst} activity instances in the test set), so we can score both when the system alerts and whether its description names the right kind of activity.
+
+The questions are the following. (Q1) How many VLM calls, how much energy and how much latency does the gate save relative to periodic invocation, and does the saving depend on the scene regime? (Q2) What does this cost in detected activity instances, false alarms and description quality, compared with periodic invocation, with a periodic schedule given the same call budget as the gate, and with simpler triggers (frame difference only, colour histogram only, detector only)? (Q3) Which gate components matter, and does the result hold for three different small VLMs? We also run the model server for 45~minutes of continuous requests to test whether memory stays bounded on 8~GB.
+
+The contributions are: (i) an offline, configuration-driven pipeline for the Jetson Orin Nano with pluggable local VLM back-ends and JSON-schema-constrained output; (ii) an evaluation protocol with a spacing-invariant, instance-level detection metric, a fixed semantic rubric, an event-to-alert latency model validated by real-time runs, and pass rules with multiple-comparison correction written before the test run; (iii) measurements on 60~minutes of held-out video from twelve cameras with three VLMs, including two custom baselines, three simpler triggers and a component ablation; and (iv) a long-duration memory test of the serving stack. The cascade is assembled from standard components, and we do not claim it as a new algorithm. What is new is the measured answer to when gating a generative VLM pays off on an 8~GB board, reported against rules that the results could fail.
+
+\inputorpending{paper/v2/related.tex}{related work section (in preparation)}
+
+\section{Method}\label{sec:method}
+Figure~\ref{fig:overview} shows the pipeline. Frames are sampled from the video at $f_g = 5$~Hz and resized to 320~pixels wide for the gate. The gate is a chain of stages $\mathcal{S} = (S_0, S_1, S_2, S_3)$, each of which is enabled or disabled by configuration. On a sampled frame, the enabled stages are evaluated in order and the chain stops at the first stage that does not fire, so the expensive later stages run only on frames that passed the cheap earlier ones. The first sampled frame only initialises the references.
+
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/overview.pdf}{\textwidth}{pipeline overview figure}
+\caption{Pipeline. Stages run in order on frames sampled at 5~Hz; a stage that does not fire ends the evaluation of that frame. Fired frames are grouped into events, and each event sends one key-frame (optionally cropped to the triggering tracks) to the local VLM, whose output is constrained to a JSON schema. The periodic baselines send one frame every $T$ seconds to the same server.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Gate stages}\label{sec:stages}
+Let $g_t$ be the grey-scale gate frame at sampled time $t$ and $g_{t^-}$ the previous sampled frame.
+
+\textit{Stage 0, colour histogram (baseline only).} The Bhattacharyya distance between the normalised $16\times8$ hue--saturation histograms of consecutive sampled frames, a classic shot-change cue~\cite{zhang1993partitioning}. It fires if the distance is at least $\theta_h$. It is disabled in the full gate and used alone as the \emph{hist-only} baseline.
+
+\textit{Stage 1, adaptive frame difference.} With $d = |g_t - g_{t^-}|$ per pixel, a pixel counts as changed if
+\begin{equation}
+ d > \tau = \max\bigl(\tau_p,\; \mathrm{med}(d) + k \cdot 1.4826\, \mathrm{MAD}(d)\bigr),
+ \label{eq:adaptive}
+\end{equation}
+where $\mathrm{MAD}$ is the median absolute deviation, $\tau_p = 25$ and $k = 3$ (fixed before any run). The factor 1.4826 makes $1.4826\,\mathrm{MAD}$ a consistent estimate of the standard deviation for Gaussian noise~\cite{leys2013mad}. When the whole frame changes slightly (sensor noise, a gradual change in daylight), the median and MAD rise and the threshold rises with them; a person entering a static scene changes few pixels and leaves the threshold at $\tau_p$. The stage fires if the changed fraction $c_t$ is at least $\theta_d$. With $k = 0$ the threshold is the fixed $\tau_p$ (ablation ``$-$adaptive'').
+
+\textit{Stage 2, grid-pooled SSIM.} The SSIM map~\cite{wang2004ssim} between $g_t$ and $g_{t^-}$ (Gaussian window $11\times11$, $\sigma = 1.5$) is averaged in each cell of an $8\times8$ grid, and $s_t$ is the smallest cell mean. The stage fires if $s_t < \theta_s$. The global mean of the map barely moves when a small object enters a wide scene; the worst cell does.
+
+\textit{Stage 3, detection and tracking.} YOLOv8-nano~\cite{jocher2023yolov8} (input 320~px, confidence 0.3, classes person, bicycle, car, motorcycle, bus and truck) feeds the ByteTrack association~\cite{zhang2022bytetrack} as implemented in the Ultralytics library. A track is confirmed after $m = 2$ sightings. The stage fires if, on this frame, a track becomes confirmed, or a confirmed track has moved since its last trigger: the displacement of its box centre divided by the frame diagonal exceeds $\mu = 0.02$, or $|\log(A/A')| > \log 1.5$ for box areas $A$ (now) and $A'$ (at the last trigger), which catches a person walking towards or away from the camera. Because the reference box is updated only when the track triggers, slow motion accumulates until it crosses the threshold. The tracker sees only frames that passed stages 1 and 2, which is a property of any cascade.
+
+\subsection{Events, key-frames and heartbeat}\label{sec:events}
+A frame that passes all enabled stages gets the score
+\begin{equation}
+ e_t = w_d \min\!\Bigl(\frac{c_t}{4\theta_d}, 1\Bigr) + w_s (1 - s_t) + w_m\, n_t,
+ \label{eq:score}
+\end{equation}
+where $n_t$ is the number of tracks that triggered stage 3 and terms of disabled stages are dropped ($w_d = w_s = w_m = 1$). Fired frames are grouped into events. An event closes when no frame has fired for 1.5~s, or when the next fired frame comes more than 10~s after the event began, so continuous activity produces a call at least every 10~s. When an event closes, its highest-scoring frame is sent to the VLM and the record is stamped with that frame's time. An optional heartbeat checks, at most once every $H$ seconds while no event is open, whether confirmed tracks are present, and if so calls the VLM on the current frame. The heartbeat reports persistent but motionless activity; $H \in \{0, 10, 30\}$~s was part of the development sweep ($H = 0$ disables it).
+
+\subsection{Region of interest (variant)}\label{sec:roi}
+In the \emph{gate + ROI} variant, the key-frame is cropped to the union of the boxes of the tracks that triggered it (all current tracks if none did), enlarged on each side by 20\% of the union's size plus 16~pixels, before the usual resize to 448~pixels wide. The variant changes only what the VLM sees, not when it is called, so it makes the same calls as the gate. It is reported as a variant, not as the proposed method.
+
+\subsection{VLM back-end and event record}\label{sec:vlm}
+The VLM back-end maps one or more JPEG images and a fixed prompt to a JSON record with the fields \textit{timestamp, objects, action, description, confidence}. We serve the models with llama.cpp~\cite{gerganov2023llamacpp} and constrain decoding to a JSON schema (at most five objects, action at most 30 characters, description at most 160 characters), the same schema for every model and method. Without the constraint, small models in preliminary runs ignored the format or repeated list items until the token limit. Decoding is greedy (temperature 0). A record that still fails to parse is stored as a no-event record and counted. The prompt asks the model to answer ``none'' when nothing is moving or no person or vehicle is visible.
+
+\subsection{Baselines}\label{sec:baselines}
+All methods share the server, prompt, schema, image size and scoring. \emph{Periodic} $T$ sends the frame at or after $t = 0, T, 2T, \dots$ for $T \in \{1, 2, 5\}$~s. Two custom baselines are built from the same parts: \emph{periodic-matched} uses, for each clip, the period that gives the same number of calls as the gate made on that clip, so it isolates the effect of when calls are made at a fixed budget; \emph{diff-only} is stage~1 alone with the same event grouping and its own threshold selected on development data. Two further triggers come from earlier work: \emph{hist-only} (stage~0 alone) and \emph{detector-only}, which raises an alert from the stage-3 tracks without calling a VLM; it has no description, so it is scored for detection only.
+
+\section{Experimental setup}\label{sec:setup}
+\subsection{Data and regimes}\label{sec:data}
+MEVA~\cite{corona2021meva} provides five-minute clips from static cameras at four sites (school, bus station, hospital, administration building), indoors and outdoors, with frame-level annotation of 37 activity types (for example \textit{person\_enters\_through\_structure}, \textit{vehicle\_turns\_left}, \textit{person\_talks\_to\_person}) and the types of the participating actors. A seeded script assigns six of the 29 annotated cameras to development and the rest to test, so no camera appears in both parts. It then draws clips per regime, each from a different camera, using the annotations and site metadata only:
+regime~A (sparse) has activity-span occupancy of at most 20\% and at least three instances; regime~C (dense) has occupancy of at least 60\% and at least five instances; regime~B (distractor) is an outdoor camera with 20--60\% occupancy, where foliage, vehicles and light change the image without an annotated activity. The test set has \N{nTest} clips (four per regime, 60~min, twelve cameras) with \N{nInst} activity instances (A: \N{instA}, B: \N{instB}, C: \N{instC}) of \N{nTypes} types; the development set has \N{nDev} clips with \N{nDevInst} instances. Figure~\ref{fig:scenes} shows one frame of every test clip. MEVA annotates actors only when they take part in an annotated activity, so people who are merely present may be unannotated; occupancy is a lower bound and some alerts that we count as false alarms may show real but unannotated people.
+
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/scenes.pdf}{\textwidth}{test-scene mosaic}
+\caption{One frame (at 150~s) of each test clip, grouped by regime, with site, camera and the number of annotated activity instances.}
+\label{fig:scenes}
+\end{figure}
+
+\subsection{Metrics}\label{sec:metrics}
+An \emph{alert} is a VLM record with confidence at least 0.3 whose action is not empty and not one of \{none, nothing, idle, no action, parked, stationary, static, still\}; its time is the key-frame time. Each ground-truth instance $i$ with span $[t_i^0, t_i^1]$ has the window $W_i = [t_i^0 - 1\,\text{s},\, t_i^1 + 1\,\text{s}]$. An instance is \emph{detected} if an alert lies in its window, and an alert in no window is a \emph{false alarm}. With $D$ detected of $N$ instances and $F$ false alarms, the headline metric is
+\begin{equation}
+ \text{onset-F1} = \frac{2D}{2D + (N - D) + F},
+ \label{eq:f1}
+\end{equation}
+which counts each instance once, so repeated alerts inside a window neither help nor hurt and the spacing of periodic calls cannot create false positives. We also report recall $D/N$, \emph{timely recall} (an alert in $[t_i^0 - 1, t_i^0 + 5]$~s), false alarms per hour, per-clip (macro) onset-F1, and \emph{coverage}: the fraction of annotated-activity seconds that have an alert in the preceding 5~s.
+
+\emph{Event-to-alert latency} is, for each detected instance, the completion time of its first in-window alert minus $t_i^0$. Completion times follow a first-in-first-out queue over the measured call latencies, $a_j = \max(t_j^{\text{issue}}, a_{j-1}) + \ell_j$, where $t_j^{\text{issue}}$ is the video time at which call $j$ was issued (for the gate, when the event closed). For methods slower than real time the queue grows without bound, which a live system would avoid by dropping frames. We therefore validate the model with real-time runs that pace the loop to the video clock and drop frames that arrive while the system is busy.
+
+\emph{Description quality} is scored by a fixed rubric on in-window alerts. The record's \textit{objects} list is mapped by a synonym table to \{person, vehicle, bicycle, object\} and compared with the actor types of the overlapping instances (object F1). The record's action and description are matched by fixed regular expressions to nine activity groups (vehicle interaction, vehicle motion, enter/exit, door, carry/object, communicate, device, posture, bicycle) and compared with the groups of the overlapping instances (action accuracy); instances in the remaining group ``other'' are not scorable. An instance is \emph{correctly described} if some in-window alert names its group. The \emph{unsupported-object rate} is the share of in-window alerts that name a mapped object type absent from the overlapping instances, an upper bound on object hallucination given the annotation limitation above. The rubric has not been checked against human judgments, so its reliability is unknown.
+
+\emph{Cost.} We count VLM calls and report call reduction relative to periodic 1~s, $\rho = 100\,(1 - N_{\text{calls}}/N_{\text{calls}}^{1\,\text{s}})$. Per-call latency is the wall time of one request. Power and memory come from \texttt{tegrastats} sampled every 200~ms: loop energy is mean VDD\_IN power times the wall time of the processing loop, and \emph{window energy} adds the idle power of the board with that VLM's server resident (measured for 60~s after start-up) for the part of the clip duration that the loop did not use. Window energy compares methods over the same observation time; we divide it by the number of detected instances and by the number of correctly described instances. Peak RAM is the system-wide maximum, including the model server.
+
+\subsection{Operating-point selection}\label{sec:selection}
+All thresholds were chosen on the development clips only, by replaying a per-frame cache of the stage values (exact for stages 0--2; the tracker in the cache sees every sampled frame). The rule was written before the sweep: among grid points with pooled development onset-F1 of at least 0.8, take the one with the largest call reduction; if no point reaches 0.8, take the point with the highest development onset-F1, then the one with fewer calls. The grids are $\theta_d \in \{0.002, 0.005, 0.01, 0.02, 0.05, 0.1\}$ for the gate and diff-only, $\theta_s \in \{0.8, 0.9\}$ and $H \in \{0, 10, 30\}$~s for the gate, and $\theta_h \in \{0.05, 0.1, \dots, 0.5\}$ for hist-only. Selection used the primary VLM, and the same operating points are used for all three VLMs. The selected points were then run live on the development clips to measure how far replay and live runs differ (Section~\ref{sec:res-dev}).
+
+\subsection{Pass rules and statistics}\label{sec:rules}
+The rules below were fixed before the test run and are evaluated separately for each VLM, for the full gate at its selected operating point. P1: call reduction of at least 80\% relative to periodic 1~s. P2: non-inferiority of onset-F1 relative to periodic 2~s with margin 0.10: the lower bound of the 95\% clip-level paired bootstrap interval (10{,}000 resamples, clips resampled within regimes) is at least $-0.10$. P3: higher onset-F1 than periodic-matched on the eight regime A and B clips (exact one-sided paired permutation test over all $2^8$ sign assignments). P4: lower window energy per detected instance than periodic-matched. P5: fewer false alarms per hour than diff-only on the eight A and B clips (exact paired permutation test), with recall no more than 0.10 below that of diff-only. The $p$-values of P2, P3 and P5 are Holm-corrected within each VLM at $\alpha = 0.05$~\cite{holm1979}. Proportions carry Clopper--Pearson intervals~\cite{clopper1934}. Decoding is deterministic, so each VLM is run once; for the primary VLM the cost measurements of the gate, periodic-matched and periodic 5~s are repeated three times. Regime-level comparisons rest on four clips each and are reported as exploratory.
+
+\subsection{Hardware and software}\label{sec:hw}
+All runs used one NVIDIA Jetson Orin Nano 8~GB (L4T R39.2.1, MAXN\_SUPER power mode, no network access). The VLMs are Qwen2.5-VL-3B-Instruct (primary)~\cite{bai2025qwen25vl}, Qwen2-VL-2B-Instruct~\cite{wang2024qwen2vl} and SmolVLM2-2.2B-Instruct~\cite{marafioti2025smolvlm}, each in Q4\_K\_M quantisation with a Q8\_0 vision projector, served by one llama.cpp build with all layers on the GPU, a 2048-token context, one slot and the prompt cache disabled (Section~\ref{sec:res-stability}). The detector runs in the same process as the evaluation loop (Python 3.12, Ultralytics 8.3.0). Only one model server is resident at a time, and the detector-only baseline runs with no server resident.
+
+\section{Results}\label{sec:results}
+All numbers in this section are produced by \texttt{scripts/make\_paper\_v2.py} from the raw run outputs.
+
+\subsection{Development selection}\label{sec:res-dev}
+\pending{selected operating points, dev onset-F1, replay-vs-live gap; the pre-registered fallback was taken for all three swept methods (no point reached 0.8)}
+
+\subsection{Held-out test: detection and calls}\label{sec:res-main}
+\begin{table}[H]
+\caption{Held-out test set (\N{nTest} clips, \N{nInst} instances), pooled over clips. F1 is onset-F1 (Equation~\ref{eq:f1}); ``Timely'' is timely recall; ``Red.'' is call reduction relative to periodic 1~s.}
+\label{tab:main}
+\tablesize{\scriptsize}
+\inputorpending{paper/v2/tab_main.tex}{main table}
+\end{table}
+\pending{main comparison text}
+
+\subsection{Pass rules}\label{sec:res-rules}
+\begin{table}[H]
+\caption{Pre-registered pass rules per VLM (Holm-adjusted $p$).}
+\label{tab:rules}
+\tablesize{\scriptsize}
+\inputorpending{paper/v2/tab_rules.tex}{pass-rule table}
+\end{table}
+
+\subsection{Regimes and ablation}\label{sec:res-regime}
+\begin{table}[H]
+\caption{Per-regime onset-F1 / false alarms per hour / VLM calls, primary VLM. Four clips per regime; exploratory.}
+\label{tab:regime}
+\tablesize{\scriptsize}
+\inputorpending{paper/v2/tab_regime.tex}{regime and ablation table}
+\end{table}
+
+\subsection{Cost: latency, memory and energy}\label{sec:res-cost}
+\begin{table}[H]
+\caption{Cost on the Jetson Orin Nano.}
+\label{tab:cost}
+\tablesize{\scriptsize}
+\inputorpending{paper/v2/tab_cost.tex}{cost table}
+\end{table}
+
+\subsection{Long-duration memory}\label{sec:res-stability}
+\pending{45-minute stability test with the server prompt cache at its default and disabled}
+
+\section{Discussion}\label{sec:discussion}
+\pending{written after results}
+
+\section{Conclusions}\label{sec:conclusions}
+\pending{written after results}
+
+\section*{Statements}
+\pending{funding, author contributions, data availability (MEVA CC BY 4.0; code and raw outputs released), ethics (public dataset, no new recordings), conflicts of interest, use of AI tools}
+
+\section*{Acknowledgments}
+Experiments in this work were run and tracked with OpenResearch~\cite{openresearch}.
+
+\inputorpending{paper/v2/refs.tex}{reference list}
+
+\end{document}
