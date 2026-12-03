@@ -19,6 +19,7 @@ class Cascade:
         self.runs = {s.name: 0 for s in self.stages}
         self.secs = {s.name: 0.0 for s in self.stages}
         self.frames = self.fired = 0
+        self.detect_ran = False
 
     def step(self, bgr=None, feat=None):
         """-> (fired, score, {stage: value}). First frame only primes the reference. `feat` (dev sweeps):
@@ -35,7 +36,7 @@ class Cascade:
         else:
             gray = bgr = prev = None
         if self.detect:
-            self.detect.tracks = []
+            self.detect.tracks, self.detect.active, self.detect_ran = [], set(), False
         self.frames += 1
         vals = {}
         for s in self.stages:
@@ -43,17 +44,21 @@ class Cascade:
             fired, vals[s.name] = s.run(gray, bgr, prev, None if feat is None else feat["tracks" if s.name == "detect" else s.name])
             self.secs[s.name] += time.perf_counter() - t0
             self.runs[s.name] += 1
+            self.detect_ran = self.detect_ran or s.name == "detect"
             if not fired:
                 return False, 0.0, vals
         self.fired += 1
         return True, score(vals, self.scfg, self.thr), vals
 
     def presence(self, bgr=None, feat=None):
-        """Tracks visible now (heartbeat check); runs the detector if this frame's step did not."""
+        """Confirmed tracks visible now (heartbeat). Reuses this frame's detection if stage 3 already ran."""
         if self.detect is None:
             return []
+        if self.detect_ran:
+            return [x for x in self.detect.tracks if self.detect.hits.get(x[0], 0) >= self.detect.c["min_hits"]]
         t0 = time.perf_counter()
         gray = None if bgr is None else cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
-        tr = self.detect.presence(gray, bgr, self.prev, feat.get("tracks", []) if feat else None)
+        tr = self.detect.confirmed(gray, bgr, self.prev, feat.get("tracks", []) if feat else None)
         self.secs["detect"] += time.perf_counter() - t0
+        self.runs["detect"] += 1
         return tr

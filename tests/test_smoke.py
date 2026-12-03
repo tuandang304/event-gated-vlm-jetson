@@ -33,7 +33,7 @@ def test_parse_record():
 
 
 def test_metrics2_basics():
-    from eval.metrics2 import clip_counts, pooled, cp, holm, gt_group, text_groups
+    from eval.metrics2 import clip_counts, pooled, cp, holm, gt_group, text_groups, perm_p
     ec = {"min_confidence": 0.3, "no_event_actions": ["none"], "window_pad_s": 1.0, "coverage_horizon_s": 5.0}
     gt = {"events": [{"t_start": 10, "t_end": 20, "action": "vehicle_turns_left", "objects": ["vehicle"]},
                      {"t_start": 50, "t_end": 52, "action": "person_opens_facility_door", "objects": ["person"]}]}
@@ -43,9 +43,16 @@ def test_metrics2_basics():
            "calls": [{"t": 12, "t_issue": 12, "latency_s": 2}, {"t": 13, "t_issue": 13, "latency_s": 2},
                      {"t": 30, "t_issue": 30, "latency_s": 2}, {"t": 40, "t_issue": 40, "latency_s": 2}]}
     p = pooled([clip_counts(run, gt, ec, 100)])
-    assert p["detected"] == 1 and p["alerts"] == 3 and p["alert_tp"] == 2  # repeats inside one event are not FPs
+    assert p["detected"] == 1 and p["alerts"] == 3 and p["alert_tp"] == 2 and p["fa"] == 1
+    assert abs(p["onset_f1"] - 2 / (2 + 1 + 1)) < 1e-9  # D=1, missed 1, 1 false alarm; the in-window repeat earns nothing
     assert p["lat"] if False else abs(p["lat_p50"] - 4) < 1e-9  # alert done at 14, onset 10
     assert p["action_acc"] == 1.0 and gt_group("person_opens_facility_door") == "door" and "door" in text_groups(rec(0, "x", "opens the door"))
     lo, hi = cp(11, 11)
     assert abs(lo - 0.025 ** (1 / 11)) < 1e-6 and hi == 1.0
     assert holm([0.01, 0.04, 0.03]) == [0.03, 0.06, 0.06]
+    lo, hi = cp(1800, 3600)
+    assert 0.48 < lo < 0.5 < hi < 0.52  # no overflow for large n
+    assert "vehicle_motion" not in text_groups(rec(0, "walking", "A man walks across a parking lot"))
+    assert "posture" not in text_groups(rec(0, "walking", "a construction site"))
+    c = clip_counts(run, gt, ec, 100)
+    assert perm_p([c, c], [c, c], "onset_f1") == 1.0

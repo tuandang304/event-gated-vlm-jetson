@@ -10,34 +10,24 @@
  ],
  "dev": [
   {
-   "clip": "2018-03-11.11-35-00.11-40-00.school.G336",
+   "clip": "2018-03-11.16-25-01.16-30-01.school.G336",
    "camera": "G336",
    "site": "school",
    "ext": true,
    "seconds": 300,
-   "instances": 5,
-   "occupancy": 0.04866666666666659,
+   "instances": 8,
+   "occupancy": 0.11055555555555557,
    "regime": "A"
   },
   {
-   "clip": "2018-03-07.17-25-00.17-30-00.admin.G329",
+   "clip": "2018-03-07.17-05-00.17-10-00.admin.G329",
    "camera": "G329",
    "site": "admin",
    "ext": false,
    "seconds": 300,
-   "instances": 9,
-   "occupancy": 0.0651111111111111,
+   "instances": 5,
+   "occupancy": 0.023777777777777783,
    "regime": "A"
-  },
-  {
-   "clip": "2018-03-12.11-10-02.11-15-02.school.G336",
-   "camera": "G336",
-   "site": "school",
-   "ext": true,
-   "seconds": 300,
-   "instances": 31,
-   "occupancy": 0.2625555555555555,
-   "regime": "B"
   },
   {
    "clip": "2018-03-11.16-10-08.16-15-08.hospital.G301",
@@ -50,145 +40,145 @@
    "regime": "B"
   },
   {
-   "clip": "2018-03-11.16-45-00.16-50-00.school.G330",
+   "clip": "2018-03-07.17-05-00.17-10-00.bus.G508",
+   "camera": "G508",
+   "site": "bus",
+   "ext": false,
+   "seconds": 300,
+   "instances": 27,
+   "occupancy": 1.0,
+   "regime": "C"
+  },
+  {
+   "clip": "2018-03-11.16-40-00.16-45-00.school.G330",
    "camera": "G330",
    "site": "school",
    "ext": false,
    "seconds": 300,
-   "instances": 44,
-   "occupancy": 1.0006666666666666,
-   "regime": "C"
-  },
-  {
-   "clip": "2018-03-15.15-05-00.15-10-00.school.G336",
-   "camera": "G336",
-   "site": "school",
-   "ext": true,
-   "seconds": 300,
-   "instances": 50,
-   "occupancy": 0.9858888888888888,
+   "instances": 142,
+   "occupancy": 0.9254444444444444,
    "regime": "C"
   }
  ],
  "test": [
   {
-   "clip": "2018-03-13.17-05-00.17-10-00.school.G423",
-   "camera": "G423",
-   "site": "school",
+   "clip": "2018-03-07.16-55-01.17-00-01.admin.G326",
+   "camera": "G326",
+   "site": "admin",
    "ext": false,
    "seconds": 300,
-   "instances": 11,
-   "occupancy": 0.06988888888888886,
+   "instances": 25,
+   "occupancy": 0.15011111111111108,
    "regime": "A"
   },
   {
-   "clip": "2018-03-05.13-20-00.13-25-00.bus.G340",
-   "camera": "G340",
-   "site": "bus",
-   "ext": true,
-   "seconds": 300,
-   "instances": 9,
-   "occupancy": 0.09666666666666657,
-   "regime": "A"
-  },
-  {
-   "clip": "2018-03-11.13-55-01.14-00-01.school.G639",
-   "camera": "G639",
-   "site": "school",
-   "ext": true,
-   "seconds": 300,
-   "instances": 23,
-   "occupancy": 0.09155555555555556,
-   "regime": "A"
-  },
-  {
-   "clip": "2018-03-05.13-15-00.13-20-00.hospital.G341",
-   "camera": "G341",
-   "site": "hospital",
-   "ext": true,
-   "seconds": 300,
-   "instances": 14,
-   "occupancy": 0.18044444444444457,
-   "regime": "A"
-  },
-  {
-   "clip": "2018-03-15.15-50-00.15-55-00.school.G339",
-   "camera": "G339",
-   "site": "school",
-   "ext": true,
-   "seconds": 300,
-   "instances": 49,
-   "occupancy": 0.5002222222222221,
-   "regime": "B"
-  },
-  {
-   "clip": "2018-03-09.10-40-00.10-45-00.bus.G506",
+   "clip": "2018-03-09.10-20-00.10-25-00.bus.G506",
    "camera": "G506",
    "site": "bus",
    "ext": true,
    "seconds": 300,
-   "instances": 16,
-   "occupancy": 0.24722222222222204,
-   "regime": "B"
+   "instances": 4,
+   "occupancy": 0.023999999999999997,
+   "regime": "A"
   },
   {
-   "clip": "2018-03-11.17-25-00.17-30-00.school.G328",
-   "camera": "G328",
+   "clip": "2018-03-11.16-25-01.16-30-01.school.G339",
+   "camera": "G339",
    "site": "school",
    "ext": true,
    "seconds": 300,
-   "instances": 31,
-   "occupancy": 0.33744444444444444,
-   "regime": "B"
+   "instances": 14,
+   "occupancy": 0.06377777777777775,
+   "regime": "A"
   },
   {
-   "clip": "2018-03-12.10-05-00.10-09-59.bus.G340",
-   "camera": "G340",
-   "site": "bus",
+   "clip": "2018-03-11.11-35-04.11-40-04.school.G300",
+   "camera": "G300",
+   "site": "school",
+   "ext": true,
+   "seconds": 300,
+   "instances": 13,
+   "occupancy": 0.1062222222222222,
+   "regime": "A"
+  },
+  {
+   "clip": "2018-03-11.16-40-01.16-45-00.school.G328",
+   "camera": "G328",
+   "site": "school",
    "ext": true,
    "seconds": 299,
    "instances": 11,
-   "occupancy": 0.2583054626532889,
+   "occupancy": 0.4525083612040136,
    "regime": "B"
   },
   {
-   "clip": "2018-03-07.11-10-00.11-15-00.school.G299",
-   "camera": "G299",
-   "site": "school",
-   "ext": false,
-   "seconds": 300,
-   "instances": 4,
-   "occupancy": 0.8277777777777777,
-   "regime": "C"
-  },
-  {
-   "clip": "2018-03-11.11-20-00.11-25-00.school.G421",
-   "camera": "G421",
-   "site": "school",
-   "ext": false,
-   "seconds": 300,
-   "instances": 1,
-   "occupancy": 1.0,
-   "regime": "C"
-  },
-  {
-   "clip": "2018-03-12.10-25-01.10-30-01.school.G328",
-   "camera": "G328",
-   "site": "school",
-   "ext": true,
-   "seconds": 300,
-   "instances": 53,
-   "occupancy": 0.9998888888888888,
-   "regime": "C"
-  },
-  {
-   "clip": "2018-03-07.17-25-01.17-30-01.hospital.G436",
+   "clip": "2018-03-11.11-20-08.11-25-08.hospital.G436",
    "camera": "G436",
    "site": "hospital",
    "ext": true,
    "seconds": 300,
-   "instances": 142,
-   "occupancy": 0.9998888888888888,
+   "instances": 21,
+   "occupancy": 0.4646666666666667,
+   "regime": "B"
+  },
+  {
+   "clip": "2018-03-07.17-00-01.17-05-01.bus.G505",
+   "camera": "G505",
+   "site": "bus",
+   "ext": true,
+   "seconds": 300,
+   "instances": 73,
+   "occupancy": 0.48922222222222217,
+   "regime": "B"
+  },
+  {
+   "clip": "2018-03-07.17-30-00.17-35-00.school.G639",
+   "camera": "G639",
+   "site": "school",
+   "ext": true,
+   "seconds": 300,
+   "instances": 11,
+   "occupancy": 0.3414444444444447,
+   "regime": "B"
+  },
+  {
+   "clip": "2018-03-11.16-30-00.16-35-00.school.G299",
+   "camera": "G299",
+   "site": "school",
+   "ext": false,
+   "seconds": 300,
+   "instances": 88,
+   "occupancy": 1.0,
+   "regime": "C"
+  },
+  {
+   "clip": "2018-03-15.15-10-00.15-15-00.school.G424",
+   "camera": "G424",
+   "site": "school",
+   "ext": true,
+   "seconds": 300,
+   "instances": 98,
+   "occupancy": 0.7728888888888887,
+   "regime": "C"
+  },
+  {
+   "clip": "2018-03-09.10-10-01.10-15-01.bus.G340",
+   "camera": "G340",
+   "site": "bus",
+   "ext": true,
+   "seconds": 300,
+   "instances": 34,
+   "occupancy": 0.6081111111111113,
+   "regime": "C"
+  },
+  {
+   "clip": "2018-03-09.10-15-00.10-20-00.school.G421",
+   "camera": "G421",
+   "site": "school",
+   "ext": false,
+   "seconds": 300,
+   "instances": 48,
+   "occupancy": 1.0,
    "regime": "C"
   }
  ]

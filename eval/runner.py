@@ -34,8 +34,27 @@ def _frame_at(path, idx):
     cap = cv2.VideoCapture(str(path))
     cap.set(cv2.CAP_PROP_POS_FRAMES, idx)
     ok, f = cap.read()
+    cap.release()
     assert ok, (path, idx)
     return f
+
+
+def _periodic_frames(path, period):
+    """Yield (t, frame) for the first frame at or after k*period, k = 0, 1, ...; other frames are only grabbed
+    (not decoded), so periodic baselines pay the same decode cost per used frame as the gate."""
+    cap = cv2.VideoCapture(str(path))
+    assert cap.isOpened(), f"cannot open {path}"
+    fps, i, k = cap.get(cv2.CAP_PROP_FPS), 0, 0
+    while cap.grab():
+        t = i / fps
+        if t >= k * period - 1e-9:
+            ok, f = cap.retrieve()
+            if not ok:
+                break
+            yield t, f
+            k = int(t / period + 1e-9) + 1
+        i += 1
+    cap.release()
 
 
 def _roi(frame, boxes, margin=0.2):
@@ -56,7 +75,6 @@ def run_video(path, method, cfg, vlm, power=True, feats=None, realtime=False):
     (measures event-to-alert latency directly)."""
     records, calls, dropped = [], [], 0
     vc, lc = cfg["vlm"], cfg.get("lifecycle", {})
-    t0 = time.perf_counter()
 
     def call(payloads, t, t_issue):
         frames = [p[0] if p[0] is not None else _frame_at(path, p[2]) for p in payloads]
@@ -75,17 +93,18 @@ def run_video(path, method, cfg, vlm, power=True, feats=None, realtime=False):
 
     gate = None
     if method == "gate":
-        gate, builder = Cascade(cfg), EventBuilder(cfg["scoring"])
+        gate, builder = Cascade(cfg), EventBuilder(cfg["scoring"])  # loads (and warms up) the detector before t0
         sx = None
         if feats is not None and gate.detect:
             gate.detect.c = {**gate.detect.c, "frame_wh": feats[0]["wh"]}
+        src = ((e["t"], None, e) for e in feats) if feats is not None else \
+            ((t, f, None) for t, f in _frames(path, cfg["video"]["gate_fps"]))
     else:
-        period = float(method.split(":")[1])
-        next_t = 0.0
-    w, n_frames, last_call, H = cfg["video"]["gate_width"], 0, -1e9, lc.get("heartbeat_s", 0)
-    src = ((e["t"], None, e) for e in feats) if feats is not None else \
-        ((t, f, None) for t, f in _frames(path, cfg["video"]["gate_fps"] if gate else 1000))
+        src = ((t, f, None) for t, f in _periodic_frames(path, float(method.split(":")[1])))
+    w, n_frames, last_hb, H = cfg["video"]["gate_width"], 0, 0.0, lc.get("heartbeat_s", 0)
+    H = H if gate and gate.detect else 0  # the heartbeat asks the detector whether anything is still there
     with Tegrastats(cfg["eval"]["tegrastats_interval_ms"], power) as tg:
+        t0 = time.perf_counter()
         for t, f, feat in src:
             if realtime:
                 lag = time.perf_counter() - t0 - t
@@ -103,20 +122,20 @@ def run_video(path, method, cfg, vlm, power=True, feats=None, realtime=False):
                     small = None
                     sx = feat.get("scale", 1.0)
                 fired, sc, _ = gate.step(small, feat)
-                tracks = [(i, [v * sx for v in b], c) for i, b, c in (gate.detect.tracks if gate.detect else [])]
-                payload = (f, tracks, feat["idx"] if feat else None)
+                scale = lambda tr: [(i, [v * sx for v in b], c) for i, b, c in tr]
+                act = [x for x in (gate.detect.tracks if gate.detect else []) if x[0] in gate.detect.active] if gate.detect else []
+                payload = (f, scale(act or (gate.detect.tracks if gate.detect else [])), feat["idx"] if feat else None)
                 ev = builder.push(t, sc, payload) if fired else builder.tick(t)
                 if ev and ev.frames:
                     call([x[2] for x in ev.frames], max(ev.frames, key=lambda x: x[0])[1], t)
-                    last_call = t
-                elif H and builder.cur is None and t - last_call >= H:
-                    tr = gate.presence(small, feat)  # heartbeat: is anything still there?
+                    last_hb = t
+                elif H and builder.cur is None and t - last_hb >= H and n_frames > 1:
+                    last_hb = t  # one presence check per H seconds, whatever its answer
+                    tr = gate.presence(small, feat)
                     if tr:
-                        call([(f, [(i, [v * sx for v in b], c) for i, b, c in tr], feat["idx"] if feat else None)], t, t)
-                        last_call = t
-            elif t >= next_t:
+                        call([(f, scale(tr), feat["idx"] if feat else None)], t, t)
+            else:
                 call([(f, [], None)], t, t)
-                next_t = (int(t / period) + 1) * period
         if gate and (ev := builder.flush()) and ev.frames:
             call([x[2] for x in ev.frames], max(ev.frames, key=lambda x: x[0])[1], t)
     return {"video": Path(path).name, "method": method, "frames": n_frames, "dropped": dropped,
@@ -139,7 +158,9 @@ def run_all(video_dir, method, tag, cfg, out_root="runs", cache=None, power=True
             continue  # resume: raw outputs already on disk
         feats = json.loads((Path(feat_dir) / f"{v.stem}.json").read_text()) if feat_dir else None
         m = method[v.stem] if isinstance(method, dict) else method
-        (out / f"{v.stem}.json").write_text(json.dumps(run_video(v, m, cfg, vlm, power, feats, realtime), indent=1))
+        tmp = out / f"{v.stem}.json.tmp"  # atomic: a crash never leaves a half-written result that resume would skip
+        tmp.write_text(json.dumps(run_video(v, m, cfg, vlm, power, feats, realtime), indent=1))
+        tmp.rename(out / f"{v.stem}.json")
     return out
 
 

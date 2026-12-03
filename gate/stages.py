@@ -77,10 +77,11 @@ class DetectStage:
     name = "detect"
 
     def __init__(self, c):
-        self.c, self.hits, self.last, self.tracks = c, {}, {}, []
+        self.c, self.hits, self.last, self.tracks, self.active = c, {}, {}, [], set()
         if c["backend"] == "ultralytics":
             from ultralytics import YOLO  # optional dep, weights are a local file
             self.model = YOLO(c["weights"])
+            self.model.predict(np.zeros((c["imgsz"], c["imgsz"], 3), np.uint8), imgsz=c["imgsz"], verbose=False)  # warm-up
         elif c["backend"] == "motion_proxy":
             self.model, self.prev_boxes, self.next_id = None, {}, 1
         else:
@@ -121,28 +122,40 @@ class DetectStage:
         return i / ((a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - i)
 
     def presence(self, gray, bgr, prev, value=None):
-        """Run the tracker on a frame and return its tracks, without a fire decision (heartbeat check)."""
+        """Run the tracker on a frame and return its tracks, without a fire decision."""
         self.tracks = self._tracks(gray, bgr, prev) if value is None else value
         return self.tracks
 
+    def confirmed(self, gray, bgr, prev, value=None):
+        """Heartbeat check: tracks seen at least min_hits times (counting this frame)."""
+        out = []
+        for x in self.presence(gray, bgr, prev, value):
+            self.hits[x[0]] = self.hits.get(x[0], 0) + 1
+            if self.hits[x[0]] >= self.c["min_hits"]:
+                out.append(x)
+        return out
+
     def run(self, gray, bgr, prev, value=None):
-        new = moved = 0
         mode, W = self.c.get("motion", "x"), self.c.get("frame_wh", None)
+        self.active = set()
         for tid, b, _ in self.presence(gray, bgr, prev, value):
             w, h = (gray.shape[1], gray.shape[0]) if gray is not None else W
             self.hits[tid] = self.hits.get(tid, 0) + 1
             if self.hits[tid] == self.c["min_hits"]:
-                new += 1
+                self.active.add(tid)
             elif tid in self.last:
                 p = self.last[tid]
                 if mode == "x":
-                    moved += abs((b[0] + b[2]) / 2 - (p[0] + p[2]) / 2) / w > self.c["min_motion"]
+                    mv = abs((b[0] + b[2]) / 2 - (p[0] + p[2]) / 2) / w > self.c["min_motion"]
                 else:
                     shift = np.hypot((b[0] + b[2] - p[0] - p[2]) / 2, (b[1] + b[3] - p[1] - p[3]) / 2) / np.hypot(w, h)
                     area = lambda q: max((q[2] - q[0]) * (q[3] - q[1]), 1e-6)
-                    moved += shift > self.c["min_motion"] or abs(np.log(area(b) / area(p))) > np.log1p(self.c.get("area_change", 0.5))
-            self.last[tid] = b
-        return new + moved > 0, float(new + moved)
+                    mv = shift > self.c["min_motion"] or abs(np.log(area(b) / area(p))) > np.log1p(self.c.get("area_change", 0.5))
+                if mv:
+                    self.active.add(tid)
+            if mode == "x" or tid in self.active or tid not in self.last:
+                self.last[tid] = b  # v2 ("xy"): motion is measured from the box at the last trigger, so slow walkers accumulate
+        return bool(self.active), float(len(self.active))
 
 
 STAGES = {"hist": HistStage, "diff": DiffStage, "ssim": SSIMStage, "detect": DetectStage}

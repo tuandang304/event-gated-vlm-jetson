@@ -11,10 +11,19 @@ import cv2
 import numpy as np
 
 
-def _post(url, body, timeout):
-    req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+def _post(url, body, timeout, retries=2):
+    """POST JSON; retries transient failures (timeouts, resets, 5xx) twice, then raises."""
+    import http.client
+    for k in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except (OSError, http.client.HTTPException, json.JSONDecodeError) as e:
+            if k == retries:
+                raise
+            print(f"VLM request failed ({e!r}); retry {k + 1}", flush=True)
+            time.sleep(5 * (k + 1))
 
 
 class Backend:
@@ -91,7 +100,10 @@ class VLM:
         if cache_path:
             try:
                 for line in open(cache_path):
-                    k, v = json.loads(line)
+                    try:
+                        k, v = json.loads(line)
+                    except ValueError:  # a line cut by a crash: ignore it, the call is simply repeated
+                        continue
                     self.cache[k] = v
             except FileNotFoundError:
                 pass

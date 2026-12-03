@@ -16,6 +16,8 @@ def score(vals, c, thr):
     s = 0.0
     if "diff" in vals:
         s += c["w_diff"] * min(vals["diff"] / (4 * thr["diff"]["min_changed_frac"]), 1.0)
+    if "hist" in vals:  # hist-only baseline: pick the frame with the largest histogram change
+        s += vals["hist"]
     if "ssim" in vals:
         s += c["w_ssim"] * max(0.0, 1.0 - vals["ssim"])
     if "detect" in vals:

@@ -51,7 +51,7 @@ def occupancy(ev, dur):
         if b > end:
             cov += b - max(a, end)
             end = b
-    return cov / dur
+    return min(1.0, cov / dur)
 
 
 def summarise(repo):
@@ -74,7 +74,7 @@ def summarise(repo):
 def regime(c):
     if c["occupancy"] <= 0.20 and c["instances"] >= 3:
         return "A"
-    if c["occupancy"] >= 0.60:
+    if c["occupancy"] >= 0.60 and c["instances"] >= 5:  # >= 5: a 1-instance clip would be trivially solved
         return "C"
     if c["ext"] and 0.20 < c["occupancy"] < 0.60:
         return "B"
@@ -90,13 +90,15 @@ def select(summary, seed=2026, n_dev_cams=6, per_regime={"dev": 2, "test": 4}):
     rng.shuffle(pool)
     split = {"seed": seed, "dev_cameras": sorted(dev_cams), "dev": [], "test": []}
     for part in ("dev", "test"):
+        used = set()  # every clip of a part from a different camera (scene diversity)
         for r in "ABC":
-            used = set()
+            n = 0
             for c in pool:
                 if regime(c) == r and (c["camera"] in dev_cams) == (part == "dev") and c["camera"] not in used:
                     split[part].append({**c, "regime": r})
                     used.add(c["camera"])
-                    if len(used) == per_regime[part]:
+                    n += 1
+                    if n == per_regime[part]:
                         break
     return split
 

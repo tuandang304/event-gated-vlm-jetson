@@ -69,6 +69,10 @@ eval:
   - nothing
   - idle
   - no action
+  - parked
+  - stationary
+  - static
+  - still
   reference_period_s: 1.0
   periods_s:
   - 1
@@ -78,6 +82,7 @@ eval:
   tegrastats_interval_ms: 200
   window_pad_s: 1.0
   coverage_horizon_s: 5.0
+  timely_s: 5.0
 sweep:
   gate.diff.min_changed_frac:
   - 0.002
