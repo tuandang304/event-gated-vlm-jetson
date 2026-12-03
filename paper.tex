@@ -125,6 +125,15 @@ The gate samples every $\mathrm{round}(f_v/5)$-th frame of a video with frame ra
 
 \textit{Stage 3, detection and tracking.} A YOLOv8-nano detector (input 320 px, confidence 0.30, all 80 COCO classes tracked) feeds ByteTrack as implemented in the Ultralytics library. The stage fires when a track is confirmed (seen in $m=2$ evaluated frames) or when the horizontal centre of an existing track moved by more than $\theta_m$ of the frame width since its last evaluation. Because the stage runs only on frames that passed stages 1--2, the tracker sees a subsampled stream; this is a property of any cascade and is reported, not corrected.
 
+Figure~\ref{fig:anatomy} shows the three stages on a real test frame.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{paper/figs/anatomy.pdf}
+\caption{One gate decision on the \texttt{worker-zone-detection} test clip. (\textbf{a}) Previous sampled frame; (\textbf{b}) pixels changed by more than $\tau_p$ (stage 1); (\textbf{c}) SSIM averaged per cell of an $8\times8$ grid, worst cell outlined (stage 2); (\textbf{d}) YOLOv8-nano detections (stage 3); (\textbf{e}) the JSON record the VLM returned for this key-frame on the Jetson, copied from the raw run output. Panels b--d were recomputed with the gate code and weights on the figure host for illustration.}
+\label{fig:anatomy}
+\end{figure}
+
 \subsection{Event Scoring and Key-Frame Selection}\label{sec:events}
 A frame that passes all enabled stages receives the score
 \begin{equation}
@@ -204,6 +213,15 @@ Figure~\ref{fig:pareto} places the frozen test points against the development sw
 \label{fig:timeline}
 \end{figure}
 
+Figure~\ref{fig:gallery} shows key-frames chosen by the gate and the records the VLM produced for them. The descriptions are mostly accurate; the last one contains a hallucinated detail, which the timing-only metric cannot detect.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{paper/figs/gallery.pdf}
+\caption{Key-frames selected by the full gate on the test clips (repeat 1) and the \textit{action}, \textit{objects} and \textit{description} fields of the VLM record for each, taken verbatim from the raw outputs. Red: a description with a hallucinated detail.}
+\label{fig:gallery}
+\end{figure}
+
 \subsection{Test Set: Pass Rules}
 Table~\ref{tab:rules} lists the outcome of the pre-registered rules. P1 and P4 hold under both metrics. P2 (non-inferiority to periodic 1~s, margin 0.15) \textbf{fails} under the locked metric: the F1 difference is \Tci{periodic_1s}. Under the duplicate-tolerant metric the difference is \Tci{periodic_1s_dup} and P2 holds, but that metric was defined after the results were known and is therefore exploratory. P3 fails under both: the gate is not distinguishable from a periodic schedule with almost the same number of calls (22 against 21) (difference \Tci{periodic_matched} locked, \Tci{periodic_matched_dup} duplicate-tolerant) or from the diff-only baseline (\Tci{diff_only} and \Tci{diff_only_dup}). We therefore do not claim that the gate beats a cheaper schedule, and the stated claim ``equal F1 at far lower cost'' is supported only under the post-hoc metric.
 
@@ -233,6 +251,15 @@ Table~\ref{tab:cost} gives the on-device costs. VLM latency per call is practica
 \label{tab:cost}
 \input{paper/tab_cost}
 \end{table}
+
+Figure~\ref{fig:breakdown} shows where the wall time goes: VLM calls dominate every method, and the gate stages are a small slice of the gate's loop.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{paper/figs/breakdown.pdf}
+\caption{Wall time of each method on the two test clips (repeat 1), split into time inside VLM requests, time in the gate stages, and the remainder (decoding, resizing, bookkeeping). The dashed line is the video duration; bars beyond it cannot run in real time.}
+\label{fig:breakdown}
+\end{figure}
 
 \subsection{Ablation}
 Table~\ref{tab:abl} removes one stage at a time at the frozen thresholds. Removing SSIM or detection leaves the total number of calls unchanged (\Tv{abl_no_ssim}{vlm_calls} and \Tv{abl_no_detect}{vlm_calls} calls against \Tv{gate}{vlm_calls}), and removing frame differencing changes it by one (\Tv{abl_no_diff}{vlm_calls}). The totals hide per-video differences: removing detection gives \Tpv{abl_no_detect}{0} and \Tpv{abl_no_detect}{1} calls on the two test clips against \Tpv{gate}{0} and \Tpv{gate}{1} for the gate, which cancel in the sum, and removing SSIM moves the key-frame times because the SSIM term enters the event score (Eq.~(\ref{eq:score})) even though the stage rejected only \SsimRej{} of the \SsimRuns{} frames it evaluated. Removing detection raised the duplicate-tolerant F1 from \Tv{gate}{f1_dup} to \Tv{abl_no_detect}{f1_dup} and lowered loop energy from \Tv{gate}{energy_j}~J to \Tv{abl_no_detect}{energy_j}~J; the locked F1 is unchanged. On these clips the detection stage therefore did not help and may have hurt slightly, but the differences are one or two events. The cost of the stages is small but not zero: per evaluated frame, stage 1 takes \Tms{diff}~ms, SSIM \Tms{ssim}~ms and detection with tracking \Tms{detect}~ms; the gate fired on \FireRate\% of the \gateFrames{} frames it evaluated, and the detector ran on \DetectShare\% of them.

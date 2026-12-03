@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.25)  3 DEC 2026 01:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.25)  3 DEC 2026 09:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2147,79 +2147,97 @@ LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/it' will be
 (Font)              scaled to size 11.0pt on input line 119.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
 (Font)              scaled to size 10.95pt on input line 122.
+<paper/figs/anatomy.pdf, id=156, 455.2441pt x 104.7915pt>
+File: paper/figs/anatomy.pdf Graphic file (type pdf)
+<use paper/figs/anatomy.pdf>
+Package pdftex.def Info: paper/figs/anatomy.pdf  used on input line 132.
+(pdftex.def)             Requested size: 469.75539pt x 108.13632pt.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10> no
+t available
+(Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried ins
+tead on input line 133.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
+(Font)              scaled to size 7.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
+(Font)              scaled to size 10.0pt on input line 133.
+LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
+(Font)              scaled to size 7.0pt on input line 133.
  [3{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/libusMR.enc}{/home/tuan/t
 exmf/fonts/enc/dvips/libertine/lbtn_ki75ao.enc}{/home/tuan/texmf/fonts/enc/dvip
 s/libertinust1math/libusMI.enc}{/home/tuan/texmf/fonts/enc/dvips/libertine/lbtn
 _7grukw.enc}{/home/tuan/texmf/fonts/enc/dvips/libertinust1math/libusEX.enc}{/ho
-me/tuan/texmf/fonts/enc/dvips/libertinust1math/libusSYM.enc}] [4] [5]
-LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/m/n' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/m/it' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS2/libertinust1mathsym/m/n' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS2/libertinust1mathex/m/n' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1mathbb/m/n' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/b/n' will be
-(Font)              scaled to size 7.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
-(Font)              scaled to size 10.0pt on input line 186.
-LaTeX Font Info:    Font shape `LS1/libertinust1math/b/it' will be
-(Font)              scaled to size 7.0pt on input line 186.
- (./paper/tab_main.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 12--189
+me/tuan/texmf/fonts/enc/dvips/libertinust1math/libusSYM.enc} <./paper/figs/anat
+omy.pdf>]
+[4] [5] (./paper/tab_main.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 12--198
 
  []
 
-<paper/figs/pareto.pdf, id=190, 282.25133pt x 209.58301pt>
+[6]
+<paper/figs/pareto.pdf, id=242, 282.25133pt x 209.58301pt>
 File: paper/figs/pareto.pdf Graphic file (type pdf)
 <use paper/figs/pareto.pdf>
-Package pdftex.def Info: paper/figs/pareto.pdf  used on input line 195.
+Package pdftex.def Info: paper/figs/pareto.pdf  used on input line 204.
 (pdftex.def)             Requested size: 291.24603pt x 216.25986pt.
-[6]
-<paper/figs/timeline.pdf, id=198, 455.2441pt x 260.17201pt>
+<paper/figs/timeline.pdf, id=243, 455.2441pt x 260.17201pt>
 File: paper/figs/timeline.pdf Graphic file (type pdf)
 <use paper/figs/timeline.pdf>
-Package pdftex.def Info: paper/figs/timeline.pdf  used on input line 202.
+Package pdftex.def Info: paper/figs/timeline.pdf  used on input line 211.
 (pdftex.def)             Requested size: 469.75539pt x 268.47638pt.
- [7 <./paper/figs/pareto.pdf> <./paper/figs/timeline.pdf>]
+ [7 <./paper/figs/pareto.pdf>]
+<paper/figs/gallery.pdf, id=262, 455.2441pt x 169.8345pt>
+File: paper/figs/gallery.pdf Graphic file (type pdf)
+<use paper/figs/gallery.pdf>
+Package pdftex.def Info: paper/figs/gallery.pdf  used on input line 220.
+(pdftex.def)             Requested size: 469.75539pt x 175.2554pt.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
+(Font)              scaled to size 10.0pt on input line 221.
+ [8 <./paper/figs/timeline.pdf> <./paper/figs/gallery.pdf>]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 7.0pt on input line 212.
+(Font)              scaled to size 7.0pt on input line 230.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 5.0pt on input line 212.
-
-(./paper/tab_cost.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 12--235
+(Font)              scaled to size 5.0pt on input line 230.
+ (./paper/tab_cost.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 12--253
 
  []
 
-[8] (./paper/tab_abl.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 10--245
+[9]
+<paper/figs/breakdown.pdf, id=301, 341.43306pt x 173.448pt>
+File: paper/figs/breakdown.pdf Graphic file (type pdf)
+<use paper/figs/breakdown.pdf>
+Package pdftex.def Info: paper/figs/breakdown.pdf  used on input line 259.
+(pdftex.def)             Requested size: 366.40862pt x 186.14859pt.
+ (./paper/tab_abl.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 10--272
 
  []
 
-[9] [10] [11]
-LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10> no
-t available
-(Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried ins
-tead on input line 273.
-LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
-(Font)              scaled to size 10.0pt on input line 273.
- [12]
+[10 <./paper/figs/breakdown.pdf>] [11] [12] [13] [14]
 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (./paper.aux)
@@ -2231,11 +2249,11 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: B4BB6FEDF97A2F71B7F5759D9F5B3A52;3105.
  ) 
 Here is how much of TeX's memory you used:
- 39875 strings out of 468994
- 753915 string characters out of 5459060
- 1181123 words of memory out of 5000000
- 67480 multiletter control sequences out of 15000+600000
- 817025 words of font info for 435 fonts, out of 8000000 for 9000
+ 39933 strings out of 468994
+ 755464 string characters out of 5459060
+ 1175124 words of memory out of 5000000
+ 67509 multiletter control sequences out of 15000+600000
+ 824621 words of font info for 451 fonts, out of 8000000 for 9000
  264 hyphenation exceptions out of 8191
  100i,15n,147p,2639b,909s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </home/tuan/texmf/fonts/type1/public/libertinust1math/LibertinusT1Math.pfb></
@@ -2244,10 +2262,10 @@ home/tuan/texmf/fonts/type1/public/libertine/LinBiolinumT.pfb></home/tuan/texmf
 public/libertine/LinLibertineT.pfb></home/tuan/texmf/fonts/type1/public/liberti
 ne/LinLibertineTB.pfb></home/tuan/texmf/fonts/type1/public/libertine/LinLiberti
 neTBI.pfb></home/tuan/texmf/fonts/type1/public/libertine/LinLibertineTI.pfb>
-Output written on paper.pdf (12 pages, 1158945 bytes).
+Output written on paper.pdf (14 pages, 1329464 bytes).
 PDF statistics:
- 326 PDF objects out of 1000 (max. 8388607)
- 265 compressed objects within 3 object streams
- 56 named destinations out of 1000 (max. 500000)
- 86220 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 414 PDF objects out of 1000 (max. 8388607)
+ 318 compressed objects within 4 object streams
+ 61 named destinations out of 1000 (max. 500000)
+ 90331 words of extra memory for PDF output out of 106986 (max. 10000000)
 

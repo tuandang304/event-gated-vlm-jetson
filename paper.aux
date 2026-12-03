@@ -32,15 +32,18 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Cascaded Event Gate}{3}{subsection.3.1}\protected@file@percent }
 \newlabel{sec:gate}{{3.1}{3}{Cascaded Event Gate}{subsection.3.1}{}}
 \newlabel{sec:gate@cref}{{[subsection][1][3]3.1}{[1][3][]3}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Event Scoring and Key-Frame Selection}{3}{subsection.3.2}\protected@file@percent }
-\newlabel{sec:events}{{3.2}{3}{Event Scoring and Key-Frame Selection}{subsection.3.2}{}}
-\newlabel{sec:events@cref}{{[subsection][2][3]3.2}{[1][3][]3}{}{}{}}
-\newlabel{eq:score}{{1}{3}{Event Scoring and Key-Frame Selection}{equation.1}{}}
-\newlabel{eq:score@cref}{{[equation][1][]1}{[1][3][]3}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}VLM Back-End and Event Record}{3}{subsection.3.3}\protected@file@percent }
-\newlabel{sec:vlm}{{3.3}{3}{VLM Back-End and Event Record}{subsection.3.3}{}}
-\newlabel{sec:vlm@cref}{{[subsection][3][3]3.3}{[1][3][]3}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces One gate decision on the \texttt  {worker-zone-detection} test clip. (\textbf  {a}) Previous sampled frame; (\textbf  {b}) pixels changed by more than $\tau _p$ (stage 1); (\textbf  {c}) SSIM averaged per cell of an $8\times 8$ grid, worst cell outlined (stage 2); (\textbf  {d}) YOLOv8-nano detections (stage 3); (\textbf  {e}) the JSON record the VLM returned for this key-frame on the Jetson, copied from the raw run output. Panels b--d were recomputed with the gate code and weights on the figure host for illustration.}}{3}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:anatomy}{{2}{3}{One gate decision on the \texttt {worker-zone-detection} test clip. (\textbf {a}) Previous sampled frame; (\textbf {b}) pixels changed by more than $\tau _p$ (stage 1); (\textbf {c}) SSIM averaged per cell of an $8\times 8$ grid, worst cell outlined (stage 2); (\textbf {d}) YOLOv8-nano detections (stage 3); (\textbf {e}) the JSON record the VLM returned for this key-frame on the Jetson, copied from the raw run output. Panels b--d were recomputed with the gate code and weights on the figure host for illustration}{figure.caption.2}{}}
+\newlabel{fig:anatomy@cref}{{[figure][2][]2}{[1][3][]3}{}{}{}}
 \citation{ref-10}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Event Scoring and Key-Frame Selection}{4}{subsection.3.2}\protected@file@percent }
+\newlabel{sec:events}{{3.2}{4}{Event Scoring and Key-Frame Selection}{subsection.3.2}{}}
+\newlabel{sec:events@cref}{{[subsection][2][3]3.2}{[1][3][]4}{}{}{}}
+\newlabel{eq:score}{{1}{4}{Event Scoring and Key-Frame Selection}{equation.1}{}}
+\newlabel{eq:score@cref}{{[equation][1][]1}{[1][3][]4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}VLM Back-End and Event Record}{4}{subsection.3.3}\protected@file@percent }
+\newlabel{sec:vlm}{{3.3}{4}{VLM Back-End and Event Record}{subsection.3.3}{}}
+\newlabel{sec:vlm@cref}{{[subsection][3][3]3.3}{[1][4][]4}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Baselines and Ablation}{4}{subsection.3.4}\protected@file@percent }
 \newlabel{sec:baselines}{{3.4}{4}{Baselines and Ablation}{subsection.3.4}{}}
 \newlabel{sec:baselines@cref}{{[subsection][4][3]3.4}{[1][4][]4}{}{}{}}
@@ -48,57 +51,63 @@
 \newlabel{sec:setup}{{4}{4}{Experimental Setup}{section.4}{}}
 \newlabel{sec:setup@cref}{{[section][4][]4}{[1][4][]4}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Hardware and Software}{4}{subsection.4.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Data}{4}{subsection.4.2}\protected@file@percent }
-\newlabel{sec:data}{{4.2}{4}{Data}{subsection.4.2}{}}
-\newlabel{sec:data@cref}{{[subsection][2][4]4.2}{[1][4][]4}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Metrics}{4}{subsection.4.3}\protected@file@percent }
-\newlabel{sec:metrics}{{4.3}{4}{Metrics}{subsection.4.3}{}}
-\newlabel{sec:metrics@cref}{{[subsection][3][4]4.3}{[1][4][]4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Data}{5}{subsection.4.2}\protected@file@percent }
+\newlabel{sec:data}{{4.2}{5}{Data}{subsection.4.2}{}}
+\newlabel{sec:data@cref}{{[subsection][2][4]4.2}{[1][4][]5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Metrics}{5}{subsection.4.3}\protected@file@percent }
+\newlabel{sec:metrics}{{4.3}{5}{Metrics}{subsection.4.3}{}}
+\newlabel{sec:metrics@cref}{{[subsection][3][4]4.3}{[1][5][]5}{}{}{}}
 \newlabel{eq:red}{{2}{5}{Metrics}{equation.2}{}}
 \newlabel{eq:red@cref}{{[equation][2][]2}{[1][5][]5}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Protocol}{5}{subsection.4.4}\protected@file@percent }
 \newlabel{sec:protocol}{{4.4}{5}{Protocol}{subsection.4.4}{}}
 \newlabel{sec:protocol@cref}{{[subsection][4][4]4.4}{[1][5][]5}{}{}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Development-set grid. The gate grid is the Cartesian product; the diff-only grid is one-dimensional.}}{5}{table.caption.2}\protected@file@percent }
-\newlabel{tab:grid}{{1}{5}{Development-set grid. The gate grid is the Cartesian product; the diff-only grid is one-dimensional}{table.caption.2}{}}
-\newlabel{tab:grid@cref}{{[table][1][]1}{[1][5][]5}{}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{5}{section.5}\protected@file@percent }
-\newlabel{sec:results}{{5}{5}{Results}{section.5}{}}
-\newlabel{sec:results@cref}{{[section][5][]5}{[1][5][]5}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Development-set grid. The gate grid is the Cartesian product; the diff-only grid is one-dimensional.}}{6}{table.caption.3}\protected@file@percent }
+\newlabel{tab:grid}{{1}{6}{Development-set grid. The gate grid is the Cartesian product; the diff-only grid is one-dimensional}{table.caption.3}{}}
+\newlabel{tab:grid@cref}{{[table][1][]1}{[1][6][]6}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{6}{section.5}\protected@file@percent }
+\newlabel{sec:results}{{5}{6}{Results}{section.5}{}}
+\newlabel{sec:results@cref}{{[section][5][]5}{[1][6][]6}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Development-Set Selection}{6}{subsection.5.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Test Set: Accuracy and Calls}{6}{subsection.5.2}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Test-set accuracy and VLM calls (mean $\pm $ SD over three repeats; F1 and call counts do not vary between repeats). F1 is the locked metric. F1 (dup-tol.) counts repeated positive predictions inside an already-matched ground-truth event as duplicates rather than false positives; it was added after the held-out run. Call reduction is relative to periodic 1~s.}}{6}{table.caption.3}\protected@file@percent }
-\newlabel{tab:main}{{2}{6}{Test-set accuracy and VLM calls (mean $\pm $ SD over three repeats; F1 and call counts do not vary between repeats). F1 is the locked metric. F1 (dup-tol.) counts repeated positive predictions inside an already-matched ground-truth event as duplicates rather than false positives; it was added after the held-out run. Call reduction is relative to periodic 1~s}{table.caption.3}{}}
-\newlabel{tab:main@cref}{{[table][2][]2}{[1][6][]6}{}{}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Call reduction versus event F1 (locked metric). Grey: gate configurations of the development sweep; circled: the non-dominated ones. Markers: frozen configurations on the held-out test set (repeat 1).}}{7}{figure.caption.4}\protected@file@percent }
-\newlabel{fig:pareto}{{2}{7}{Call reduction versus event F1 (locked metric). Grey: gate configurations of the development sweep; circled: the non-dominated ones. Markers: frozen configurations on the held-out test set (repeat 1)}{figure.caption.4}{}}
-\newlabel{fig:pareto@cref}{{[figure][2][]2}{[1][6][]7}{}{}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces VLM calls on the test videos (repeat 1). Grey bands are ground-truth events; each tick is one VLM call. P5: periodic 5~s; Pm: periodic-matched; D: diff-only; Gate: full gate.}}{7}{figure.caption.5}\protected@file@percent }
-\newlabel{fig:timeline}{{3}{7}{VLM calls on the test videos (repeat 1). Grey bands are ground-truth events; each tick is one VLM call. P5: periodic 5~s; Pm: periodic-matched; D: diff-only; Gate: full gate}{figure.caption.5}{}}
-\newlabel{fig:timeline@cref}{{[figure][3][]3}{[1][7][]7}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Test Set: Pass Rules}{7}{subsection.5.3}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Pass rules from the locked protocol. P1: call reduction $\ge 80\%$. P2: lower 95\% bound of $F_1(\text  {gate})-F_1(\text  {periodic 1 s}) \ge -0.15$. P3: lower bound of $F_1(\text  {gate})-F_1(\text  {periodic-matched}) > 0$. P4: energy per predicted event below periodic 1~s. P4b: energy per ground-truth event below periodic 1~s (added after the held-out run). The two columns differ only in how duplicate predictions are counted.}}{8}{table.caption.6}\protected@file@percent }
-\newlabel{tab:rules}{{3}{8}{Pass rules from the locked protocol. P1: call reduction $\ge 80\%$. P2: lower 95\% bound of $F_1(\text {gate})-F_1(\text {periodic 1 s}) \ge -0.15$. P3: lower bound of $F_1(\text {gate})-F_1(\text {periodic-matched}) > 0$. P4: energy per predicted event below periodic 1~s. P4b: energy per ground-truth event below periodic 1~s (added after the held-out run). The two columns differ only in how duplicate predictions are counted}{table.caption.6}{}}
-\newlabel{tab:rules@cref}{{[table][3][]3}{[1][8][]8}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Test Set: Latency, Memory and Energy}{8}{subsection.5.4}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Test-set cost on the Jetson Orin Nano 8~GB (mean $\pm $ SD over three repeats). Latency is per VLM call. Peak RAM is system-wide (tegrastats). Wall is the loop time and ``Wall / video'' its ratio to the video duration (values above 1: cannot run live; this column and the window energy are computed from the repeat means). Loop energy is mean VDD\_IN power times wall time; the window energy adds idle power for the time a loop finishes before the video ends; the last column divides loop energy by the number of ground-truth events.}}{9}{table.caption.7}\protected@file@percent }
-\newlabel{tab:cost}{{4}{9}{Test-set cost on the Jetson Orin Nano 8~GB (mean $\pm $ SD over three repeats). Latency is per VLM call. Peak RAM is system-wide (tegrastats). Wall is the loop time and ``Wall / video'' its ratio to the video duration (values above 1: cannot run live; this column and the window energy are computed from the repeat means). Loop energy is mean VDD\_IN power times wall time; the window energy adds idle power for the time a loop finishes before the video ends; the last column divides loop energy by the number of ground-truth events}{table.caption.7}{}}
-\newlabel{tab:cost@cref}{{[table][4][]4}{[1][8][]9}{}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Ablation}{9}{subsection.5.5}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Stage ablation on the test set at frozen thresholds (mean $\pm $ SD over three repeats; the three repeats are identical in F1 and calls). ``Gate $-$ X'' removes stage X from the chain.}}{9}{table.caption.8}\protected@file@percent }
-\newlabel{tab:abl}{{5}{9}{Stage ablation on the test set at frozen thresholds (mean $\pm $ SD over three repeats; the three repeats are identical in F1 and calls). ``Gate $-$ X'' removes stage X from the chain}{table.caption.8}{}}
-\newlabel{tab:abl@cref}{{[table][5][]5}{[1][9][]9}{}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {6}Deviations from the Protocol}{9}{section.6}\protected@file@percent }
-\newlabel{sec:deviation}{{6}{9}{Deviations from the Protocol}{section.6}{}}
-\newlabel{sec:deviation@cref}{{[section][6][]6}{[1][9][]9}{}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {7}Discussion}{10}{section.7}\protected@file@percent }
-\newlabel{sec:discussion}{{7}{10}{Discussion}{section.7}{}}
-\newlabel{sec:discussion@cref}{{[section][7][]7}{[1][10][]10}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Test-set accuracy and VLM calls (mean $\pm $ SD over three repeats; F1 and call counts do not vary between repeats). F1 is the locked metric. F1 (dup-tol.) counts repeated positive predictions inside an already-matched ground-truth event as duplicates rather than false positives; it was added after the held-out run. Call reduction is relative to periodic 1~s.}}{7}{table.caption.4}\protected@file@percent }
+\newlabel{tab:main}{{2}{7}{Test-set accuracy and VLM calls (mean $\pm $ SD over three repeats; F1 and call counts do not vary between repeats). F1 is the locked metric. F1 (dup-tol.) counts repeated positive predictions inside an already-matched ground-truth event as duplicates rather than false positives; it was added after the held-out run. Call reduction is relative to periodic 1~s}{table.caption.4}{}}
+\newlabel{tab:main@cref}{{[table][2][]2}{[1][6][]7}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Call reduction versus event F1 (locked metric). Grey: gate configurations of the development sweep; circled: the non-dominated ones. Markers: frozen configurations on the held-out test set (repeat 1).}}{7}{figure.caption.5}\protected@file@percent }
+\newlabel{fig:pareto}{{3}{7}{Call reduction versus event F1 (locked metric). Grey: gate configurations of the development sweep; circled: the non-dominated ones. Markers: frozen configurations on the held-out test set (repeat 1)}{figure.caption.5}{}}
+\newlabel{fig:pareto@cref}{{[figure][3][]3}{[1][7][]7}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces VLM calls on the test videos (repeat 1). Grey bands are ground-truth events; each tick is one VLM call. P5: periodic 5~s; Pm: periodic-matched; D: diff-only; Gate: full gate.}}{8}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:timeline}{{4}{8}{VLM calls on the test videos (repeat 1). Grey bands are ground-truth events; each tick is one VLM call. P5: periodic 5~s; Pm: periodic-matched; D: diff-only; Gate: full gate}{figure.caption.6}{}}
+\newlabel{fig:timeline@cref}{{[figure][4][]4}{[1][7][]8}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Key-frames selected by the full gate on the test clips (repeat 1) and the \textit  {action}, \textit  {objects} and \textit  {description} fields of the VLM record for each, taken verbatim from the raw outputs. Red: a description with a hallucinated detail.}}{8}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:gallery}{{5}{8}{Key-frames selected by the full gate on the test clips (repeat 1) and the \textit {action}, \textit {objects} and \textit {description} fields of the VLM record for each, taken verbatim from the raw outputs. Red: a description with a hallucinated detail}{figure.caption.7}{}}
+\newlabel{fig:gallery@cref}{{[figure][5][]5}{[1][8][]8}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Test Set: Pass Rules}{8}{subsection.5.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Pass rules from the locked protocol. P1: call reduction $\ge 80\%$. P2: lower 95\% bound of $F_1(\text  {gate})-F_1(\text  {periodic 1 s}) \ge -0.15$. P3: lower bound of $F_1(\text  {gate})-F_1(\text  {periodic-matched}) > 0$. P4: energy per predicted event below periodic 1~s. P4b: energy per ground-truth event below periodic 1~s (added after the held-out run). The two columns differ only in how duplicate predictions are counted.}}{9}{table.caption.8}\protected@file@percent }
+\newlabel{tab:rules}{{3}{9}{Pass rules from the locked protocol. P1: call reduction $\ge 80\%$. P2: lower 95\% bound of $F_1(\text {gate})-F_1(\text {periodic 1 s}) \ge -0.15$. P3: lower bound of $F_1(\text {gate})-F_1(\text {periodic-matched}) > 0$. P4: energy per predicted event below periodic 1~s. P4b: energy per ground-truth event below periodic 1~s (added after the held-out run). The two columns differ only in how duplicate predictions are counted}{table.caption.8}{}}
+\newlabel{tab:rules@cref}{{[table][3][]3}{[1][9][]9}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Test Set: Latency, Memory and Energy}{9}{subsection.5.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Test-set cost on the Jetson Orin Nano 8~GB (mean $\pm $ SD over three repeats). Latency is per VLM call. Peak RAM is system-wide (tegrastats). Wall is the loop time and ``Wall / video'' its ratio to the video duration (values above 1: cannot run live; this column and the window energy are computed from the repeat means). Loop energy is mean VDD\_IN power times wall time; the window energy adds idle power for the time a loop finishes before the video ends; the last column divides loop energy by the number of ground-truth events.}}{10}{table.caption.9}\protected@file@percent }
+\newlabel{tab:cost}{{4}{10}{Test-set cost on the Jetson Orin Nano 8~GB (mean $\pm $ SD over three repeats). Latency is per VLM call. Peak RAM is system-wide (tegrastats). Wall is the loop time and ``Wall / video'' its ratio to the video duration (values above 1: cannot run live; this column and the window energy are computed from the repeat means). Loop energy is mean VDD\_IN power times wall time; the window energy adds idle power for the time a loop finishes before the video ends; the last column divides loop energy by the number of ground-truth events}{table.caption.9}{}}
+\newlabel{tab:cost@cref}{{[table][4][]4}{[1][9][]10}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Wall time of each method on the two test clips (repeat 1), split into time inside VLM requests, time in the gate stages, and the remainder (decoding, resizing, bookkeeping). The dashed line is the video duration; bars beyond it cannot run in real time.}}{10}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:breakdown}{{6}{10}{Wall time of each method on the two test clips (repeat 1), split into time inside VLM requests, time in the gate stages, and the remainder (decoding, resizing, bookkeeping). The dashed line is the video duration; bars beyond it cannot run in real time}{figure.caption.10}{}}
+\newlabel{fig:breakdown@cref}{{[figure][6][]6}{[1][10][]10}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Ablation}{10}{subsection.5.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Stage ablation on the test set at frozen thresholds (mean $\pm $ SD over three repeats; the three repeats are identical in F1 and calls). ``Gate $-$ X'' removes stage X from the chain.}}{11}{table.caption.11}\protected@file@percent }
+\newlabel{tab:abl}{{5}{11}{Stage ablation on the test set at frozen thresholds (mean $\pm $ SD over three repeats; the three repeats are identical in F1 and calls). ``Gate $-$ X'' removes stage X from the chain}{table.caption.11}{}}
+\newlabel{tab:abl@cref}{{[table][5][]5}{[1][10][]11}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Deviations from the Protocol}{11}{section.6}\protected@file@percent }
+\newlabel{sec:deviation}{{6}{11}{Deviations from the Protocol}{section.6}{}}
+\newlabel{sec:deviation@cref}{{[section][6][]6}{[1][11][]11}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Discussion}{11}{section.7}\protected@file@percent }
+\newlabel{sec:discussion}{{7}{11}{Discussion}{section.7}{}}
+\newlabel{sec:discussion@cref}{{[section][7][]7}{[1][11][]11}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Conclusions}{12}{section.8}\protected@file@percent }
+\newlabel{sec:conclusions}{{8}{12}{Conclusions}{section.8}{}}
+\newlabel{sec:conclusions@cref}{{[section][8][]8}{[1][12][]12}{}{}{}}
 \citation{ref-11}
 \citation{ref-10}
-\@writefile{toc}{\contentsline {section}{\numberline {8}Conclusions}{11}{section.8}\protected@file@percent }
-\newlabel{sec:conclusions}{{8}{11}{Conclusions}{section.8}{}}
-\newlabel{sec:conclusions@cref}{{[section][8][]8}{[1][11][]11}{}{}{}}
 \bibcite{ref-1}{{1}{}{{}}{{}}}
 \bibcite{ref-2}{{2}{}{{}}{{}}}
 \bibcite{ref-3}{{3}{}{{}}{{}}}
@@ -108,12 +117,12 @@
 \bibcite{ref-7}{{7}{}{{}}{{}}}
 \bibcite{ref-8}{{8}{}{{}}{{}}}
 \bibcite{ref-9}{{9}{}{{}}{{}}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}References}{13}{section.9}\protected@file@percent }
 \bibcite{ref-10}{{10}{}{{}}{{}}}
 \bibcite{ref-11}{{11}{}{{}}{{}}}
 \providecommand\NAT@force@numbers{}\NAT@force@numbers
-\expandafter\ifx\csname c@page@totc\endcsname\relax\newcounter{page@totc}\fi\setcounter{page@totc}{12}
-\@writefile{toc}{\contentsline {section}{\numberline {9}References}{12}{section.9}\protected@file@percent }
-\newlabel{LastPage}{{8}{12}{}{page.12}{}}
-\gdef\lastpage@lastpage{12}
-\gdef\lastpage@lastpageHy{12}
-\gdef \@abspage@last{12}
+\expandafter\ifx\csname c@page@totc\endcsname\relax\newcounter{page@totc}\fi\setcounter{page@totc}{14}
+\newlabel{LastPage}{{8}{14}{}{page.14}{}}
+\gdef\lastpage@lastpage{14}
+\gdef\lastpage@lastpageHy{14}
+\gdef \@abspage@last{14}
