@@ -3,7 +3,7 @@
 # The script starts one llama-server per VLM and stops that same process (its own child) before the next.
 set -u
 B=~/llama_bench_orx/llama.cpp/build/bin; M=~/evg/models; DATA=~/evg/mds; OUT=~/evg/results_v2
-PY="env PYTHONPATH=$HOME/evg/pylib $HOME/venvs/bench/bin/python"
+PY="env PYTHONPATH=$HOME/evg/pylib $HOME/venvs/u830/bin/python"
 R="$PY scripts/reproduce_v2.py"
 SPID=""
 cd ~/evg/code
@@ -30,6 +30,7 @@ phase features; $R features --data $DATA --out $OUT || exit 1
 start Qwen2.5-VL-3B-Instruct 0 || exit 1
 phase dev;      $R dev --data $DATA --out $OUT --set vlm.backend=llamacpp || exit 1
 stop
+[ "${UNTIL:-}" = dev ] && { phase "stopping after dev (UNTIL=dev)"; exit 0; }
 phase novlm;    $R novlm --data $DATA --out $OUT
 start Qwen2.5-VL-3B-Instruct 0 || exit 1
 phase test3b;   $R test --ablate --data $DATA --out $OUT --vlm qwen25vl3b --set vlm.backend=llamacpp || echo "test3b FAILED"

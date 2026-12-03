@@ -6,6 +6,7 @@ write GT JSON in this repo's format, download videos from the public S3 bucket.
 import argparse
 import json
 import random
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -127,4 +128,9 @@ if __name__ == "__main__":
                     (out / f"{n}.json").write_text(json.dumps({"video": f"{n}.avi", "regime": c["regime"],
                                                                "events": load(a.repo, n)}, indent=1))
                 elif not (out / f"{n}.avi").exists():
-                    urllib.request.urlretrieve(f"{S3}/{n[:10]}/{n[11:13]}/{n}.r13.avi", out / f"{n}.avi")
+                    for h in (int(n[11:13]), int(n[11:13]) + 1):  # the bucket folder is sometimes the next hour
+                        try:
+                            urllib.request.urlretrieve(f"{S3}/{n[:10]}/{h:02d}/{n}.r13.avi", out / f"{n}.avi")
+                            break
+                        except urllib.error.HTTPError:
+                            continue
