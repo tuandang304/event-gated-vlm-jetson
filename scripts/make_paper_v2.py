@@ -159,24 +159,27 @@ def main():
     fig.savefig(out / "figs/scenes.png", dpi=160)
     plt.close(fig)
     # (2) Pareto: call reduction vs onset-F1, per VLM
-    fig, axs = plt.subplots(1, len(vlms), figsize=(W, 2.3), sharey=True, squeeze=False)
+    fig, axs = plt.subplots(1, len(vlms), figsize=(W, 2.7), sharey=True, squeeze=False)
     for x, v in zip(axs[0], vlms):
         for m in MAIN:
             r = M.get((v, m))
             if r:
-                x.scatter(r["call_reduction_pct"], r["onset_f1"], s=22, color=COL[m], label=MN[m].replace("$-$", "-"),
+                roi = m == "gate_roi"  # same calls as the gate by construction: hollow ring so both stay visible
+                x.scatter(r["call_reduction_pct"], r["onset_f1"], s=46 if roi else 22, label=MN[m].replace("$-$", "-"),
+                          facecolors="none" if roi else COL[m], edgecolors=COL[m], linewidths=1.0 if roi else 0,
                           marker="o" if m.startswith("gate") else ("s" if m.startswith("periodic") else "^"))
         x.set_title(VLMN[v], fontsize=7)
         x.set_xlabel("Call reduction vs periodic 1 s (%)")
     axs[0][0].set_ylabel("Onset-F1 (test)")
-    axs[0][-1].legend(fontsize=5.5, frameon=False, loc="lower left")
-    fig.tight_layout()
+    h_, l_ = axs[0][0].get_legend_handles_labels()
+    fig.legend(h_, l_, fontsize=5.8, frameon=False, ncol=4, loc="lower center")
+    fig.tight_layout(rect=(0, 0.16, 1, 1))
     fig.savefig(out / "figs/pareto.pdf")
     fig.savefig(out / "figs/pareto.png", dpi=160)
     plt.close(fig)
     # (3) regime bars (primary VLM): onset-F1 and FA/h
     ms = [m for m in MAIN + ["detector_only"] if ((P if m != "detector_only" else "novlm"), m, "A") in reg]
-    fig, axs = plt.subplots(1, 2, figsize=(W, 2.2))
+    fig, axs = plt.subplots(1, 2, figsize=(W, 2.6))
     for j, key in enumerate(("onset_f1", "fa_per_h")):
         for i, m in enumerate(ms):
             v = "novlm" if m == "detector_only" else P
@@ -184,8 +187,9 @@ def main():
                        label=MN[m].replace("$-$", "-"))
         axs[j].set_xticks(np.arange(3) + 0.4 - 0.4 / len(ms), ["A sparse", "B distractor", "C dense"])
         axs[j].set_ylabel("Onset-F1" if j == 0 else "False alarms per hour")
-    axs[0].legend(fontsize=5.5, frameon=False, ncol=2)
-    fig.tight_layout()
+    h_, l_ = axs[0].get_legend_handles_labels()
+    fig.legend(h_, l_, fontsize=5.8, frameon=False, ncol=5, loc="lower center")
+    fig.tight_layout(rect=(0, 0.13, 1, 1))
     fig.savefig(out / "figs/regimes.pdf")
     fig.savefig(out / "figs/regimes.png", dpi=160)
     plt.close(fig)
@@ -195,7 +199,10 @@ def main():
         ms_ = [m for m in MAIN if (v, m) in M]
         ax.bar(np.arange(len(ms_)) + i * 0.27, [M[(v, m)]["j_per_detected"] for m in ms_], 0.27, label=VLMN[v])
     ax.set_xticks(np.arange(len(MAIN)) + 0.27, [MN[m].replace("$-$", "-") for m in MAIN], rotation=30, ha="right")
-    ax.set_yscale("log")
+    if any(np.isfinite(M[(v, m)]["j_per_detected"]) for v in vlms for m in MAIN if (v, m) in M):
+        ax.set_yscale("log")
+    else:  # no power meter (off-device dry run): keep the empty panel, never invent values
+        print("WARNING: no energy values; energy figure is empty")
     ax.set_ylabel("Window energy per detected\ninstance (J, log scale)")
     ax.legend(fontsize=6, frameon=False)
     fig.tight_layout()
@@ -229,7 +236,8 @@ def main():
             lat += clip_counts(run, g, ec, 300)["lat"]
         if lat:
             xs = np.sort(lat)
-            ax.plot(xs, np.arange(1, len(xs) + 1) / len(xs), color=COL[m], label=MN[m].replace("$-$", "-"))
+            ax.plot(xs, np.arange(1, len(xs) + 1) / len(xs), color=COL[m], label=MN[m].replace("$-$", "-"),
+                    ls="--" if m == "gate_roi" else "-")
     ax.set_xlim(-2, 60)
     ax.set_xlabel("Event-to-alert latency (s)")
     ax.set_ylabel("Fraction of detected instances")
@@ -239,11 +247,11 @@ def main():
     fig.savefig(out / "figs/latency.png", dpi=160)
     plt.close(fig)
     # (7) qualitative: gate key-frames (+ ROI crops) with records, one per regime, primary VLM
-    fig, ax = plt.subplots(2, 3, figsize=(W, 3.0), gridspec_kw={"height_ratios": [1.2, 0.8]})
+    fig, ax = plt.subplots(2, 3, figsize=(W, 2.45), gridspec_kw={"height_ratios": [1.3, 0.55]})
     for j, rg in enumerate("ABC"):
         gp = next(p for g, p in zip(G, gts) if g["regime"] == rg)
         g = json.loads(gp.read_text())
-        run = json.loads((R / f"test_{P}" / "gate_roi" / f"{gp.stem}.json").read_text())
+        run = json.loads((R / f"test_{P}" / "gate" / f"{gp.stem}.json").read_text())  # full frame = what this VLM saw
         recs = [r for r in run["records"] if r["action"].lower() not in ("none", "")]
         r = recs[len(recs) // 2] if recs else run["records"][0]
         c = cv2.VideoCapture(str(gp.with_suffix(".avi")))
@@ -266,6 +274,7 @@ def main():
     from eval.metrics2 import positive
     fig, axs = plt.subplots(3, 1, figsize=(W, 3.6), sharex=True)
     lanes = [("periodic_2s", "Periodic 2 s"), ("periodic_matched", "Periodic (matched)"), ("gate", "Gate v2")]
+    LC = {"periodic_2s": "#1f77b4", "periodic_matched": "#9467bd", "gate": "#d62728"}  # black is reserved for false alarms
     for x, rg in zip(axs, "ABC"):
         gp = next(p for g, p in zip(G, gts) if g["regime"] == rg)
         g = json.loads(gp.read_text())
@@ -279,16 +288,18 @@ def main():
             fa = [t for t in ts if not any(a <= t <= b for a, b in win)]
             ok = [t for t in ts if t not in fa]
             y = 2 - k
-            x.vlines(neg, y - 0.25, y + 0.25, color="#c7c7c7", lw=0.5)
-            x.vlines(ok, y - 0.3, y + 0.3, color=COL[m], lw=0.8)
-            x.scatter(fa, [y + 0.42] * len(fa), marker="v", s=7, color="black", lw=0)
+            x.vlines(neg, y - 0.2, y + 0.2, color="#c7c7c7", lw=0.5)
+            x.vlines(fa, y - 0.3, y + 0.3, color="black", lw=0.6)
+            x.vlines(ok, y - 0.3, y + 0.3, color=LC[m], lw=0.8)
         x.set_yticks([3.2, 2, 1, 0], ["GT activity", *[l for _, l in lanes]], fontsize=6)
         x.set_ylim(-0.6, 3.9)
         x.set_title(f"Regime {rg}: {gp.stem.split('.')[-2]} {gp.stem.split('.')[-1]}", fontsize=6.5, loc="left")
         for s_ in ("top", "right"):
             x.spines[s_].set_visible(False)
     axs[-1].set_xlabel("Video time (s)")
-    fig.tight_layout(pad=0.3)
+    fig.tight_layout(pad=0.3, rect=(0, 0.04, 1, 1))
+    fig.text(0.01, 0.005, "Green: annotated instances. Ticks at record time: coloured = alert inside an instance window, "
+             "black = false alarm, grey = record answered 'none' (no alert).", fontsize=5.6)
     fig.savefig(out / "figs/timeline.pdf")
     fig.savefig(out / "figs/timeline.png", dpi=160)
     plt.close(fig)
