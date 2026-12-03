@@ -1,0 +1,119 @@
+# PROTOCOL_v2 configuration (see PROTOCOL_v2.md). v1 runs used configs/default.yaml.
+video:
+  gate_fps: 5
+  gate_width: 320
+gate:
+  stages:
+    hist: false
+    diff: true
+    ssim: true
+    detect: true
+  diff:
+    pixel_threshold: 25
+    min_changed_frac: 0.01
+    adaptive_k: 3.0
+  ssim:
+    grid: 8
+    threshold: 0.9
+  detect:
+    backend: ultralytics
+    weights: models/yolov8n.pt
+    tracker: bytetrack.yaml
+    conf: 0.3
+    imgsz: 320
+    classes:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 7
+    min_hits: 2
+    min_motion: 0.02
+    motion: xy
+    area_change: 0.5
+  hist:
+    threshold: 0.2
+scoring:
+  w_diff: 1.0
+  w_ssim: 1.0
+  w_detect: 1.0
+  event_gap_s: 1.5
+  max_event_s: 10.0
+  keyframes_per_event: 1
+  min_keyframe_gap_s: 0.5
+  min_event_score: 0.0
+vlm:
+  backend: mock
+  url: http://127.0.0.1:8080
+  model: qwen2.5-vl-3b
+  max_tokens: 200
+  temperature: 0.0
+  timeout_s: 60
+  image_width: 448
+  jpeg_quality: 85
+  mock_latency_s: 0.0
+  prompt: 'Describe what is happening in this surveillance image as JSON with keys:
+    "objects" (list of visible moving things, e.g. person, car), "action" (e.g. "walking";
+    use "none" if nothing is moving or no people/vehicles are visible), "description"
+    (one short sentence), "confidence" (0 to 1).
+
+    '
+  roi: false
+eval:
+  tolerance_s: 1.0
+  merge_gap_s: 2.0
+  min_confidence: 0.3
+  no_event_actions:
+  - none
+  - nothing
+  - idle
+  - no action
+  reference_period_s: 1.0
+  periods_s:
+  - 1
+  - 2
+  - 5
+  power: true
+  tegrastats_interval_ms: 200
+  window_pad_s: 1.0
+  coverage_horizon_s: 5.0
+sweep:
+  gate.diff.min_changed_frac:
+  - 0.002
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.05
+  - 0.1
+  gate.ssim.threshold:
+  - 0.8
+  - 0.9
+  lifecycle.heartbeat_s:
+  - 0
+  - 10
+  - 30
+sweep_diff_only:
+  gate.diff.min_changed_frac:
+  - 0.002
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.05
+  - 0.1
+protocol:
+  min_dev_f1: 0.8
+  cost_repeats: 3
+  noninferiority_margin: 0.1
+  bootstrap_n: 10000
+  min_call_reduction_pct: 80
+lifecycle:
+  heartbeat_s: 0
+sweep_hist:
+  gate.hist.threshold:
+  - 0.05
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5

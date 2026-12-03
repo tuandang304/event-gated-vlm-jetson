@@ -30,3 +30,22 @@ def test_tegrastats_parse():
 def test_parse_record():
     assert parse_record('noise {"objects":["car"],"action":"drive","confidence":0.8} x')["action"] == "drive"
     assert parse_record("no json") is None
+
+
+def test_metrics2_basics():
+    from eval.metrics2 import clip_counts, pooled, cp, holm, gt_group, text_groups
+    ec = {"min_confidence": 0.3, "no_event_actions": ["none"], "window_pad_s": 1.0, "coverage_horizon_s": 5.0}
+    gt = {"events": [{"t_start": 10, "t_end": 20, "action": "vehicle_turns_left", "objects": ["vehicle"]},
+                     {"t_start": 50, "t_end": 52, "action": "person_opens_facility_door", "objects": ["person"]}]}
+    rec = lambda t, a, d: {"timestamp": t, "action": a, "description": d, "objects": [], "confidence": 0.9}
+    run = {"records": [rec(12, "driving", "A car turns left."), rec(13, "driving", "car"), rec(30, "walking", "a man"),
+                       rec(40, "none", "")],
+           "calls": [{"t": 12, "t_issue": 12, "latency_s": 2}, {"t": 13, "t_issue": 13, "latency_s": 2},
+                     {"t": 30, "t_issue": 30, "latency_s": 2}, {"t": 40, "t_issue": 40, "latency_s": 2}]}
+    p = pooled([clip_counts(run, gt, ec, 100)])
+    assert p["detected"] == 1 and p["alerts"] == 3 and p["alert_tp"] == 2  # repeats inside one event are not FPs
+    assert p["lat"] if False else abs(p["lat_p50"] - 4) < 1e-9  # alert done at 14, onset 10
+    assert p["action_acc"] == 1.0 and gt_group("person_opens_facility_door") == "door" and "door" in text_groups(rec(0, "x", "opens the door"))
+    lo, hi = cp(11, 11)
+    assert abs(lo - 0.025 ** (1 / 11)) < 1e-6 and hi == 1.0
+    assert holm([0.01, 0.04, 0.03]) == [0.03, 0.06, 0.06]

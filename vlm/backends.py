@@ -67,7 +67,7 @@ class Mock(Backend):
                            "description": "a box moves" if on else "static scene", "confidence": 0.9})
 
 
-BACKENDS = {"llamacpp": LlamaCpp, "ollama": Ollama, "mock": Mock}
+BACKENDS = {"llamacpp": LlamaCpp, "ollama": Ollama, "mock": Mock, "none": Backend}  # none: detector-only, never called
 
 
 def parse_record(text):

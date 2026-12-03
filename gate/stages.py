@@ -1,4 +1,5 @@
-"""The three gate stages. Each: run(frame_gray, frame_bgr, prev_gray, cfg) -> (fired, value)."""
+"""Gate stages. Each: run(gray, bgr, prev_gray, value=None) -> (fired, value). A precomputed `value` (feature
+cache, used only for dev sweeps) skips the computation and applies the threshold to it."""
 import cv2
 import numpy as np
 
@@ -15,15 +16,46 @@ def ssim(a, b, grid=1):
     return float(cv2.resize(m, (grid, grid), interpolation=cv2.INTER_AREA).min())
 
 
+def changed_fraction(gray, prev, px, k=0.0):
+    """Fraction of pixels whose |difference| exceeds max(px, median + k * 1.4826 * MAD). k = 0 is the fixed
+    v1 threshold; k > 0 raises the threshold when the whole frame changes (illumination, sensor noise)."""
+    d = cv2.absdiff(gray, prev)
+    thr = px
+    if k > 0:
+        med = float(np.median(d))
+        thr = max(px, med + k * 1.4826 * float(np.median(np.abs(d.astype(np.float32) - med))))
+    return float((d > thr).mean())
+
+
+def hist_distance(bgr, prev_hist):
+    """Bhattacharyya distance between HSV (16x8) histograms; returns (distance, this frame's histogram)."""
+    h = cv2.calcHist([cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)], [0, 1], None, [16, 8], [0, 180, 0, 256])
+    cv2.normalize(h, h)
+    return (0.0 if prev_hist is None else float(cv2.compareHist(prev_hist, h, cv2.HISTCMP_BHATTACHARYYA))), h
+
+
 class DiffStage:
     name = "diff"
 
     def __init__(self, c):
-        self.px, self.frac = c["pixel_threshold"], c["min_changed_frac"]
+        self.px, self.frac, self.k = c["pixel_threshold"], c["min_changed_frac"], c.get("adaptive_k", 0.0)
 
-    def run(self, gray, bgr, prev):
-        changed = float((cv2.absdiff(gray, prev) > self.px).mean())
+    def run(self, gray, bgr, prev, value=None):
+        changed = changed_fraction(gray, prev, self.px, self.k) if value is None else value
         return changed >= self.frac, changed
+
+
+class HistStage:
+    """Classic shot/keyframe trigger: colour-histogram change between consecutive sampled frames."""
+    name = "hist"
+
+    def __init__(self, c):
+        self.thr, self.prev_hist = c["threshold"], None
+
+    def run(self, gray, bgr, prev, value=None):
+        if value is None:
+            value, self.prev_hist = hist_distance(bgr, self.prev_hist)
+        return value >= self.thr, value
 
 
 class SSIMStage:
@@ -32,18 +64,20 @@ class SSIMStage:
     def __init__(self, c):
         self.thr, self.grid = c["threshold"], c["grid"]
 
-    def run(self, gray, bgr, prev):
-        s = ssim(gray, prev, self.grid)
+    def run(self, gray, bgr, prev, value=None):
+        s = ssim(gray, prev, self.grid) if value is None else value
         return s < self.thr, s
 
 
 class DetectStage:
     """Detector + tracker. Fires on a new confirmed track or a track that moved > min_motion.
-    Value = (#new + #moved tracks). Tracker state persists across skipped frames (cascade gaps)."""
+    Value = (#new + #moved tracks). Tracker state persists across skipped frames (cascade gaps).
+    motion "x" (v1): horizontal centre shift / width. "xy" (v2): centre shift / diagonal, or box area
+    changed by more than area_change (approach/recede). self.tracks holds the last (id, box, class)."""
     name = "detect"
 
     def __init__(self, c):
-        self.c, self.hits, self.last = c, {}, {}
+        self.c, self.hits, self.last, self.tracks = c, {}, {}, []
         if c["backend"] == "ultralytics":
             from ultralytics import YOLO  # optional dep, weights are a local file
             self.model = YOLO(c["weights"])
@@ -59,7 +93,7 @@ class DetectStage:
                                  imgsz=self.c["imgsz"], classes=self.c["classes"], verbose=False)[0]
             if r.boxes.id is None:
                 return []
-            return list(zip(r.boxes.id.int().tolist(), r.boxes.xyxy.tolist()))
+            return [(i, b, r.names[k]) for i, b, k in zip(r.boxes.id.int().tolist(), r.boxes.xyxy.tolist(), r.boxes.cls.int().tolist())]
         # motion_proxy: blobs of the frame difference + greedy IoU tracker. A stand-in so the
         # pipeline runs without weights; it is NOT YOLO/ByteTrack and must not be reported as such.
         mask = cv2.dilate((cv2.absdiff(gray, prev) > 25).astype(np.uint8), None, iterations=2)
@@ -74,8 +108,8 @@ class DetectStage:
             else:
                 i, self.next_id = self.next_id, self.next_id + 1
             used.add(i)
-            out.append((i, b))
-        self.prev_boxes = dict(out)
+            out.append((i, b, "object"))
+        self.prev_boxes = {i: b for i, b, _ in out}
         return out
 
     @staticmethod
@@ -86,17 +120,29 @@ class DetectStage:
         i = iw * ih
         return i / ((a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - i)
 
-    def run(self, gray, bgr, prev):
-        w, new, moved = gray.shape[1], 0, 0
-        for tid, b in self._tracks(gray, bgr, prev):
-            cx = (b[0] + b[2]) / 2
+    def presence(self, gray, bgr, prev, value=None):
+        """Run the tracker on a frame and return its tracks, without a fire decision (heartbeat check)."""
+        self.tracks = self._tracks(gray, bgr, prev) if value is None else value
+        return self.tracks
+
+    def run(self, gray, bgr, prev, value=None):
+        new = moved = 0
+        mode, W = self.c.get("motion", "x"), self.c.get("frame_wh", None)
+        for tid, b, _ in self.presence(gray, bgr, prev, value):
+            w, h = (gray.shape[1], gray.shape[0]) if gray is not None else W
             self.hits[tid] = self.hits.get(tid, 0) + 1
             if self.hits[tid] == self.c["min_hits"]:
                 new += 1
-            elif tid in self.last and abs(cx - self.last[tid]) / w > self.c["min_motion"]:
-                moved += 1
-            self.last[tid] = cx
+            elif tid in self.last:
+                p = self.last[tid]
+                if mode == "x":
+                    moved += abs((b[0] + b[2]) / 2 - (p[0] + p[2]) / 2) / w > self.c["min_motion"]
+                else:
+                    shift = np.hypot((b[0] + b[2] - p[0] - p[2]) / 2, (b[1] + b[3] - p[1] - p[3]) / 2) / np.hypot(w, h)
+                    area = lambda q: max((q[2] - q[0]) * (q[3] - q[1]), 1e-6)
+                    moved += shift > self.c["min_motion"] or abs(np.log(area(b) / area(p))) > np.log1p(self.c.get("area_change", 0.5))
+            self.last[tid] = b
         return new + moved > 0, float(new + moved)
 
 
-STAGES = {"diff": DiffStage, "ssim": SSIMStage, "detect": DetectStage}
+STAGES = {"hist": HistStage, "diff": DiffStage, "ssim": SSIMStage, "detect": DetectStage}
