@@ -142,6 +142,18 @@ All numbers in this section are produced by \texttt{scripts/make\_paper\_v2.py} 
 \tablesize{\scriptsize}
 \inputorpending{paper/v2/tab_main.tex}{main table}
 \end{table}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/pareto.pdf}{\textwidth}{pareto figure}
+\caption{Onset-F1 against call reduction relative to periodic 1~s on the held-out test set, one panel per VLM. Squares: periodic schedules; triangles: single-cue triggers; circles: the gate (filled) and its ROI variant (ring), which make the same calls by construction.}
+\label{fig:pareto}
+\end{figure}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/timeline.pdf}{\textwidth}{timeline figure}
+\caption{Annotated activity instances (green) and VLM records of three methods on the first test clip of each regime, primary VLM. Each tick is one record at its key-frame time.}
+\label{fig:timeline}
+\end{figure}
 \pending{main comparison text}
 
 \subsection{Pass rules}\label{sec:res-rules}
@@ -153,6 +165,12 @@ All numbers in this section are produced by \texttt{scripts/make\_paper\_v2.py} 
 \end{table}
 
 \subsection{Regimes and ablation}\label{sec:res-regime}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/regimes.pdf}{\textwidth}{regimes figure}
+\caption{Onset-F1 and false alarms per hour by regime, primary VLM (four clips per regime; exploratory).}
+\label{fig:regimes}
+\end{figure}
 \begin{table}[H]
 \caption{Per-regime onset-F1 / false alarms per hour / VLM calls, primary VLM. Four clips per regime; exploratory.}
 \label{tab:regime}
@@ -161,6 +179,24 @@ All numbers in this section are produced by \texttt{scripts/make\_paper\_v2.py} 
 \end{table}
 
 \subsection{Cost: latency, memory and energy}\label{sec:res-cost}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/funnel.pdf}{0.62\textwidth}{funnel figure}
+\caption{Frames reaching each gate stage and the resulting VLM calls, summed over the four test clips of each regime (full gate, primary VLM; logarithmic axis).}
+\label{fig:funnel}
+\end{figure}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/latency.pdf}{0.62\textwidth}{latency figure}
+\caption{Distribution of event-to-alert latency over detected instances (FIFO queue over measured call latencies, Section~\ref{sec:metrics}), primary VLM.}
+\label{fig:latency}
+\end{figure}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/energy.pdf}{0.75\textwidth}{energy figure}
+\caption{Window energy per detected instance for each method and VLM (logarithmic axis).}
+\label{fig:energy}
+\end{figure}
 \begin{table}[H]
 \caption{Cost on the Jetson Orin Nano.}
 \label{tab:cost}
@@ -168,7 +204,20 @@ All numbers in this section are produced by \texttt{scripts/make\_paper\_v2.py} 
 \inputorpending{paper/v2/tab_cost.tex}{cost table}
 \end{table}
 
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/qualitative.pdf}{\textwidth}{qualitative figure}
+\caption{Example gate key-frames (one per regime, primary VLM) with the VLM record and the annotated activities overlapping its time. Records are copied from the run outputs.}
+\label{fig:qualitative}
+\end{figure}
+
 \subsection{Long-duration memory}\label{sec:res-stability}
+\begin{figure}[H]
+\centering
+\figorpending{paper/v2/figs/stability.pdf}{0.6\textwidth}{stability figure}
+\caption{Resident memory of the model server during 45~minutes of continuous requests, with the server's prompt cache at its default size and disabled.}
+\label{fig:stability}
+\end{figure}
 \pending{45-minute stability test with the server prompt cache at its default and disabled}
 
 \section{Discussion}\label{sec:discussion}
