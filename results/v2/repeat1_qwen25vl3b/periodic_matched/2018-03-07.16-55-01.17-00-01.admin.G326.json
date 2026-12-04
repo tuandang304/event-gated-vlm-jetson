@@ -1,0 +1,122 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "periodic:42.862",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 29.068873696000082,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door and a staircase in a building.",
+   "confidence": 1.0,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are entering a building through a door.",
+   "confidence": 0.9,
+   "timestamp": 171.46666666666667
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the right.",
+   "confidence": 0.9,
+   "timestamp": 214.33333333333334
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door and a staircase in a building.",
+   "confidence": 1.0,
+   "timestamp": 257.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.6976107519876678,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 2.1868121919978876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 2.7142510720004793,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 2.714087615997414,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.46666666666667,
+   "t_issue": 171.46666666666667,
+   "latency_s": 3.25868444799562,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.33333333333334,
+   "t_issue": 214.33333333333334,
+   "latency_s": 2.6952733119978802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.2,
+   "t_issue": 257.2,
+   "latency_s": 2.1889513279893436,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 476.6266,
+  "peak_ram_mb": 6521,
+  "mean_power_w": 17.022378571428572,
+  "samples": 140
+ },
+ "gate": null
+}

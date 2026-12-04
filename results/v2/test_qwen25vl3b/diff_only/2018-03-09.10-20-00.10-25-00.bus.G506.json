@@ -1,0 +1,43 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 18.47863283198967,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near the building.",
+   "confidence": 0.9,
+   "timestamp": 240.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 240.6,
+   "t_issue": 243.8,
+   "latency_s": 2.580595744002494,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 188.2724,
+  "peak_ram_mb": 6613,
+  "mean_power_w": 10.577101123595504,
+  "samples": 89
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 10,
+  "stage_runs": {
+   "diff": 1499
+  },
+  "stage_s": {
+   "diff": 2.155713600150193
+  }
+ }
+}

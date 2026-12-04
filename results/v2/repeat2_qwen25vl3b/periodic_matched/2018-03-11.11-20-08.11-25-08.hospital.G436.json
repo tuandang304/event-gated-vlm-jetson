@@ -1,0 +1,158 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "periodic:42.857",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 35.979699520001304,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A few cars are parked in a parking lot, and there are no visible people or moving objects in the image.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars are parked along the side of a road, with no visible movement.",
+   "confidence": 0.9,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a few cars parked in the background and a person walking on the path.",
+   "confidence": 0.9,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a path in a park, with several cars parked nearby.",
+   "confidence": 0.8,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, with several cars parked in the background.",
+   "confidence": 0.8,
+   "timestamp": 171.43333333333334
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area with a few benches and a stop sign.",
+   "confidence": 0.9,
+   "timestamp": 214.3
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A street scene with several cars parked along the side of the road and a sidewalk in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 257.1666666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.7434241919982014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 3.499392064011772,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 3.507215488003567,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 3.4547010559908813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.43333333333334,
+   "t_issue": 171.43333333333334,
+   "latency_s": 3.5337232000019867,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.3,
+   "t_issue": 214.3,
+   "latency_s": 3.719912287997431,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.1666666666667,
+   "t_issue": 257.1666666666667,
+   "latency_s": 3.561035199993057,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 578.9258,
+  "peak_ram_mb": 6588,
+  "mean_power_w": 16.635798850574712,
+  "samples": 174
+ },
+ "gate": null
+}

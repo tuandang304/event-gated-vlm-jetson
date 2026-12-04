@@ -1,0 +1,217 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 2.108628096000757,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 6.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting with other cars parked nearby.",
+   "confidence": 0.9,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 278.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 6.4,
+   "t_issue": 8.0,
+   "latency_s": 3.305655071992078,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 3.4116700159938773,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 3.5822707199986326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.669855807995191,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.534784864008543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 3.419484032012406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 2.636707359997672,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 3.411959103992558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.5366368000104558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 3.4071104000031482,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 1,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 184,
+   "detect": 192
+  },
+  "stage_s": {
+   "diff": 0.00205939234001562,
+   "ssim": 0.00033788794826250523,
+   "detect": 0.005147135903825983
+  }
+ }
+}

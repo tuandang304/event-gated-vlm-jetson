@@ -1,0 +1,171 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 58.24654198400094,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "person",
+    "building",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a person walking on the sidewalk, a building in the background, and a tree on the right side.",
+   "confidence": 0.85,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side of the road, surrounded by grass and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 196.4
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a street with cars parked on the side, grassy areas, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 209.6
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 240.8
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and trees.",
+   "confidence": 0.85,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a car parked on the side, a sidewalk, buildings, and trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 250.6
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and some trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 261.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 2.0,
+   "latency_s": 2.7983301439962815,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.4,
+   "t_issue": 198.8,
+   "latency_s": 2.6966206079814583,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.6,
+   "t_issue": 211.2,
+   "latency_s": 2.5589955519826617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.8,
+   "t_issue": 242.4,
+   "latency_s": 2.6351600640045945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 244.6,
+   "latency_s": 2.4676128000137396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.6,
+   "t_issue": 252.2,
+   "latency_s": 2.5537999359949026,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.6,
+   "t_issue": 263.2,
+   "latency_s": 2.538908064016141,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 599.5908000000001,
+  "peak_ram_mb": 4973,
+  "mean_power_w": 10.63104255319149,
+  "samples": 282
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 11,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 1290,
+   "detect": 889
+  },
+  "stage_s": {
+   "diff": 2.1438826558878645,
+   "ssim": 2.93294598403736,
+   "detect": 21.83655398368137
+  }
+ }
+}

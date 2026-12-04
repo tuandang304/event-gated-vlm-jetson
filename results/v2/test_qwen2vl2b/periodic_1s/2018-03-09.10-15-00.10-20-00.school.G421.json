@@ -1,0 +1,6038 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "periodic:1",
+ "frames": 301,
+ "dropped": 0,
+ "wall_s": 780.5530613759911,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, several tables and chairs, and a few people in the background. There are doors on the right side of the far",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side",
+   "confidence": 0.85,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people walking around.",
+   "confidence": 0.85,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tables and chairs, a man walking towards the exit, and a woman sitting on a chair.",
+   "confidence": 0.8,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "trashcan"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tables and chairs, a person walking towards the doors, and a trashcan on the right.",
+   "confidence": 0.8,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a sofa, and a sign with a red circle and white text.",
+   "confidence": 0.85,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the room appears to be",
+   "confidence": 0.85,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a couch. There are doors on the right side, and a person is sitting on a ch",
+   "confidence": 0.85,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a cabinet, and doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side of",
+   "confidence": 0.85,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire hydrant visible near the entrance.",
+   "confidence": 0.85,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire hydrant in the background.",
+   "confidence": 0.85,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple chairs and tables, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a door leading outside.",
+   "confidence": 0.85,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the room appears to be",
+   "confidence": 0.85,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple chairs and tables arranged in a circular layout. There are doors on the right side, and a person is sitting on a ",
+   "confidence": 0.85,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors and a fire hydrat",
+   "confidence": 0.85,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple chairs and tables, a couch, and a door leading to an outside area.",
+   "confidence": 0.85,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people in the background, and the room appears to be well-lit.",
+   "confidence": 0.85,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. There are people walking around, and the space appears to be well-",
+   "confidence": 0.8,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people walking in the background.",
+   "confidence": 0.85,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a room.",
+   "confidence": 0.8,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tables and chairs, a few people are walking around, and there are some chairs and tables in the middle of the room.",
+   "confidence": 0.8,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around the room.",
+   "confidence": 0.8,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled floors, multiple tables, chairs, and a few people scattered throughout the area. There are large windows on the right",
+   "confidence": 0.85,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby area.",
+   "confidence": 0.8,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "trashcan"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room, some sitting on chairs and others walking.",
+   "confidence": 0.8,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "signboard"
+   ],
+   "action": "walking",
+   "description": "People are walking around a spacious room with chairs and tables.",
+   "confidence": 0.8,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in a lobby area.",
+   "confidence": 0.8,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are walking around a room with chairs and tables.",
+   "confidence": 0.8,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "signboard"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with chairs and tables arranged in a circular layout. There are several people walking around, and a signboard is visible on a\u67f1",
+   "confidence": 0.85,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people, and a sign on the wall.",
+   "confidence": 0.85,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people standing and sitting. There are doors and a fire alarm visible.",
+   "confidence": 0.85,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people walking around, and a fire alarm mounted on the wall.",
+   "confidence": 0.85,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with chairs and tables arranged in a circular pattern. There are two people walking towards the doors, and a sign on the wall.",
+   "confidence": 0.8,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with chairs and tables, a person walking towards the doors, and a fire hydrant in the background.",
+   "confidence": 0.8,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with chairs and tables arranged around a central area. There are two people walking towards the doors, one of whom is carrying,",
+   "confidence": 0.8,
+   "timestamp": 49.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people in the background. There are doors on the right side of the room",
+   "confidence": 0.85,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side,",
+   "confidence": 0.85,
+   "timestamp": 51.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few doors. There are people sitting at some tables, and a few chairs are un",
+   "confidence": 0.85,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting at tables, and a fire hydrant in the background.",
+   "confidence": 0.85,
+   "timestamp": 53.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple chairs and tables, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be well-lit and organized.",
+   "confidence": 0.85,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be well-lit and organized.",
+   "confidence": 0.85,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with chairs and tables arranged in a circular layout. There are several people visible, some sitting at the tables and others in",
+   "confidence": 0.85,
+   "timestamp": 57.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be empty with no visible people or vehicles.",
+   "confidence": 0.85,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the room appears to be empty.",
+   "confidence": 0.8,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, several tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 61.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting at the tables. There are also doors and a fire alarm in\u6848",
+   "confidence": 0.85,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple chairs and tables arranged in a circular layout, and a few people sitting at the tables.",
+   "confidence": 0.85,
+   "timestamp": 63.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The room appears to be well-lit and spacious, with a mix of chairs",
+   "confidence": 0.85,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and a few people. There are doors on the right side, and a person is ina",
+   "confidence": 0.85,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a person sitting at one of the tables, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 67.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire hydrant visible near the entrance.",
+   "confidence": 0.85,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 71.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 73.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are doors on the right side, and a person is sitting on a sofa",
+   "confidence": 0.85,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be empty with no visible people or vehicles.",
+   "confidence": 0.85,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch in the background. There are no visible people or vehicles in the air",
+   "confidence": 0.9,
+   "timestamp": 77.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a couch, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tables and chairs arranged in a semi-circle, surrounded by doors and a fire hydrant. The room appears to be a public space,",
+   "confidence": 0.85,
+   "timestamp": 79.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with chairs and tables arranged in a circular pattern. There are two people sitting at a table, a person standing near a door, ",
+   "confidence": 0.85,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 81.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors and a fire hydrant, ",
+   "confidence": 0.85,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 83.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a carpeted floor.",
+   "confidence": 0.85,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a couch in the background. There are doors on the right side, and a person,",
+   "confidence": 0.85,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a few doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 87.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the lobby appears to be well-lu",
+   "confidence": 0.85,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be empty with no visible people or vehicles.",
+   "confidence": 0.85,
+   "timestamp": 89.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with a variety of seating options, including couches and chairs. There are also tables and doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 91.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a cabinet, and a door leading to an exit.",
+   "confidence": 0.85,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people sitting and standing around the tables, and the lobby is a",
+   "confidence": 0.85,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors. The room appears to be well-lit with natural light coming from the windows.",
+   "confidence": 0.85,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a couch in the background. There are several people sitting and standing in",
+   "confidence": 0.85,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "potted plant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and a potted plant. There are people sitting at the tables, and the poh",
+   "confidence": 0.85,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 99.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a man and a woman standing near the entrance, and a few other people in the background.",
+   "confidence": 0.85,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "standing",
+   "description": "The image shows a spacious lobby with a man and a woman standing near a table, surrounded by chairs and tables.",
+   "confidence": 0.8,
+   "timestamp": 101.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are moving around the lobby area.",
+   "confidence": 0.8,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room.",
+   "confidence": 0.8,
+   "timestamp": 103.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire hydrant visible near the entrance.",
+   "confidence": 0.85,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. There are people sitting on chairs and a person standing near the ",
+   "confidence": 0.5,
+   "timestamp": 107.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "potted plant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and a potted plant. There are no visible people or vehicles in the image",
+   "confidence": 0.9,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables, chairs, couches, and doors. There are people sitting on the couches and chairs, and a person is standing near the ",
+   "confidence": 0.8,
+   "timestamp": 109.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 111.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple chairs and tables, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors. There are people sitting and standing around the tables, and a couch is alsov",
+   "confidence": 0.85,
+   "timestamp": 113.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with a variety of seating options, including chairs and couches. There are tables and chairs arranged in different areas, and a",
+   "confidence": 0.85,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side",
+   "confidence": 0.85,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors. The room appears to be well-lit and spacious, with a mix of seating and table",
+   "confidence": 0.85,
+   "timestamp": 117.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a fire alarm on the wall.",
+   "confidence": 0.85,
+   "timestamp": 119.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a few people sitting, and a door leading outside.",
+   "confidence": 0.85,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a few doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 121.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire alarm mounted on the wall.",
+   "confidence": 0.85,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with a couch, chairs, tables, and a trash can. There are people sitting on the couch and chairs, and a person is standing near.",
+   "confidence": 0.85,
+   "timestamp": 123.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a person sitting at one of the tables, and a person standing near the entrance.",
+   "confidence": 0.85,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 127.0
+  },
+  {
+   "objects": [
+    "table",
+    "chair",
+    "couch",
+    "person",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables, chairs, a couch, and a door.",
+   "confidence": 0.85,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the lobby appears to be empty.",
+   "confidence": 0.85,
+   "timestamp": 129.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be empty with no visible people or vehicles.",
+   "confidence": 0.85,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs. There are people walking around, and the space appears to be well-lit.",
+   "confidence": 0.8,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around the room.",
+   "confidence": 0.8,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around the lobby.",
+   "confidence": 0.8,
+   "timestamp": 133.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 137.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 139.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs arranged in a circular layout. There are doors on the right side, and the flooring is tiled.",
+   "confidence": 0.85,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 141.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors.",
+   "confidence": 0.85,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables, chairs, couches, and doors.",
+   "confidence": 0.85,
+   "timestamp": 143.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a fireplace, and a door leading outside.",
+   "confidence": 0.85,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with several tables and chairs, a person walking towards the doors, and a fire alarm mounted on the wall.",
+   "confidence": 0.8,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with chairs, tables, a couch, and a door.",
+   "confidence": 0.8,
+   "timestamp": 147.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are walking around the room, some sitting at tables.",
+   "confidence": 0.8,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with a couch, chairs, tables, and a door.",
+   "confidence": 0.8,
+   "timestamp": 149.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room.",
+   "confidence": 0.8,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 151.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby.",
+   "confidence": 0.8,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room, some sitting on chairs and others standing.",
+   "confidence": 0.8,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the lobby appears tobe",
+   "confidence": 0.85,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors and a fire hydrat",
+   "confidence": 0.85,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are walking around the room, some sitting at tables.",
+   "confidence": 0.8,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a carpeted floor.",
+   "confidence": 0.8,
+   "timestamp": 157.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled flooring, several tables and chairs, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people walking around.",
+   "confidence": 0.85,
+   "timestamp": 159.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tables and chairs, people walking around, and a door leading to another area.",
+   "confidence": 0.8,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with several tables and chairs, a door, and a fire alarm. People are walking around, and there are no specific actions or confi",
+   "confidence": 0.8,
+   "timestamp": 161.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room, some are sitting on chairs and others are standing.",
+   "confidence": 0.8,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are moving around the lobby, with some chairs and tables visible.",
+   "confidence": 0.8,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 167.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are walking in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a spacious room with chairs, tables, and a door.",
+   "confidence": 0.8,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby, with a person walking towards the door.",
+   "confidence": 0.8,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room, some are sitting at tables, and there are chairs and tables in the room.",
+   "confidence": 0.8,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are standing and walking around a lobby.",
+   "confidence": 0.8,
+   "timestamp": 173.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people standing and walking around.",
+   "confidence": 0.85,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby.",
+   "confidence": 0.8,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby.",
+   "confidence": 0.8,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 177.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the lobby.",
+   "confidence": 0.8,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the cafeteria.",
+   "confidence": 0.8,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the room.",
+   "confidence": 0.8,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "People are moving around a large room with chairs, tables, and couches.",
+   "confidence": 0.8,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "standing",
+   "description": "People are standing in a large room with chairs and tables.",
+   "confidence": 0.8,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby.",
+   "confidence": 0.8,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "standing",
+   "description": "People are standing in a lobby area.",
+   "confidence": 0.8,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people walking around, and a door leading to another area.",
+   "confidence": 0.8,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people standing around. There are doors and windows in the background",
+   "confidence": 0.85,
+   "timestamp": 187.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "chair",
+    "table",
+    "door"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couple of people walking towards the doors.",
+   "confidence": 0.8,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people walking around.",
+   "confidence": 0.85,
+   "timestamp": 189.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors.",
+   "confidence": 0.85,
+   "timestamp": 191.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs arranged in a circular layout. There are couches placed around the room, and a door is visible. ",
+   "confidence": 0.85,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side",
+   "confidence": 0.85,
+   "timestamp": 193.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are people sitting at the tables, and the doors are closed.",
+   "confidence": 0.85,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side, ",
+   "confidence": 0.85,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors and a fire hydrat",
+   "confidence": 0.85,
+   "timestamp": 197.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 199.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a couch. There are people sitting and standing in the room, and a door is a",
+   "confidence": 0.85,
+   "timestamp": 201.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting at the tables.",
+   "confidence": 0.85,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire extinguisher"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting at the tables. There are doors on the right side of the\u5acc",
+   "confidence": 0.85,
+   "timestamp": 203.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "sofa"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a sofa, and a cabinet. There are people sitting at the tables, and the room appears to be a\u516c\u5171\u7a7a\u95f4",
+   "confidence": 0.85,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors and a fire hydrant, ",
+   "confidence": 0.85,
+   "timestamp": 207.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 209.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 211.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious indoor area with multiple tables and chairs arranged in a circular layout. There are several people sitting at the tables, and a fire",
+   "confidence": 0.85,
+   "timestamp": 213.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side,",
+   "confidence": 0.85,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are people sitting at the tables, and the doors are closed.",
+   "confidence": 0.85,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 217.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting at the tables, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 219.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant.",
+   "confidence": 0.8,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 221.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting at the tables. There are doors on the right side of a\u8d70",
+   "confidence": 0.85,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 223.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs arranged in a circular layout. There are doors leading to different areas, and a fire hydrant is",
+   "confidence": 0.85,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are people sitting at the tables, and the doors are closed.",
+   "confidence": 0.85,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tables and chairs arranged in a circular layout. There are two doors in the background, one of which has a fire hydrant on.",
+   "confidence": 0.85,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are people sitting at some tables, and a door is visible in a\u9694",
+   "confidence": 0.85,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "fireplace"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a couch, and a fireplace. There are people sitting at the tables, and the room appears to be a\u5f85",
+   "confidence": 0.85,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious indoor area with multiple tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the area appears",
+   "confidence": 0.85,
+   "timestamp": 231.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, a couch, and several doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a few people sitting and standing around.",
+   "confidence": 0.85,
+   "timestamp": 233.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side",
+   "confidence": 0.85,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch. There are people sitting at the tables, and the doors are closed.",
+   "confidence": 0.85,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "sofa"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, a sofa, and a cabinet. There are people sitting at the tables, and the room has a",
+   "confidence": 0.85,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tables and chairs arranged in a circular layout. There are doors on the right side, and a cabinet on the left side. The ",
+   "confidence": 0.8,
+   "timestamp": 237.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with tables and chairs, a door, and a fire hydrant. There are people in the background, and the room appears to be well-lit.",
+   "confidence": 0.85,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people walking around, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 239.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people walking around, and a fire alarm mounted on the wall.",
+   "confidence": 0.8,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "People are walking around the lobby, sitting on chairs, and standing near the doors.",
+   "confidence": 0.8,
+   "timestamp": 241.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around the lobby.",
+   "confidence": 0.8,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room.",
+   "confidence": 0.8,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tiled floors, multiple tables, chairs, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby area with chairs, tables, and a door.",
+   "confidence": 0.8,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the door in the center of the room.",
+   "confidence": 0.8,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "trashcan"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 249.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a couch in the background. There are people sitting at the tables, and a door",
+   "confidence": 0.85,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting at the tables.",
+   "confidence": 0.85,
+   "timestamp": 251.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting at the tables, and a fire hydrant in the background.",
+   "confidence": 0.85,
+   "timestamp": 253.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors and a fire hydrant, ",
+   "confidence": 0.85,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "sofa"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a sofa, and a cabinet. There are people sitting at the tables, and the room appears to be a\u516c\u5171\u7a7a\u95f4",
+   "confidence": 0.85,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 259.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a door, and a fire hydrant. There are people sitting at the tables, and the room appears to be\u672a",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading outside.",
+   "confidence": 0.85,
+   "timestamp": 261.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a few doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "cabinet",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a cabinet, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be well-lit and organized.",
+   "confidence": 0.85,
+   "timestamp": 267.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a few people sitting at the tables, and a few doors leading to different areas.",
+   "confidence": 0.85,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "sofa"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and a sofa. There are people sitting and standing around the tables, and the lobby is a ",
+   "confidence": 0.85,
+   "timestamp": 269.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with a couch, chairs, tables, and a door leading to an exit.",
+   "confidence": 0.85,
+   "timestamp": 271.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with a variety of seating options, including chairs and tables, as well as a couch. There are several people in the background,",
+   "confidence": 0.8,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 273.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled floors, multiple tables, chairs, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are walking around the lobby.",
+   "confidence": 0.8,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are moving around the room, with some chairs and tables visible.",
+   "confidence": 0.8,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a lobby area.",
+   "confidence": 0.8,
+   "timestamp": 277.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around in the cafeteria.",
+   "confidence": 0.8,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "chair",
+    "table",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a lobby area with chairs, tables, and couches.",
+   "confidence": 0.8,
+   "timestamp": 279.0
+  },
+  {
+   "objects": [
+    "man",
+    "chair",
+    "table",
+    "person",
+    "door"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with tables and chairs, a sign with directions, and a couple of people walking by.",
+   "confidence": 0.8,
+   "timestamp": 281.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with a couch, chairs, tables, and a door.",
+   "confidence": 0.85,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side,",
+   "confidence": 0.85,
+   "timestamp": 283.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "table",
+    "chair",
+    "person",
+    "door",
+    "cabinet"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side, a",
+   "confidence": 0.85,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "table",
+    "chair",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tables and chairs, a person sitting at a table, and a fire hydrant in the background.",
+   "confidence": 0.8,
+   "timestamp": 287.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, and a few people sitting or standing around. There are doors on the right side,\u706b",
+   "confidence": 0.85,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around. There are doors and a fire hydrant",
+   "confidence": 0.85,
+   "timestamp": 289.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side",
+   "confidence": 0.85,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with multiple tables and chairs, a door, and a fire hydrant. The room appears to be a public space, possibly a caf\u00e9 or a waiting",
+   "confidence": 0.85,
+   "timestamp": 291.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables, chairs, couches, and doors. The room appears to be well-lit with natural light coming from windows and a.",
+   "confidence": 0.85,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "flooring"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a few people sitting or standing around the tables.",
+   "confidence": 0.85,
+   "timestamp": 293.0
+  },
+  {
+   "objects": [
+    "chair",
+    "table",
+    "person",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting or standing around. There are doors and a fire hydrant, ",
+   "confidence": 0.8,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a few people sitting and standing, and a fire hydrant visible near the entrance.",
+   "confidence": 0.85,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people sitting and standing around. There are doors on the right side, ",
+   "confidence": 0.85,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a fire hydrant. There are doors on the right side, and a person is sitting on a c",
+   "confidence": 0.85,
+   "timestamp": 297.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a fire hydrant. There are several people sitting and standing around the tables,\u9580",
+   "confidence": 0.85,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a door, and a fire hydrant. The scene appears to be empty with no visible people or vehicles.",
+   "confidence": 0.8,
+   "timestamp": 299.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "sofa"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, a couch, and a sofa. There are people sitting and standing around the tables, a",
+   "confidence": 0.85,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.930196351997438,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 1.0,
+   "t_issue": 1.0,
+   "latency_s": 2.7360125120030716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.4185755840007914,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 3.0,
+   "t_issue": 3.0,
+   "latency_s": 2.41932940800325,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.4415075840079226,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.462825791997602,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 2.4572198719979497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 7.0,
+   "t_issue": 7.0,
+   "latency_s": 2.774166592003894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.90033552001114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 9.0,
+   "latency_s": 2.363279904006049,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.758300543995574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 11.0,
+   "t_issue": 11.0,
+   "latency_s": 2.5868165120045887,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 2.5591368960012915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 13.0,
+   "t_issue": 13.0,
+   "latency_s": 2.5179315519926604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 2.4805628480098676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.764671583994641,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 2.4154133120027836,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 17.0,
+   "latency_s": 2.869666143989889,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 2.766034208005294,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.0,
+   "t_issue": 19.0,
+   "latency_s": 2.732478847989114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.5234957759967074,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.0,
+   "t_issue": 21.0,
+   "latency_s": 2.7590759359882213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.8281572480045725,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 23.0,
+   "t_issue": 23.0,
+   "latency_s": 2.5470211200008634,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 2.0636850239970954,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.634058751995326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.0629788159858435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 27.0,
+   "t_issue": 27.0,
+   "latency_s": 2.1773456320079276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.180868063995149,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.0,
+   "t_issue": 29.0,
+   "latency_s": 2.1646748800121713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.7455614400096238,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.0,
+   "t_issue": 31.0,
+   "latency_s": 2.08706188799988,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.176843456007191,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.0,
+   "t_issue": 33.0,
+   "latency_s": 2.0876233279996086,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 2.1806284799968125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.187386976002017,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 2.27146073601034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 37.0,
+   "t_issue": 37.0,
+   "latency_s": 2.274399040004937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 2.1205597759981174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 39.0,
+   "t_issue": 39.0,
+   "latency_s": 2.1551409919920843,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.088156288009486,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 41.0,
+   "t_issue": 41.0,
+   "latency_s": 2.0585711680032546,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 2.958804608002538,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.0,
+   "t_issue": 43.0,
+   "latency_s": 2.4471202560089296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.766154431999894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.5612731519941008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.6848907520034118,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 47.0,
+   "t_issue": 47.0,
+   "latency_s": 2.4869010240072384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 2.344795103999786,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 49.0,
+   "t_issue": 49.0,
+   "latency_s": 2.680813440005295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.7204702400049428,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 51.0,
+   "t_issue": 51.0,
+   "latency_s": 2.757110784004908,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 2.8726973439916037,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 53.0,
+   "t_issue": 53.0,
+   "latency_s": 2.550184351988719,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 2.411843615991529,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.6451435839990154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.6449271039891755,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 57.0,
+   "t_issue": 57.0,
+   "latency_s": 2.761671487998683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 2.684371840005042,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.0,
+   "t_issue": 59.0,
+   "latency_s": 2.710065248000319,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.474656831996981,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.0,
+   "t_issue": 61.0,
+   "latency_s": 2.4635834880027687,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.8056578880059533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 63.0,
+   "t_issue": 63.0,
+   "latency_s": 2.6091918719903333,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.884270751994336,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 3.0078471360029653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 2.560375200002454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.0,
+   "t_issue": 67.0,
+   "latency_s": 2.3908110080083134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 2.8897903679899173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.0,
+   "t_issue": 69.0,
+   "latency_s": 2.8392899519967614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.5765879359969404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.0,
+   "t_issue": 71.0,
+   "latency_s": 2.4108185919903917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.394972800000687,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.0,
+   "t_issue": 73.0,
+   "latency_s": 2.8774084799952107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.8418730560078984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.6966702079953393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 2.509981568000512,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.0,
+   "t_issue": 77.0,
+   "latency_s": 2.7549307199951727,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 2.413124735991005,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.0,
+   "t_issue": 79.0,
+   "latency_s": 2.764494975999696,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.7548436159995617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 81.0,
+   "t_issue": 81.0,
+   "latency_s": 2.5001041920040734,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 2.884894880000502,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.0,
+   "t_issue": 83.0,
+   "latency_s": 2.8152003199938918,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 2.447018464008579,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.875809279998066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.412569887994323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.0,
+   "t_issue": 87.0,
+   "latency_s": 2.5563276799948653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 2.902904511996894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.0,
+   "t_issue": 89.0,
+   "latency_s": 2.689690112005337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.392510816003778,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 91.0,
+   "t_issue": 91.0,
+   "latency_s": 2.571388895987184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.4226104319968726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.0,
+   "t_issue": 93.0,
+   "latency_s": 2.9855055040097795,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.4024361280025914,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.6629263360082405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 2.8850871039903723,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 97.0,
+   "latency_s": 2.788923104002606,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 3.055419231997803,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.0,
+   "t_issue": 99.0,
+   "latency_s": 2.891688831994543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.589192544008256,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.0,
+   "t_issue": 101.0,
+   "latency_s": 2.3772002879995853,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 2.102888831999735,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.0,
+   "t_issue": 103.0,
+   "latency_s": 2.0713838079973357,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 2.572991520006326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.56938352000725,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 2.4204641920077847,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 107.0,
+   "t_issue": 107.0,
+   "latency_s": 3.104053375995136,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.7746720000141067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 109.0,
+   "t_issue": 109.0,
+   "latency_s": 3.0885007359902374,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.4356750399892917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.0,
+   "t_issue": 111.0,
+   "latency_s": 2.426886367989937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 2.397495743993204,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.0,
+   "t_issue": 113.0,
+   "latency_s": 2.884019935998367,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 2.4163475520035718,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.7622730559960473,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 2.67213107200223,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 117.0,
+   "t_issue": 117.0,
+   "latency_s": 2.930758143993444,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 2.4102781760011567,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.0,
+   "t_issue": 119.0,
+   "latency_s": 2.3118420480022905,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.475055615999736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 121.0,
+   "t_issue": 121.0,
+   "latency_s": 2.5164767680107616,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 2.518672416001209,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.0,
+   "t_issue": 123.0,
+   "latency_s": 2.837873343989486,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 2.3364457599964226,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.6002078720048303,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 2.4062682560033863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 127.0,
+   "t_issue": 127.0,
+   "latency_s": 2.42874905600911,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.316345856001135,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.0,
+   "t_issue": 129.0,
+   "latency_s": 2.7356492480030283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.671429759997409,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 131.0,
+   "latency_s": 2.536155551992124,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 2.0554910720093176,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.0,
+   "t_issue": 133.0,
+   "latency_s": 2.057990464003524,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.0828287040058058,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.081829856004333,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 2.1232654720079154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.0,
+   "t_issue": 137.0,
+   "latency_s": 2.128909952007234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 2.4191508479998447,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.0,
+   "t_issue": 139.0,
+   "latency_s": 2.8624768640002003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.6905863040010445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.0,
+   "t_issue": 141.0,
+   "latency_s": 2.4291494080098346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 2.2842082239949377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 143.0,
+   "t_issue": 143.0,
+   "latency_s": 2.262825311991037,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 2.3554089599929284,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.396679008001229,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 2.465161119995173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 147.0,
+   "t_issue": 147.0,
+   "latency_s": 2.2660026239900617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 2.218511615996249,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.0,
+   "t_issue": 149.0,
+   "latency_s": 2.275215008005034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.0598279039986664,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 151.0,
+   "t_issue": 151.0,
+   "latency_s": 2.1190214719972573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 2.057430367989582,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 153.0,
+   "latency_s": 2.262341216002824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 2.9160625920048915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.7985512320010457,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 2.2402674240001943,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 157.0,
+   "t_issue": 157.0,
+   "latency_s": 2.4149461119959597,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 2.448202911997214,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 159.0,
+   "t_issue": 159.0,
+   "latency_s": 2.413478368005599,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.4432389119901927,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.0,
+   "t_issue": 161.0,
+   "latency_s": 2.823970591998659,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 2.188462271995377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 163.0,
+   "latency_s": 2.3048779200034915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.047863200001302,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.187281056001666,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.238567583990516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 167.0,
+   "t_issue": 167.0,
+   "latency_s": 2.1883914560021367,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.0049743359995773,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 169.0,
+   "latency_s": 2.083975104003912,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.2448914560081903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.0,
+   "t_issue": 171.0,
+   "latency_s": 2.296158272001776,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.430561952001881,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.0,
+   "t_issue": 173.0,
+   "latency_s": 2.107890655999654,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.507032032008283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.0667529280035524,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.0687344320031116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.0,
+   "t_issue": 177.0,
+   "latency_s": 2.087077407995821,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.0965335040091304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 179.0,
+   "latency_s": 2.0719600960001117,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.1881465280021075,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 181.0,
+   "latency_s": 2.0871607680019224,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 2.281550112005789,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 183.0,
+   "latency_s": 2.19096668799466,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.059660896004061,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.121808511990821,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 2.5124336640001275,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 187.0,
+   "t_issue": 187.0,
+   "latency_s": 2.6799599359947024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 2.467573343994445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 189.0,
+   "t_issue": 189.0,
+   "latency_s": 2.4008132479939377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.4378526720101945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 191.0,
+   "t_issue": 191.0,
+   "latency_s": 2.2961559999966994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 2.785567455997807,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 193.0,
+   "t_issue": 193.0,
+   "latency_s": 2.7364376639889088,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.645392575999722,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.7486241279984824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 2.8703781440126477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 197.0,
+   "t_issue": 197.0,
+   "latency_s": 2.773501824005507,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 2.4705369279981824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 199.0,
+   "t_issue": 199.0,
+   "latency_s": 2.4090720639942447,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.405350688000908,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 201.0,
+   "t_issue": 201.0,
+   "latency_s": 2.921952959994087,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 2.503007648003404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.0,
+   "t_issue": 203.0,
+   "latency_s": 2.8457304000039585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.863054495988763,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.8805956479918677,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 2.88345283200033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 207.0,
+   "t_issue": 207.0,
+   "latency_s": 2.877820416004397,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 2.8731315199984238,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.0,
+   "t_issue": 209.0,
+   "latency_s": 2.391359551998903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.8726506239909213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 211.0,
+   "t_issue": 211.0,
+   "latency_s": 2.3829079040006036,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 2.4371620480087586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.0,
+   "t_issue": 213.0,
+   "latency_s": 2.76953452800808,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.801421536001726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.643369376004557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.8569600000046194,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 217.0,
+   "t_issue": 217.0,
+   "latency_s": 2.8630572160036536,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 2.554426335991593,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 219.0,
+   "t_issue": 219.0,
+   "latency_s": 2.4838114559970563,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.345239232003223,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.0,
+   "t_issue": 221.0,
+   "latency_s": 2.4036812800040934,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.9066543679946335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 223.0,
+   "t_issue": 223.0,
+   "latency_s": 2.8935946239944315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.389638943990576,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.7551087999891024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 2.6249749760027044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 227.0,
+   "latency_s": 2.819722272004583,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 2.8692721920087934,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 229.0,
+   "latency_s": 2.9572009919938864,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.9719345279881964,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 231.0,
+   "t_issue": 231.0,
+   "latency_s": 2.842767231995822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 2.4795834239921533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.0,
+   "t_issue": 233.0,
+   "latency_s": 2.4461885439959588,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 2.7446577600057935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.6286021119885845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 2.945247647992801,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 237.0,
+   "t_issue": 237.0,
+   "latency_s": 3.068108352003037,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 2.7595134080038406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 239.0,
+   "t_issue": 239.0,
+   "latency_s": 2.5518015999987256,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.4539571200002683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 241.0,
+   "t_issue": 241.0,
+   "latency_s": 2.319537567993393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 2.0605148799950257,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 243.0,
+   "latency_s": 2.0664061440038495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 2.1856223679933464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.414178015998914,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 2.255549503999646,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 247.0,
+   "latency_s": 2.1761589759989874,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.0784109119995264,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.0,
+   "t_issue": 249.0,
+   "latency_s": 2.080227136000758,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.7999773120100144,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.0,
+   "t_issue": 251.0,
+   "latency_s": 2.435389951991965,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 2.417042464003316,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 253.0,
+   "t_issue": 253.0,
+   "latency_s": 2.5721647679893067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 2.4148588480020408,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.4086105919996044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 2.8789191039977595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.0,
+   "t_issue": 257.0,
+   "latency_s": 2.887207360006869,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 2.871012799994787,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.0,
+   "t_issue": 259.0,
+   "latency_s": 2.416423839997151,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.9458148480043747,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 261.0,
+   "latency_s": 2.365732575999573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 2.3996860479965108,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 263.0,
+   "latency_s": 2.474926784008858,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 2.5259475519997068,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.4094047999969916,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 2.4072530880075647,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.0,
+   "t_issue": 267.0,
+   "latency_s": 2.631528416008223,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 2.5406652160017984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 269.0,
+   "t_issue": 269.0,
+   "latency_s": 2.954317663999973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.411305600006017,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 271.0,
+   "t_issue": 271.0,
+   "latency_s": 2.3864879039902007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 2.7116184000042267,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.0,
+   "t_issue": 273.0,
+   "latency_s": 2.4317173439922044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 2.404305184012628,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.106341920007253,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 2.272197504003998,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.0,
+   "t_issue": 277.0,
+   "latency_s": 2.092972352009383,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 2.0946826879953733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.0,
+   "t_issue": 279.0,
+   "latency_s": 2.316035423995345,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.063967103997129,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.0,
+   "t_issue": 281.0,
+   "latency_s": 2.3779198400006862,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 2.30106233600236,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.0,
+   "t_issue": 283.0,
+   "latency_s": 2.7744952640059637,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 2.407636192001519,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.8858240639965516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 2.8559117760014487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 287.0,
+   "t_issue": 287.0,
+   "latency_s": 2.4969114560080925,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 2.901424832001794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 289.0,
+   "t_issue": 289.0,
+   "latency_s": 2.7279167039960157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.7224731520109344,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 291.0,
+   "t_issue": 291.0,
+   "latency_s": 2.8736613119981484,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 2.8638735360000283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 293.0,
+   "t_issue": 293.0,
+   "latency_s": 2.562960736002424,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 2.8706632000103127,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.561927424001624,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 2.7467559359938605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 297.0,
+   "t_issue": 297.0,
+   "latency_s": 2.8909839680127334,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 2.8714726719917962,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 299.0,
+   "t_issue": 299.0,
+   "latency_s": 2.670886399995652,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 2.8760656640079105,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 13098.244,
+  "peak_ram_mb": 3965,
+  "mean_power_w": 17.289128827877505,
+  "samples": 3788
+ },
+ "gate": null
+}

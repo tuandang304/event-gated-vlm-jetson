@@ -1,0 +1,209 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 57.74624451198906,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars.",
+   "confidence": 0.8,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a row of parked cars.",
+   "confidence": 0.9,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "truck"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars and trucks in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars and a truck in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 79.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a parking lot, with some cars and trucks parked around them.",
+   "confidence": 0.9,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars.",
+   "confidence": 0.8,
+   "timestamp": 92.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, with some moving and others stationary.",
+   "confidence": 0.9,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot with a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a row of parked cars.",
+   "confidence": 0.9,
+   "timestamp": 277.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 8.2,
+   "latency_s": 3.2892430719948607,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 12.6,
+   "latency_s": 3.317174016003264,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 18.6,
+   "latency_s": 3.4353149439994013,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.6,
+   "t_issue": 81.2,
+   "latency_s": 3.546834912005579,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 88.2,
+   "latency_s": 3.573560639997595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.2,
+   "t_issue": 98.8,
+   "latency_s": 3.256766496007913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 178.0,
+   "latency_s": 3.5281284480006434,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 263.6,
+   "latency_s": 3.516216447998886,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.6,
+   "t_issue": 280.0,
+   "latency_s": 3.360445600003004,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 778.7528000000001,
+  "peak_ram_mb": 6590,
+  "mean_power_w": 13.956143369175626,
+  "samples": 279
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 89,
+  "stage_runs": {
+   "diff": 1501,
+   "detect": 421
+  },
+  "stage_s": {
+   "diff": 2.0307833917613607,
+   "detect": 10.430630687944358
+  }
+ }
+}

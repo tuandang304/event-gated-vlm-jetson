@@ -1,0 +1,67 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 20.83757840000908,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few trees in the background.",
+   "confidence": 0.9,
+   "timestamp": 145.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few trees in the background.",
+   "confidence": 0.9,
+   "timestamp": 196.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 145.8,
+   "t_issue": 147.6,
+   "latency_s": 3.555078080011299,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.6,
+   "t_issue": 198.2,
+   "latency_s": 3.5004305280017434,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 257.6728,
+  "peak_ram_mb": 6570,
+  "mean_power_w": 12.88364,
+  "samples": 100
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 4,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.2557576322433306
+  }
+ }
+}

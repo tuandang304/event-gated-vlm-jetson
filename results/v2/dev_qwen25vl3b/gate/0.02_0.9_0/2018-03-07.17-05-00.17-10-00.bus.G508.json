@@ -1,0 +1,91 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.bus.G508.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 0.35888787198928185,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public space, possibly a subway or train station, with some individuals sitting on benches.",
+   "confidence": 0.9,
+   "timestamp": 95.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a subway or train station.",
+   "confidence": 0.9,
+   "timestamp": 250.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public area, possibly a subway or train station, with some individuals engaged in conversation or looking around.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 95.8,
+   "t_issue": 97.4,
+   "latency_s": 3.6455969919916242,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.8,
+   "t_issue": 252.4,
+   "latency_s": 3.2783929599972907,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 258.4,
+   "latency_s": 3.8241372159973253,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 16,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 31,
+   "detect": 31
+  },
+  "stage_s": {
+   "diff": 0.0013045441155554727,
+   "ssim": 4.128000000491738e-05,
+   "detect": 0.0010458240285515785
+  }
+ }
+}

@@ -1,0 +1,723 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 142.71292460800032,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a walking path and a few cars parked in the distance.",
+   "confidence": 0.9,
+   "timestamp": 1.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, and there are no visible people moving.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars are parked in a lot, and there are no visible people or moving objects in the image.",
+   "confidence": 0.9,
+   "timestamp": 11.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a walking path and a few cars parked along the side.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, and there are no visible people or moving objects in the image.",
+   "confidence": 0.9,
+   "timestamp": 30.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a walking path, benches, and a few cars parked along the road.",
+   "confidence": 0.9,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 62.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a walking path and benches, with several cars parked and moving in the background.",
+   "confidence": 0.9,
+   "timestamp": 80.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a few cars parked in the background and a person walking in the distance.",
+   "confidence": 0.8,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, and there are several cars parked and moving in the background.",
+   "confidence": 0.8,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, and a car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 113.4
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car in a park-like setting.",
+   "confidence": 0.8,
+   "timestamp": 124.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, and there are several cars parked and moving in the area.",
+   "confidence": 0.8,
+   "timestamp": 129.0
+  },
+  {
+   "objects": [
+    "horse",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A horse is walking on a path in a park, with several cars parked nearby.",
+   "confidence": 0.9,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the park, and there are several cars parked and moving around the area.",
+   "confidence": 0.9,
+   "timestamp": 145.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A residential area with several cars parked along the street and a few people walking on the sidewalk.",
+   "confidence": 0.9,
+   "timestamp": 153.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a row of parked cars.",
+   "confidence": 0.8,
+   "timestamp": 157.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and several cars are parked or moving in the background.",
+   "confidence": 0.8,
+   "timestamp": 161.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, and several cars are parked or moving in the background.",
+   "confidence": 0.8,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a park, and several cars are parked or moving in the background.",
+   "confidence": 0.8,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A park with a few cars parked along the road and a few people walking in the distance.",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 183.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 192.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 204.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 210.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 223.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A street scene with several cars parked along the side of the road and a few people walking in the distance.",
+   "confidence": 0.9,
+   "timestamp": 242.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A street scene with several cars parked along the side of the road and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 261.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A street scene with several cars parked along the side of the road and a few people walking in the distance.",
+   "confidence": 0.9,
+   "timestamp": 263.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 1.6,
+   "t_issue": 8.0,
+   "latency_s": 3.438516160007566,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 11.6,
+   "latency_s": 3.482684128000983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 11.6,
+   "t_issue": 14.0,
+   "latency_s": 3.660138047998771,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 26.4,
+   "latency_s": 3.3559808319987496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.2,
+   "t_issue": 34.6,
+   "latency_s": 3.6785215999989305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 50.0,
+   "latency_s": 3.2337840639956994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.0,
+   "t_issue": 60.2,
+   "latency_s": 3.4748734080058057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.8,
+   "t_issue": 70.4,
+   "latency_s": 3.217949664001935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.2,
+   "t_issue": 80.6,
+   "latency_s": 3.532439456001157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 87.6,
+   "latency_s": 3.480047552002361,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 92.4,
+   "latency_s": 3.212277695987723,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 102.8,
+   "latency_s": 3.2157443199976115,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.4,
+   "t_issue": 113.0,
+   "latency_s": 3.652764480008045,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.4,
+   "t_issue": 123.4,
+   "latency_s": 3.1220897279999917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.6,
+   "t_issue": 126.2,
+   "latency_s": 2.743005408003228,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.0,
+   "t_issue": 133.6,
+   "latency_s": 3.6572540159977507,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 136.8,
+   "latency_s": 3.443514239988872,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.2,
+   "t_issue": 147.0,
+   "latency_s": 3.56574803199328,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.8,
+   "t_issue": 157.2,
+   "latency_s": 3.505105888005346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 157.8,
+   "t_issue": 159.4,
+   "latency_s": 3.3114182080025785,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.6,
+   "t_issue": 167.2,
+   "latency_s": 3.5092676159983966,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 169.6,
+   "latency_s": 3.6250483519979753,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.0,
+   "t_issue": 172.8,
+   "latency_s": 3.6319199040008243,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 182.4,
+   "latency_s": 3.524722911999561,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.6,
+   "t_issue": 190.0,
+   "latency_s": 3.231086944011622,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.8,
+   "t_issue": 200.2,
+   "latency_s": 3.2292774400120834,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.4,
+   "t_issue": 210.4,
+   "latency_s": 3.214106432002154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.4,
+   "t_issue": 220.6,
+   "latency_s": 3.218857216008473,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 223.0,
+   "t_issue": 227.2,
+   "latency_s": 3.21324364800239,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 237.6,
+   "latency_s": 3.214470495993737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.6,
+   "t_issue": 247.8,
+   "latency_s": 3.615577792006661,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 258.4,
+   "latency_s": 3.238641407995601,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 261.6,
+   "latency_s": 3.2344749120093184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.6,
+   "t_issue": 263.2,
+   "latency_s": 3.623532191995764,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.4,
+   "t_issue": 265.6,
+   "latency_s": 3.6280697919864906,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 2420.0142,
+  "peak_ram_mb": 6641,
+  "mean_power_w": 17.485651734104046,
+  "samples": 692
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 889,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 1290
+  },
+  "stage_s": {
+   "diff": 2.616667552050785,
+   "ssim": 3.78262508775515
+  }
+ }
+}

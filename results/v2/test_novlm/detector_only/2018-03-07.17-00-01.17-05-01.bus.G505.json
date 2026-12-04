@@ -1,0 +1,348 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 46.59450655999535,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 12.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 19.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 29.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 43.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 46.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 59.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 67.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 74.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 79.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 96.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 99.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 116.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 123.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 140.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 167.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 185.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 228.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 285.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 12.4,
+   "t_issue": 14.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.4,
+   "t_issue": 25.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.8,
+   "t_issue": 36.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.2,
+   "t_issue": 46.4,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.6,
+   "t_issue": 56.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.8,
+   "t_issue": 63.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.2,
+   "t_issue": 68.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.4,
+   "t_issue": 79.4,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.4,
+   "t_issue": 81.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.8,
+   "t_issue": 99.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.4,
+   "t_issue": 108.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.8,
+   "t_issue": 123.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.8,
+   "t_issue": 130.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.6,
+   "t_issue": 145.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 155.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 167.4,
+   "t_issue": 169.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.4,
+   "t_issue": 187.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.4,
+   "t_issue": 234.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 266.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.6,
+   "t_issue": 287.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 349.81260000000003,
+  "peak_ram_mb": 2506,
+  "mean_power_w": 7.7736133333333335,
+  "samples": 225
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 229,
+  "stage_runs": {
+   "detect": 1500
+  },
+  "stage_s": {
+   "detect": 34.7145313918154
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 53.949569632008206,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 185.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.0,
+   "t_issue": 42.2,
+   "latency_s": 3.126210208007251,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.4,
+   "t_issue": 190.6,
+   "latency_s": 3.2256999039964285,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 3.1830856320011662,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 3.245852895997814,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 550.158,
+  "peak_ram_mb": 6600,
+  "mean_power_w": 10.539425287356321,
+  "samples": 261
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1501,
+   "detect": 1214
+  },
+  "stage_s": {
+   "diff": 2.2409043201769236,
+   "detect": 26.585272447875468
+  }
+ }
+}

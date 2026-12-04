@@ -1,0 +1,358 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 47.79447571199853,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no action detected",
+   "confidence": 0.99,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.5,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no moving objects or people detected",
+   "confidence": 1.0,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the street",
+   "confidence": 0.99,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "silver car",
+    "gray car",
+    "black car",
+    "tree"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a person is getting out of the car",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "tree"
+   ],
+   "action": "none",
+   "description": "person walking",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "tree"
+   ],
+   "action": "none",
+   "description": "there is a car and a tree in the image",
+   "confidence": 1.0,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "silver car",
+    "black car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "silver car",
+    "gray car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 190.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the street",
+   "confidence": 1.0,
+   "timestamp": 230.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the street",
+   "confidence": 1.0,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "silver car",
+    "gray car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 250.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked in the driveway",
+   "confidence": 1.0,
+   "timestamp": 260.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked in the driveway",
+   "confidence": 1.0,
+   "timestamp": 270.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the street",
+   "confidence": 1.0,
+   "timestamp": 280.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 10.0,
+   "t_issue": 11.6,
+   "latency_s": 1.8854671680019237,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 31.6,
+   "latency_s": 1.7000475520035252,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 41.6,
+   "latency_s": 1.726787776016863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 81.6,
+   "latency_s": 1.7055945600150153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 91.6,
+   "latency_s": 1.3895656319800764,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 101.6,
+   "latency_s": 1.6193891520088073,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 121.6,
+   "latency_s": 1.86209270398831,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 131.6,
+   "latency_s": 1.7421458559983876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 141.6,
+   "latency_s": 1.7022631359868683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 161.6,
+   "latency_s": 1.7131073600030504,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 171.6,
+   "latency_s": 1.857119872001931,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 181.6,
+   "latency_s": 2.0044470400025602,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.2,
+   "t_issue": 191.8,
+   "latency_s": 1.9901871999900322,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.2,
+   "t_issue": 231.8,
+   "latency_s": 1.6016106879978906,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 241.8,
+   "latency_s": 1.5719472640193999,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.2,
+   "t_issue": 251.8,
+   "latency_s": 1.9952744960028213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.2,
+   "t_issue": 261.8,
+   "latency_s": 1.5975026240048464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.2,
+   "t_issue": 271.8,
+   "latency_s": 1.5938191680179443,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.2,
+   "t_issue": 281.8,
+   "latency_s": 1.5662676799984183,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 748.0652,
+  "peak_ram_mb": 5005,
+  "mean_power_w": 16.191887445887446,
+  "samples": 231
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 19,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.7772409604804125
+  }
+ }
+}

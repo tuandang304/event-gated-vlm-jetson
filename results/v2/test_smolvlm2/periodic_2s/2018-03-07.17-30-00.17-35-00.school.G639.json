@@ -1,0 +1,3002 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "periodic:2",
+ "frames": 151,
+ "dropped": 0,
+ "wall_s": 441.98160739199375,
+ "records": [
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "road"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "white car",
+    "person",
+    "tree"
+   ],
+   "action": "none",
+   "description": "a white car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "bike",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking towards the right side of the image, ",
+   "confidence": 0.99,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "road"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.99,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking on the sidewalk, while the car and a ",
+   "confidence": 0.9,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking towards the right side of the image, ",
+   "confidence": 0.99,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking towards the right side of the image, ",
+   "confidence": 0.99,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "white car",
+    "person",
+    "tree",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a white car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "white car",
+    "person",
+    "tree"
+   ],
+   "action": "none",
+   "description": "white car",
+   "confidence": 0.99,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "white car",
+    "person",
+    "tree"
+   ],
+   "action": "none",
+   "description": "a white car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking towards the right side of the image, ",
+   "confidence": 0.99,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "grass",
+    "trees",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also present. The person is walking towards the right side of the image, ",
+   "confidence": 0.99,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "steps",
+    "trees",
+    "grassy area"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "light pole"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with stairs and a metal railing in front of it",
+   "confidence": 0.9,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "steps",
+    "trees",
+    "grassy area"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with stairs leading up to it",
+   "confidence": 0.9,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building with steps leading up to it",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking at the brick building",
+   "confidence": 0.9,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "metal railing",
+    "grass",
+    "trees",
+    "white building"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "two people",
+    "two staircases",
+    "two handrails",
+    "two people",
+    "two handrails"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "two people walking up the stairs",
+   "confidence": 0.9,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a person walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "two people walking on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a person walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "people walking on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "two people walking on the grass",
+    "two people walking on the sidewalk",
+    "two people walking on the road",
+    "two people walking on the grass",
+    "two people walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "two people walking on the grass",
+   "confidence": 0.9,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "two people walking on the grass",
+    "a car",
+    "a person",
+    "a bicycle",
+    "a bench"
+   ],
+   "action": "walking",
+   "description": "two people walking on the grass",
+   "confidence": 0.99,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "two people walking on the grass",
+    "a car",
+    "a person",
+    "a bicycle",
+    "a bench"
+   ],
+   "action": "walking",
+   "description": "two people walking on the grass",
+   "confidence": 0.99,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "two people walking on the grass",
+    "a car",
+    "a person",
+    "a bicycle",
+    "a bench"
+   ],
+   "action": "walking",
+   "description": "two people walking on the grass",
+   "confidence": 0.9,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "car",
+    "tree",
+    "grass",
+    "building"
+   ],
+   "action": "walking",
+   "description": "two people walking",
+   "confidence": 0.9,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "a brick building",
+   "confidence": 0.99,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "brick building",
+    "trees",
+    "grass",
+    "road",
+    "white building"
+   ],
+   "action": "none",
+   "description": "brick building",
+   "confidence": 0.99,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also visible in the background.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "car",
+    "group of people",
+    "tree",
+    "brick building",
+    "metal railing"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, a car parked on the side of the road, a bicycle parked nearby, and a truck parked further down the",
+   "confidence": 0.99,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also visible in the background. The person is walking towards the right, ",
+   "confidence": 0.99,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also visible in the background. The person is walking towards the right, ",
+   "confidence": 0.99,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car parked nearby. The person is walking towards the right side of the image, while the car",
+   "confidence": 0.99,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "group of people walking on the sidewalk",
+    "group of people walking on the sidewalk",
+    "group of people walking on the sidewalk",
+    "group of people walking on the sidewalk",
+    "group of people walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "group of people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two people walking on the path",
+    "two people walking on the grass",
+    "two people walking on the sidewalk",
+    "two people walking on the path"
+   ],
+   "action": "walking",
+   "description": "people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "three people walking on the sidewalk",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a person walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "boat"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "a car",
+    "a truck",
+    "a bicycle",
+    "a person"
+   ],
+   "action": "walking",
+   "description": "people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "group of people walking on the path",
+    "group of people walking on the path",
+    "group of people walking on the path",
+    "group of people walking on the path",
+    "group of people walking on the path"
+   ],
+   "action": "walking",
+   "description": "group of people walking on the path",
+   "confidence": 0.99,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "group of people walking on the grass",
+    "group of people walking on the sidewalk",
+    "group of people walking on the road",
+    "group of people walking on the grass",
+    "group of people walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "people walking on the grass, sidewalk, road, and grass",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.3817334079940338,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.338279648014577,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.369930687971646,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 2.3678424000099767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.353059168002801,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.360602623986779,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 2.3009548480040394,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 2.290775808010949,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 2.3203525120043196,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 2.265213791979477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.134392480016686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.3983349119953346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 3.0567934720020276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.3518892799911555,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.3579585920087993,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.337522624002304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.3561687039909884,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 3.0456026240135543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 2.7753641919989605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 2.870773408008972,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.1132885760162026,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 2.8368179840035737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.9320864960027393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.662182688014582,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 3.8227632640046068,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.8305723519879393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 2.868471967987716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 2.7216765120101627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.7711433279910125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 3.6054422080051154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.8534006400150247,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.382513888005633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.9781921280082315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 3.542175776005024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 3.5400296640000306,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.6013448640005663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.7027480640099384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.55270556799951,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 2.80222495997441,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 2.932145247992594,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.8080151680042036,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 3.387668223993387,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 3.511054400005378,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.8397410240140744,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 2.8485835200117435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.3139332160062622,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.4013398399984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.404641951987287,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 2.6427317119960207,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.4667026239912957,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.2989750720153097,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 2.1844812800118234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 2.402954112010775,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 3.459765631996561,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.7255864000180736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.712435296009062,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 3.570555904007051,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 2.7291600960015785,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 2.950349439983256,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 2.8513182399910875,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 3.1210172480205074,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 2.7930877759936266,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 2.9110511360049713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 2.7554691519762855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.757787743990775,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.740501504013082,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 2.7339931839960627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.5355470399954356,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 2.7693448000063654,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 2.6732961920206435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.8428365440049674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 2.826475712005049,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 3.620831968000857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 2.4554367039818317,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 2.770798912009923,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.5735199360060506,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 2.930467903992394,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 2.8562331840221304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 3.4167777280090377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 2.633020895998925,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 3.503298272000393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 2.955271872022422,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.6122976320039015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.7566542080021463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.68573443198693,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.8999765760090668,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.8262376000056975,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.673926976014627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.415538336004829,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.7999062079761643,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.5097788799903356,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 2.386066655977629,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.660197631979827,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 2.7647367999888957,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 2.806698783999309,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.835868287977064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 2.8998373439826537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.514290783990873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 2.8421288639947306,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 2.7679101759858895,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.9533443200052716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 2.8599296000029426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.889718559978064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 2.7937122239964083,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 2.5310939839982893,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.888441088027321,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 2.9606029120041057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.732896831992548,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.7528044159989804,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 3.053645216015866,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 3.502840863977326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.9224655680009164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.375204287993256,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 2.765991103980923,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 2.8173411839816254,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.7669300800189376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 2.6785325759847183,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 3.192622495989781,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 3.281868640013272,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 3.0054858879884705,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.8667564160132315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 2.921085504000075,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 2.9230428479786497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 2.9768365120107774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.6738066239922773,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.3344603840087075,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 2.3010342399938963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 2.3961726400011685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 2.737120544014033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 3.603568480000831,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.6149382400035392,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 2.729834400000982,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 2.773404320003465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 3.61864124800195,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 2.754563647991745,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.9683862719975878,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 2.857264288002625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 2.787242464022711,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 3.5146952320064884,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 3.631718720018398,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 3.5861930240062065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 3.50536032000673,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 3.553903424006421,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 2.7487351360032335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 2.4687256639881525,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 3.315834912005812,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 2.9348768960044254,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 2.6805147839768324,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 3.0138007040077355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 3.512218624004163,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 3.7811137919779867,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 7825.9184,
+  "peak_ram_mb": 6206,
+  "mean_power_w": 18.25074253731343,
+  "samples": 2144
+ },
+ "gate": null
+}

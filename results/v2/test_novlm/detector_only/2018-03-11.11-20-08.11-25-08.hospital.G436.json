@@ -1,0 +1,155 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 48.70378064000397,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 209.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 240.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 250.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 257.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 259.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 2.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 198.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.6,
+   "t_issue": 211.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.8,
+   "t_issue": 242.4,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 244.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.6,
+   "t_issue": 252.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.2,
+   "t_issue": 258.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.0,
+   "t_issue": 260.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 358.3592,
+  "peak_ram_mb": 2380,
+  "mean_power_w": 7.59235593220339,
+  "samples": 236
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 12,
+  "stage_runs": {
+   "detect": 1499
+  },
+  "stage_s": {
+   "detect": 35.66127267185948
+  }
+ }
+}

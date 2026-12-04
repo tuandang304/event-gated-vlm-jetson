@@ -1,0 +1,71 @@
+{
+ "video": "2018-03-11.16-40-00.16-45-00.school.G330.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 0.38842883199686185,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 3.256843103998108,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 3.1483800639980473,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 0,
+   "detect": 10
+  },
+  "stage_s": {
+   "diff": 0.0013981758966110647,
+   "ssim": 0.0,
+   "detect": 5.4303964134305716e-05
+  }
+ }
+}

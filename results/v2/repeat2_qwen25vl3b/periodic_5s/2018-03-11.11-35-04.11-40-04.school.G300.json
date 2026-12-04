@@ -1,0 +1,1013 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 176.5889451839903,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of the road, with one car partially visible on the left and another on the right.",
+   "confidence": 0.9,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on a road with a curb and a mailbox in the background.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on a road with snow on the ground.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on a snowy road.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of a road, with one car partially visible in the foreground and the other in the background.",
+   "confidence": 0.9,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of a street, with one car partially visible in the foreground and another car parked further down the street.",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on a residential street, one closer to the camera and the other further away.",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a car in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a car in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a car in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of a street, with one car partially visible on the left and another car on the right side of the image.",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a driveway, one is moving towards the camera and the other is stationary.",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of a street, with one car partially visible in the foreground and another car parked further down the street.",
+   "confidence": 0.9,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a driveway, one is moving and the other is stationary.",
+   "confidence": 0.9,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the street, one on the left and one on the right, with a sidewalk and a tree in the background.",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a parked car in a driveway.",
+   "confidence": 0.8,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a driveway, with one car moving towards the left side of the image.",
+   "confidence": 0.9,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a driveway, one is moving and the other is stationary.",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the side of a street, with one car slightly ahead of the other.",
+   "confidence": 0.9,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a road.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A silver car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of a residential street.",
+   "confidence": 0.9,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a residential street.",
+   "confidence": 0.9,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of a residential street.",
+   "confidence": 0.9,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of a street.",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.4536030719900737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.45116687999689,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.5258898559986847,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.462095776005299,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.459666464012116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 3.2074189120030496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.4505139520042576,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.435159904009197,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.4497233599977335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.7880837120028445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.6403072320099454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.4797677120077424,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.4515863039996475,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.413314880002872,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.444673120000516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.4992638399999123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.437439808010822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.4437437759916065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.517998687995714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.4532625599968014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.4455058239982463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.445786272000987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.449292288001743,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 3.2367730559926713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 3.3113095680018887,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 3.0118609280034434,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.712324799998896,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.6725068480009213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.9584950400021626,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 3.3715455359924817,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 3.0267835199920228,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 3.3212350719986716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.905165536009008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 3.321119936008472,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.7164120959932916,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 3.157834976009326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.9004687999986345,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 3.0042768960120156,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.519911488008802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.5275687999965157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.552694400001201,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.4493331519915955,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.5275547199998982,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.5184690879978007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.5283993600023678,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.5165991359972395,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.524003488011658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.4104935680079507,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.5545879359997343,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.5614769920066465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.5525834879954346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.5336272319982527,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.5357745599903865,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.5780946239974583,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.513321056001587,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.5207133119984064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.591556031999062,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.552323455995065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.554944224000792,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.6008902079920517,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 2.548815040005138,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 3199.7468000000003,
+  "peak_ram_mb": 6562,
+  "mean_power_w": 18.690109813084113,
+  "samples": 856
+ },
+ "gate": null
+}

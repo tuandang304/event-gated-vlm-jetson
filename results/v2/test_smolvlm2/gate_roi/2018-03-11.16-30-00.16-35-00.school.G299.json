@@ -1,0 +1,109 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 43.41900505599915,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "dress",
+    "chair"
+   ],
+   "action": "walking",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 34.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking on the court",
+   "confidence": 0.99,
+   "timestamp": 186.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking on the court",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.8,
+   "t_issue": 42.2,
+   "latency_s": 1.78865942399716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.2,
+   "t_issue": 190.6,
+   "latency_s": 2.0402787839993834,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 2.0134513600205537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 1.8921688320115209,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 404.015,
+  "peak_ram_mb": 5026,
+  "mean_power_w": 9.619404761904761,
+  "samples": 210
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1214,
+   "detect": 705
+  },
+  "stage_s": {
+   "diff": 2.465043391828658,
+   "ssim": 2.8762484161707107,
+   "detect": 16.284629055822734
+  }
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 46.245618591987295,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is standing next to a car in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "person",
+    "bag"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a sidewalk with a bag over their shoulder.",
+   "confidence": 0.8,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a road, wearing a dark-colored jacket and dark pants.",
+   "confidence": 0.8,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "moving",
+   "description": "A car is driving on a road with a person standing next to it.",
+   "confidence": 0.8,
+   "timestamp": 79.6
+  },
+  {
+   "objects": [
+    "gray car",
+    "silver car",
+    "yellow construction vehicle"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a parking lot, with a yellow construction vehicle nearby.",
+   "confidence": 0.85,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "parking",
+   "description": "A silver car is parked on the street, with a person inside.",
+   "confidence": 0.8,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red car is parked in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red car is parked in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 175.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red SUV is parked in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 258.2
+  },
+  {
+   "objects": [
+    "man",
+    "shoe",
+    "pants",
+    "shirt",
+    "head"
+   ],
+   "action": "walking",
+   "description": "A man wearing a black shirt and jeans is walking on a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 277.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 8.2,
+   "latency_s": 2.577761888009263,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 12.6,
+   "latency_s": 1.6394299840030726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 18.6,
+   "latency_s": 1.6591674240189604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.6,
+   "t_issue": 81.2,
+   "latency_s": 1.7229190079960972,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 88.2,
+   "latency_s": 2.1700324800040107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 1.7746757440036163,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 170.6,
+   "latency_s": 1.6898008639982436,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.6,
+   "t_issue": 178.0,
+   "latency_s": 1.665340384002775,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.2,
+   "t_issue": 263.6,
+   "latency_s": 1.7323419520107564,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.6,
+   "t_issue": 280.0,
+   "latency_s": 2.0634511680109426,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 517.8308,
+  "peak_ram_mb": 5070,
+  "mean_power_w": 11.610556053811658,
+  "samples": 223
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 85,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 421,
+   "detect": 359
+  },
+  "stage_s": {
+   "diff": 2.096808704576688,
+   "ssim": 0.9725760321889538,
+   "detect": 9.350401312316535
+  }
+ }
+}

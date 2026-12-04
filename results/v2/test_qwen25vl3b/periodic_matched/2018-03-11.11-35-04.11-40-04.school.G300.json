@@ -1,0 +1,83 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "periodic:75.008",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 20.662507775996346,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 75.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a driveway, one is moving towards the camera and the other is stationary.",
+   "confidence": 0.9,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 225.03333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.4659321600047406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.03333333333333,
+   "t_issue": 75.03333333333333,
+   "latency_s": 2.558609855987015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 3.043052928012912,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.03333333333333,
+   "t_issue": 225.03333333333333,
+   "latency_s": 2.561054560006596,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 295.2934,
+  "peak_ram_mb": 6573,
+  "mean_power_w": 14.913808080808082,
+  "samples": 99
+ },
+ "gate": null
+}

@@ -1,0 +1,1208 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 303.58479232000536,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "No visible moving objects or people in the image.",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "No visible moving objects or people in the image.",
+   "confidence": 1.0,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A red car is parked in a parking lot, and there are other cars parked in the background.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a row of parked cars in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A black car is parked in a parking lot, surrounded by other cars and a grassy area.",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a row of parked cars in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a row of parked cars in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the parking lot.",
+   "confidence": 0.8,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a person walking in the distance.",
+   "confidence": 0.8,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.162646015989594,
+   "n_images": 1,
+   "t_done": 3.2423337920045014
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 3.2490309119893936,
+   "n_images": 1,
+   "t_done": 8.255262304010103
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.1614976639975794,
+   "n_images": 1,
+   "t_done": 12.167873568003415
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.1686700159916654,
+   "n_images": 1,
+   "t_done": 17.17486860801
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 3.577882176003186,
+   "n_images": 1,
+   "t_done": 23.584006752003916
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 3.54517385600775,
+   "n_images": 1,
+   "t_done": 28.551521888002753
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 3.2148556480096886,
+   "n_images": 1,
+   "t_done": 33.22125446400605
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 3.5717464959889185,
+   "n_images": 1,
+   "t_done": 38.57790259200556
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.2154075840080623,
+   "n_images": 1,
+   "t_done": 43.22180003199901
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 3.5770192640047753,
+   "n_images": 1,
+   "t_done": 48.58345779200317
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 3.5568636800016975,
+   "n_images": 1,
+   "t_done": 53.56305904001056
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 3.220997823998914,
+   "n_images": 1,
+   "t_done": 58.22721136000473
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 3.570128448001924,
+   "n_images": 1,
+   "t_done": 63.576526400007424
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 3.5487725119892275,
+   "n_images": 1,
+   "t_done": 68.5549178240035
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.550118751998525,
+   "n_images": 1,
+   "t_done": 73.55630092800129
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 3.207528832004755,
+   "n_images": 1,
+   "t_done": 78.21394153599977
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.5644875839934684,
+   "n_images": 1,
+   "t_done": 83.57070313600707
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 3.2081525120011065,
+   "n_images": 1,
+   "t_done": 88.21457577600086
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 3.6115954240085557,
+   "n_images": 1,
+   "t_done": 93.61796108800627
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 3.5624294400040526,
+   "n_images": 1,
+   "t_done": 98.56855974400241
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 3.2206628160056425,
+   "n_images": 1,
+   "t_done": 103.22682636800164
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 3.2382627520128153,
+   "n_images": 1,
+   "t_done": 108.244409343999
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 3.5809557440079516,
+   "n_images": 1,
+   "t_done": 113.587156160007
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 3.5527567679964704,
+   "n_images": 1,
+   "t_done": 118.55889503999788
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 3.549978208000539,
+   "n_images": 1,
+   "t_done": 123.5560962879972
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 3.222250015998725,
+   "n_images": 1,
+   "t_done": 128.2286539839988
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 3.256831424005213,
+   "n_images": 1,
+   "t_done": 133.26297379200696
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.7455790719977813,
+   "n_images": 1,
+   "t_done": 137.75175452799886
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 3.600350687993341,
+   "n_images": 1,
+   "t_done": 143.60650672001066
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 3.230747744004475,
+   "n_images": 1,
+   "t_done": 148.2369510080025
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 3.628846560008242,
+   "n_images": 1,
+   "t_done": 153.6352096000046
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 3.2271892160060816,
+   "n_images": 1,
+   "t_done": 158.23334777599666
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 3.5855314880027436,
+   "n_images": 1,
+   "t_done": 163.59170329599874
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 3.5465743679960724,
+   "n_images": 1,
+   "t_done": 168.5527723520063
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 3.558353824002552,
+   "n_images": 1,
+   "t_done": 173.56473113600805
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 3.223984800002654,
+   "n_images": 1,
+   "t_done": 178.230374079998
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 3.2463890880026156,
+   "n_images": 1,
+   "t_done": 183.25248432000808
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 3.5816842560016084,
+   "n_images": 1,
+   "t_done": 188.5879061440064
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.866450720001012,
+   "n_images": 1,
+   "t_done": 192.87255628799903
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.903136959997937,
+   "n_images": 1,
+   "t_done": 197.9093067520007
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.5328827199991792,
+   "n_images": 1,
+   "t_done": 202.5390708479972
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 3.596670560000348,
+   "n_images": 1,
+   "t_done": 208.60290662400075
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 3.5438432000082685,
+   "n_images": 1,
+   "t_done": 213.55018723200192
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 3.2136000960017554,
+   "n_images": 1,
+   "t_done": 218.2197464320052
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 3.570053920004284,
+   "n_images": 1,
+   "t_done": 223.57614998400095
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 3.549249375995714,
+   "n_images": 1,
+   "t_done": 228.5554440959968
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 3.2014039359928574,
+   "n_images": 1,
+   "t_done": 233.20757504001085
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 3.542013536003651,
+   "n_images": 1,
+   "t_done": 238.54817878401082
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.5914909439889016,
+   "n_images": 1,
+   "t_done": 242.59767043200554
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 3.2586527679959545,
+   "n_images": 1,
+   "t_done": 248.26484403200448
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 3.5718771840038244,
+   "n_images": 1,
+   "t_done": 253.57800371199846
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 3.5514018880057847,
+   "n_images": 1,
+   "t_done": 258.5575767679984
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 3.5549091839930043,
+   "n_images": 1,
+   "t_done": 263.56120176000695
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 3.5525322559988126,
+   "n_images": 1,
+   "t_done": 268.5589232320053
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 3.5491930240095826,
+   "n_images": 1,
+   "t_done": 273.55529968001065
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 3.549486912001157,
+   "n_images": 1,
+   "t_done": 278.55569609600934
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 3.5539103360060835,
+   "n_images": 1,
+   "t_done": 283.5602729280072
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 3.2196174720011186,
+   "n_images": 1,
+   "t_done": 288.2260012159968
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 3.2402380800049286,
+   "n_images": 1,
+   "t_done": 293.24634115200024
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 3.5762716799945338,
+   "n_images": 1,
+   "t_done": 298.582470016001
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 3.562414432002697,
+   "n_images": 1,
+   "t_done": 303.5686031360092
+  }
+ ],
+ "power": {
+  "energy_j": 4273.2532,
+  "peak_ram_mb": 6440,
+  "mean_power_w": 14.515126358695651,
+  "samples": 1472
+ },
+ "gate": null
+}

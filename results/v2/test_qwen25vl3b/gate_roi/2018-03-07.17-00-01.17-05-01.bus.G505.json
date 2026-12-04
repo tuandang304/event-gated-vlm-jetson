@@ -1,0 +1,334 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 87.60717926399957,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a blue and white bus, wearing a dark jacket, blue jeans, and yellow shoes.",
+   "confidence": 0.9,
+   "timestamp": 12.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are standing near a bus and a building, with one person holding a bag and another person walking away.",
+   "confidence": 0.9,
+   "timestamp": 19.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking towards a bus, with some carrying bags and others standing near the bus.",
+   "confidence": 0.9,
+   "timestamp": 29.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are standing near a bus, some are holding bags and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 43.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a bus stop, some carrying luggage.",
+   "confidence": 0.9,
+   "timestamp": 46.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are standing near a bus stop, with some carrying luggage and others waiting.",
+   "confidence": 0.9,
+   "timestamp": 59.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a vehicle, wearing a gray jacket and gloves.",
+   "confidence": 0.9,
+   "timestamp": 67.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking on a sidewalk near a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 74.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two men are walking towards a bus, one of them is entering the bus.",
+   "confidence": 0.9,
+   "timestamp": 79.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a paved surface.",
+   "confidence": 0.9,
+   "timestamp": 96.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person is standing near a building, while another person is walking in the background.",
+   "confidence": 0.8,
+   "timestamp": 99.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "bus"
+   ],
+   "action": "walking",
+   "description": "a person is walking towards a bus",
+   "confidence": 0.9,
+   "timestamp": 116.8
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk, one carrying a bag and the other wearing a hat and coat.",
+   "confidence": 0.9,
+   "timestamp": 123.8
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a bus, while another person is standing near the bus.",
+   "confidence": 0.9,
+   "timestamp": 140.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a bus, wearing a jacket and dark pants.",
+   "confidence": 0.9,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a building, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 228.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white SUV is driving on a road, passing a yellow traffic sign.",
+   "confidence": 0.9,
+   "timestamp": 285.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 12.4,
+   "t_issue": 14.0,
+   "latency_s": 2.801594816002762,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.4,
+   "t_issue": 25.6,
+   "latency_s": 3.70717926400539,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.8,
+   "t_issue": 36.2,
+   "latency_s": 3.794461343990406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.2,
+   "t_issue": 46.4,
+   "latency_s": 3.511862431987538,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.6,
+   "t_issue": 56.6,
+   "latency_s": 3.383074143988779,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.8,
+   "t_issue": 63.8,
+   "latency_s": 3.421972096009995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.2,
+   "t_issue": 68.8,
+   "latency_s": 2.526967487996444,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.4,
+   "t_issue": 79.4,
+   "latency_s": 3.449383551997016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.4,
+   "t_issue": 81.0,
+   "latency_s": 2.6973109760001535,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.8,
+   "t_issue": 99.2,
+   "latency_s": 2.6662606399913784,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.4,
+   "t_issue": 108.0,
+   "latency_s": 3.1408940800029086,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.8,
+   "t_issue": 123.2,
+   "latency_s": 2.9457780800003093,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.8,
+   "t_issue": 130.8,
+   "latency_s": 3.6092682239977876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.6,
+   "t_issue": 145.6,
+   "latency_s": 3.0371719999966444,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 155.8,
+   "latency_s": 2.4782940479926765,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.8,
+   "t_issue": 234.0,
+   "latency_s": 2.810490560004837,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.6,
+   "t_issue": 287.2,
+   "latency_s": 2.394109087996185,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1254.1804,
+  "peak_ram_mb": 6521,
+  "mean_power_w": 14.755063529411766,
+  "samples": 425
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 226,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 824,
+   "detect": 792
+  },
+  "stage_s": {
+   "diff": 2.3887993281095987,
+   "ssim": 1.86578963221109,
+   "detect": 18.567082144101732
+  }
+ }
+}

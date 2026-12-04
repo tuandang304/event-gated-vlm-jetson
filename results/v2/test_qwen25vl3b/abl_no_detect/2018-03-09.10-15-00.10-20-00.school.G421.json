@@ -1,0 +1,453 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 87.60705916800362,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty cafeteria with tables and chairs, a couch, and a few people in the background.",
+   "confidence": 0.9,
+   "timestamp": 0.2
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person is walking in the building",
+   "confidence": 0.9,
+   "timestamp": 5.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a large, open room with a checkered floor and a few tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 14.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a lobby area with tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 25.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a hallway with tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a lobby area with tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 40.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person is walking in the building",
+   "confidence": 0.9,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.9,
+   "timestamp": 103.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A well-lit, spacious lobby with a modern design, featuring a mix of seating areas, a reception desk, and a large window, with no visible people or vehicles in a",
+   "confidence": 1.0,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in the hallway of a building.",
+   "confidence": 0.9,
+   "timestamp": 136.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.9,
+   "timestamp": 138.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person is walking in the building",
+   "confidence": 0.9,
+   "timestamp": 149.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a building with a backpack.",
+   "confidence": 0.9,
+   "timestamp": 153.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a hallway with tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a hallway with tables and chairs.",
+   "confidence": 0.9,
+   "timestamp": 182.8
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty office lobby with tables and chairs, a couch, and a trash can.",
+   "confidence": 1.0,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people walking in a hallway",
+   "confidence": 0.9,
+   "timestamp": 244.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway of a building.",
+   "confidence": 0.9,
+   "timestamp": 249.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty cafeteria with tables and chairs, a counter, and a couch in the background.",
+   "confidence": 1.0,
+   "timestamp": 258.4
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A spacious, well-lit lobby with a tiled floor, a few tables and chairs, and a couch in the background.",
+   "confidence": 1.0,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An indoor scene with tables, chairs, and a few people in the background.",
+   "confidence": 0.9,
+   "timestamp": 268.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in the lobby of a building.",
+   "confidence": 0.9,
+   "timestamp": 279.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the hallway.",
+   "confidence": 0.9,
+   "timestamp": 281.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.2,
+   "t_issue": 1.8,
+   "latency_s": 2.5590143040026305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.6,
+   "t_issue": 9.6,
+   "latency_s": 2.563842880001175,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.4,
+   "t_issue": 16.4,
+   "latency_s": 3.6230829440028174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.4,
+   "t_issue": 26.6,
+   "latency_s": 3.1525051520002307,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 36.8,
+   "latency_s": 3.1364376319979783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.2,
+   "t_issue": 47.0,
+   "latency_s": 3.2467744640016463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 52.8,
+   "latency_s": 2.4008983679959783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.6,
+   "t_issue": 107.0,
+   "latency_s": 3.14706713600026,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 126.0,
+   "latency_s": 3.248625024003559,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.6,
+   "t_issue": 137.8,
+   "latency_s": 2.6777163200022187,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.4,
+   "t_issue": 140.8,
+   "latency_s": 3.094337312009884,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.8,
+   "t_issue": 151.4,
+   "latency_s": 2.5596437439962756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.2,
+   "t_issue": 161.6,
+   "latency_s": 3.2188551680010278,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 171.8,
+   "latency_s": 2.8785150079929736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 182.0,
+   "latency_s": 3.205344319998403,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.8,
+   "t_issue": 192.8,
+   "latency_s": 3.2048700799932703,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 234.0,
+   "latency_s": 2.396520544003579,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.4,
+   "t_issue": 247.0,
+   "latency_s": 2.5302040960086742,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.2,
+   "t_issue": 253.0,
+   "latency_s": 3.2023500159994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.4,
+   "t_issue": 260.0,
+   "latency_s": 2.3940369279880542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 263.6,
+   "latency_s": 2.64406486399821,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.4,
+   "t_issue": 270.2,
+   "latency_s": 2.3858463680080604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 280.6,
+   "latency_s": 2.6723414080042858,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.0,
+   "t_issue": 284.8,
+   "latency_s": 3.1125209599995287,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1474.172,
+  "peak_ram_mb": 6589,
+  "mean_power_w": 17.384103773584904,
+  "samples": 424
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 690,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716
+  },
+  "stage_s": {
+   "diff": 2.5528974079497857,
+   "ssim": 1.750307392096147
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 0.004872896010056138,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 0,
+   "detect": 0
+  },
+  "stage_s": {
+   "diff": 0.00090998419909738,
+   "ssim": 0.0,
+   "detect": 0.0
+  }
+ }
+}

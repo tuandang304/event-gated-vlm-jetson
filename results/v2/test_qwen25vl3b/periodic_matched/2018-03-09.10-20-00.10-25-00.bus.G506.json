@@ -1,0 +1,32 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "periodic:300.000",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 12.596587423991878,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a covered walkway and a bench.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.3344383999938145,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 148.00979999999998,
+  "peak_ram_mb": 6573,
+  "mean_power_w": 12.33415,
+  "samples": 60
+ },
+ "gate": null
+}

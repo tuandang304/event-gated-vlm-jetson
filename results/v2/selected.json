@@ -1,0 +1,13 @@
+{
+ "gate": {
+  "gate.diff.min_changed_frac": 0.002,
+  "gate.ssim.threshold": 0.9,
+  "lifecycle.heartbeat_s": 0
+ },
+ "diff_only": {
+  "gate.diff.min_changed_frac": 0.002
+ },
+ "hist_only": {
+  "gate.hist.threshold": 0.05
+ }
+}

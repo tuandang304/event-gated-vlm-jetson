@@ -1,0 +1,79 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.admin.G329.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 0.4446238079981413,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway with a staircase to their right.",
+   "confidence": 0.9,
+   "timestamp": 10.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in a building.",
+   "confidence": 0.9,
+   "timestamp": 13.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 139.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 10.4,
+   "t_issue": 12.6,
+   "latency_s": 3.215548416003003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 13.6,
+   "t_issue": 15.8,
+   "latency_s": 2.6189035520073958,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.8,
+   "t_issue": 141.4,
+   "latency_s": 2.5515407040074933,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 15,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 42,
+   "detect": 68
+  },
+  "stage_s": {
+   "diff": 0.001482592590036802,
+   "ssim": 6.0863938415423036e-05,
+   "detect": 0.0008469119493383914
+  }
+ }
+}

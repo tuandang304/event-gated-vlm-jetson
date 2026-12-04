@@ -1,0 +1,287 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 45.03245967999101,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "ladder",
+    "basketball hoop"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, with a basketball hoop, chairs, and a table visible.",
+   "confidence": 0.85,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "people",
+    "chairs",
+    "tables",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, sitting on chairs and tables, with a basketball hoop and basketball court visible.",
+   "confidence": 0.85,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, sitting on chairs and tables, with a basketball hoop and basketball court visible.",
+   "confidence": 0.85,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are sitting on chairs in a gym.",
+   "confidence": 0.8,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "people",
+    "chairs",
+    "tables",
+    "ladder",
+    "basketball hoop"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and tables in a gymnasium.",
+   "confidence": 0.85,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "people",
+    "seating",
+    "chairs",
+    "tables",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and tables in a gymnasium.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and tables in a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "person",
+    "chair"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and standing in a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a gym floor.",
+   "confidence": 0.8,
+   "timestamp": 273.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a wooden basketball court.",
+   "confidence": 0.8,
+   "timestamp": 275.4
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "walking",
+   "description": "People are walking around a basketball court.",
+   "confidence": 0.8,
+   "timestamp": 277.4
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball court",
+    "staircase"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, with some sitting on chairs and others standing.",
+   "confidence": 0.8,
+   "timestamp": 279.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 38.0,
+   "t_issue": 39.6,
+   "latency_s": 2.472330719989259,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 2.733509855985176,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 131.6,
+   "latency_s": 2.6502055040036794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 153.6,
+   "latency_s": 2.087528703996213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 161.6,
+   "latency_s": 2.2531090560078155,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 184.6,
+   "latency_s": 2.1385957760212477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 191.6,
+   "latency_s": 2.2526200000138488,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 233.6,
+   "latency_s": 2.4244879680045415,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 245.6,
+   "latency_s": 2.142287327995291,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.4,
+   "t_issue": 275.0,
+   "latency_s": 2.120196512027178,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.4,
+   "t_issue": 277.0,
+   "latency_s": 2.109113664017059,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.4,
+   "t_issue": 279.0,
+   "latency_s": 2.2761584960098844,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.4,
+   "t_issue": 281.0,
+   "latency_s": 2.339282560016727,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 642.1561999999999,
+  "peak_ram_mb": 5080,
+  "mean_power_w": 14.728353211009175,
+  "samples": 218
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 18,
+  "stage_runs": {
+   "hist": 1501
+  },
+  "stage_s": {
+   "hist": 0.7360438407922629
+  }
+ }
+}

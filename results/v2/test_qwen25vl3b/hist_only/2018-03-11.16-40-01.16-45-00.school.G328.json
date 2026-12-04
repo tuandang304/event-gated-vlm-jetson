@@ -1,0 +1,167 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 36.24590320000425,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few trees in the background.",
+   "confidence": 0.9,
+   "timestamp": 267.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 272.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few trees in the background.",
+   "confidence": 0.9,
+   "timestamp": 279.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few trees in the background.",
+   "confidence": 0.9,
+   "timestamp": 284.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 288.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 257.0,
+   "t_issue": 258.8,
+   "latency_s": 3.2396025600028224,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 264.6,
+   "latency_s": 3.1630786879977677,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.2,
+   "t_issue": 269.4,
+   "latency_s": 3.463090175995603,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.8,
+   "t_issue": 276.8,
+   "latency_s": 3.4281944959948305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.6,
+   "t_issue": 281.8,
+   "latency_s": 3.4770097919972613,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 285.8,
+   "latency_s": 3.4870537920069182,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.2,
+   "t_issue": 289.8,
+   "latency_s": 3.440014303996577,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 556.4624,
+  "peak_ram_mb": 6570,
+  "mean_power_w": 15.898925714285715,
+  "samples": 175
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 27,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.7133104963577352
+  }
+ }
+}

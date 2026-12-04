@@ -1,0 +1,213 @@
+{
+ "video": "2018-03-11.16-10-08.16-15-08.hospital.G301.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 14.538288704003207,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a garage.",
+   "confidence": 0.8,
+   "timestamp": 49.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 81.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage and a driveway.",
+   "confidence": 1.0,
+   "timestamp": 111.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 141.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a garage.",
+   "confidence": 0.9,
+   "timestamp": 171.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage, one of which is moving out of the garage.",
+   "confidence": 0.9,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a building with a garage door.",
+   "confidence": 0.9,
+   "timestamp": 212.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a garage.",
+   "confidence": 0.9,
+   "timestamp": 242.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the garage door.",
+   "confidence": 0.8,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in front of a building with a garage door.",
+   "confidence": 0.9,
+   "timestamp": 280.2
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in front of a garage, and a black car is parked in the driveway.",
+   "confidence": 0.9,
+   "timestamp": 286.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 49.8,
+   "t_issue": 51.4,
+   "latency_s": 2.816200896006194,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 81.4,
+   "t_issue": 81.4,
+   "latency_s": 2.5427463359956164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.4,
+   "t_issue": 111.4,
+   "latency_s": 2.5842858880059794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.4,
+   "t_issue": 141.4,
+   "latency_s": 2.5612477760005277,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.4,
+   "t_issue": 171.4,
+   "latency_s": 2.450602112003253,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 182.8,
+   "latency_s": 2.926187327990192,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.8,
+   "t_issue": 212.8,
+   "latency_s": 2.6889568000042345,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.8,
+   "t_issue": 242.8,
+   "latency_s": 2.4262506239901995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 250.2,
+   "latency_s": 2.7361098880064674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.2,
+   "t_issue": 280.2,
+   "latency_s": 2.660579872012022,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 291.2,
+   "latency_s": 3.047983872005716,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 525,
+   "detect": 317
+  },
+  "stage_s": {
+   "diff": 0.00190719983947929,
+   "ssim": 0.0007352959364652634,
+   "detect": 0.00764646397146862
+  }
+ }
+}

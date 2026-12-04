@@ -1,0 +1,1144 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "periodic:5",
+ "frames": 60,
+ "dropped": 0,
+ "wall_s": 143.04735507201985,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene with a car parked in front of a building, which appears to be a gas station or a similar establishment. The car is parked on the left",
+   "confidence": 0.99,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The cars are parked in a row, and the truck is positioned to a",
+   "confidence": 0.99,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "A car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "red car",
+    "gray car",
+    "white car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 1.0,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 1.0,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars",
+   "confidence": 1.0,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "suv",
+    "truck",
+    "car"
+   ],
+   "action": "walking",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The cars are parked in a row, and the truck is positioned to a",
+   "confidence": 0.99,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene with a car parked in the foreground, a truck in the middle ground, and a pedestrian on the right side. The background features a few,",
+   "confidence": 0.99,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The parking lot is surrounded by a few buildings and a grassy,",
+   "confidence": 0.99,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "red car",
+    "gray car",
+    "white car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "red car",
+    "gray car",
+    "white car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.99,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car",
+   "confidence": 1.0,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 1.0,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "car",
+    "tractor",
+    "truck"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.99,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "orange truck",
+    "black car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "white car",
+    "orange truck"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "black car",
+    "white car"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The parking lot is surrounded by a few buildings and a grassy,",
+   "confidence": 0.99,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The parking lot is surrounded by a few buildings and a grassy,",
+   "confidence": 0.99,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The parking lot is surrounded by a few buildings and a grassy,",
+   "confidence": 0.99,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "gas station"
+   ],
+   "action": "none",
+   "description": "a car is parked in front of a gas station",
+   "confidence": 0.99,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "gray car",
+    "white car",
+    "gray truck"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 1.0,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car",
+   "confidence": 1.0,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 1.0,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "white car",
+    "orange truck"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "white car",
+    "orange truck"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "white car",
+    "orange truck"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 295.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.7139692479977384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 1.731903232022887,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 1.8896568960044533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 3.74920399999246,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 1.9141928640019614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 1.6290656319761183,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 4.671151103975717,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.6501958399894647,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.750803263974376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 1.9220270079968031,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 1.8307955840136856,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 4.114772639994044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 1.6088357120170258,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 1.6312385280034505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.3183810880000237,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.0144760319963098,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 1.9750457600166555,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 1.9796607999887783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 1.6700255680189002,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 1.6820900479797274,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 1.8841682559868786,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 1.8934548159886617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 1.8938457920157816,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 1.9167427200009115,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 1.896801503986353,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.674127168022096,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.6295902080019005,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.5906224320060574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.0691218879946973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.0535415040212683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.0784719999937806,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 1.7812254399759695,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 1.4649912960012443,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 1.644598720013164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 1.7913912319927476,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.0104888640053105,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.0235655680007767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.007262559985975,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.6922090240113903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 1.6843876799975988,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 1.6785921599948779,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 1.8905102720018476,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 1.9079253759991843,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 1.8994736640015617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.578521952003939,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.5840190400194842,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.6192198719945736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 1.79824416001793,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.0745260799885727,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.0795019200013485,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.0619301759870723,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 1.6327140479988884,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 1.470373407995794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 1.6387576640117913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.0215808000066318,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.010214559995802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.029551904008258,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 1.6908538559800945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 1.6838604160002433,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 1.6660096640116535,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 2562.4766,
+  "peak_ram_mb": 5742,
+  "mean_power_w": 18.461646974063402,
+  "samples": 694
+ },
+ "gate": null
+}

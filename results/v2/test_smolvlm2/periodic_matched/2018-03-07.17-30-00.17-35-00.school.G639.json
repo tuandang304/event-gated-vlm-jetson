@@ -1,0 +1,75 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "periodic:100.022",
+ "frames": 3,
+ "dropped": 0,
+ "wall_s": 15.981212191982195,
+ "records": [
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 100.03333333333333
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 200.06666666666666
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.3455994240066502,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.03333333333333,
+   "t_issue": 100.03333333333333,
+   "latency_s": 2.0679525440209545,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.06666666666666,
+   "t_issue": 200.06666666666666,
+   "latency_s": 2.372203039994929,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 216.0686,
+  "peak_ram_mb": 4984,
+  "mean_power_w": 14.21503947368421,
+  "samples": 76
+ },
+ "gate": null
+}

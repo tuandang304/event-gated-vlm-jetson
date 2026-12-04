@@ -1,0 +1,111 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 44.0948331199761,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on the basketball court.",
+   "confidence": 0.8,
+   "timestamp": 34.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 186.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, with a basketball hoop and a basketball court visible.",
+   "confidence": 0.85,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.8,
+   "t_issue": 42.2,
+   "latency_s": 2.2034592959971633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.2,
+   "t_issue": 190.6,
+   "latency_s": 2.2488411520025693,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 2.2457864960015286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 2.476651839999249,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 404.8872,
+  "peak_ram_mb": 5009,
+  "mean_power_w": 9.504394366197182,
+  "samples": 213
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1214,
+   "detect": 705
+  },
+  "stage_s": {
+   "diff": 2.333535072626546,
+   "ssim": 2.8211303678981494,
+   "detect": 16.057568799937144
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.admin.G329.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 15.154520224008593,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 8.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a flight of stairs.",
+   "confidence": 0.9,
+   "timestamp": 133.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 8.8,
+   "t_issue": 18.6,
+   "latency_s": 2.5442569599981653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.8,
+   "t_issue": 142.4,
+   "latency_s": 2.4773458239942556,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 85,
+  "stage_runs": {
+   "diff": 1499
+  },
+  "stage_s": {
+   "diff": 2.272447103721788
+  }
+ }
+}

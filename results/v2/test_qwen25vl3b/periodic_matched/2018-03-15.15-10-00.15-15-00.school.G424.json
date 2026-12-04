@@ -1,0 +1,218 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "periodic:30.023",
+ "frames": 10,
+ "dropped": 0,
+ "wall_s": 44.379619104001904,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars and a person are parked in a lot.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 30.033333333333335
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 60.06666666666667
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A group of people and cars are gathered in a parking lot, with some people walking and others standing.",
+   "confidence": 0.9,
+   "timestamp": 90.1
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a parking lot, with some cars parked around them.",
+   "confidence": 0.9,
+   "timestamp": 120.1
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 150.13333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars and a person are parked in a lot.",
+   "confidence": 0.9,
+   "timestamp": 180.16666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars and a construction vehicle in the background.",
+   "confidence": 0.9,
+   "timestamp": 210.16666666666666
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A group of cars and a person are standing in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a row of parked cars.",
+   "confidence": 0.9,
+   "timestamp": 270.23333333333335
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.3361003520112718,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.033333333333335,
+   "t_issue": 30.033333333333335,
+   "latency_s": 3.361245696010883,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.06666666666667,
+   "t_issue": 60.06666666666667,
+   "latency_s": 3.367147519995342,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.1,
+   "t_issue": 90.1,
+   "latency_s": 3.5946126080089016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.1,
+   "t_issue": 120.1,
+   "latency_s": 3.4853022080060327,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.13333333333333,
+   "t_issue": 150.13333333333333,
+   "latency_s": 3.375586559996009,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.16666666666666,
+   "t_issue": 180.16666666666666,
+   "latency_s": 3.2854078080126783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.16666666666666,
+   "t_issue": 210.16666666666666,
+   "latency_s": 3.3287024320015917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 240.2,
+   "latency_s": 3.320530848010094,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.23333333333335,
+   "t_issue": 270.23333333333335,
+   "latency_s": 3.33119084801001,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 742.0264,
+  "peak_ram_mb": 6607,
+  "mean_power_w": 17.256427906976743,
+  "samples": 215
+ },
+ "gate": null
+}

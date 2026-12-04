@@ -1,0 +1,129 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "periodic:42.857",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 21.58366224000929,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "a person is riding a bike",
+   "confidence": 0.9,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 171.43333333333334
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 214.3
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 257.1666666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.3408648000040557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 1.4083906240120996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 1.2532606720051263,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 1.6062502080167178,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.43333333333334,
+   "t_issue": 171.43333333333334,
+   "latency_s": 1.646887520008022,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.3,
+   "t_issue": 214.3,
+   "latency_s": 1.7637117439880967,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.1666666666667,
+   "t_issue": 257.1666666666667,
+   "latency_s": 1.677958463988034,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 303.0548,
+  "peak_ram_mb": 5008,
+  "mean_power_w": 14.569942307692308,
+  "samples": 104
+ },
+ "gate": null
+}

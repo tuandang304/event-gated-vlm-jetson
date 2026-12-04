@@ -1,0 +1,411 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 125.3512501760124,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a brick wall and a metal railing, with a person walking in the distance.",
+   "confidence": 0.9,
+   "timestamp": 0.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a pathway leading to a grassy area with a few trees and a distant building.",
+   "confidence": 0.9,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a building with a car nearby.",
+   "confidence": 0.8,
+   "timestamp": 24.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal railing, with a grassy area and a paved path in the background.",
+   "confidence": 0.9,
+   "timestamp": 38.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal sign, with a sidewalk and a grassy area in the background.",
+   "confidence": 0.9,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal railing, with a grassy area and a sidewalk in the background.",
+   "confidence": 0.9,
+   "timestamp": 50.4
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a sidewalk and steps leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 54.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a brick wall and a metal railing, with a grassy area and a paved path in the background.",
+   "confidence": 0.9,
+   "timestamp": 69.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a sidewalk and steps leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 70.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "a car is driving on the road",
+   "confidence": 0.8,
+   "timestamp": 79.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "a car is driving on the road",
+   "confidence": 0.8,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 90.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "a car is parked on the side of the road",
+   "confidence": 0.9,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on the road.",
+   "confidence": 0.8,
+   "timestamp": 103.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a sidewalk and steps leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a sidewalk and a small park area in the background.",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a pathway leading to a grassy area with a tree and a building in the distance.",
+   "confidence": 0.9,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a sidewalk leading to a grassy area with a tree and a building in the distance.",
+   "confidence": 0.9,
+   "timestamp": 140.8
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal railing, with a grassy area and a road in the background.",
+   "confidence": 0.9,
+   "timestamp": 205.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal railing, with a grassy area and a paved path in the background.",
+   "confidence": 0.9,
+   "timestamp": 218.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "Two people walking on a sidewalk near a building, with a car parked nearby.",
+   "confidence": 0.8,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 242.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "a car is driving on the road",
+   "confidence": 0.8,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car on a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 270.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.2,
+   "t_issue": 2.0,
+   "latency_s": 3.7959516160044586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 8.6,
+   "latency_s": 3.8890039039979456,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.2,
+   "t_issue": 28.6,
+   "latency_s": 3.829008672008058,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.6,
+   "t_issue": 38.8,
+   "latency_s": 3.96555759999319,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 49.8,
+   "latency_s": 3.863549472007435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.4,
+   "t_issue": 53.4,
+   "latency_s": 3.8316941439989023,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.2,
+   "t_issue": 56.8,
+   "latency_s": 3.499162175998208,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.2,
+   "t_issue": 70.8,
+   "latency_s": 3.970138655990013,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.8,
+   "t_issue": 72.4,
+   "latency_s": 3.5423983040091116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.8,
+   "t_issue": 85.0,
+   "latency_s": 3.5070724160032114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 90.8,
+   "latency_s": 3.487567072006641,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.8,
+   "t_issue": 92.4,
+   "latency_s": 3.4861112640064675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 103.0,
+   "latency_s": 3.6264649920049123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.0,
+   "t_issue": 104.6,
+   "latency_s": 3.5435368640028173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 120.0,
+   "latency_s": 3.55814275200828,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 129.2,
+   "latency_s": 3.5971817599929636,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 140.4,
+   "latency_s": 3.9870090240001446,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.8,
+   "t_issue": 142.6,
+   "latency_s": 3.9385537280031713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.6,
+   "t_issue": 207.2,
+   "latency_s": 3.984481119987322,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.6,
+   "t_issue": 220.2,
+   "latency_s": 3.9022353920008754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 230.8,
+   "latency_s": 4.252381632002653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 241.0,
+   "latency_s": 4.072991424007341,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.2,
+   "t_issue": 247.8,
+   "latency_s": 3.9041375999950105,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 251.6,
+   "latency_s": 3.466551712001092,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.8,
+   "t_issue": 276.0,
+   "latency_s": 3.781726368004456,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1984.6385999999998,
+  "peak_ram_mb": 6642,
+  "mean_power_w": 16.321041118421054,
+  "samples": 608
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 487,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864
+  },
+  "stage_s": {
+   "diff": 5.913243040078669,
+   "ssim": 6.6283775363408495
+  }
+ }
+}

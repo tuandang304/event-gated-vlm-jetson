@@ -1,0 +1,168 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 42.67048540801625,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "man",
+    "window",
+    "door",
+    "stairs",
+    "person"
+   ],
+   "action": "entering",
+   "description": "A man in a black beanie and jacket is entering a building through a door, while another person is standing on the stairs.",
+   "confidence": 0.8,
+   "timestamp": 73.4
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "sign"
+   ],
+   "action": "opening door",
+   "description": "A person is opening a door with a sign on it.",
+   "confidence": 0.8,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "man in black jacket",
+    "man in white jacket",
+    "man in black beanie",
+    "woman in blue jacket",
+    "woman in gray jacket"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.85,
+   "timestamp": 170.6
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "door",
+    "floor",
+    "mat"
+   ],
+   "action": "entering",
+   "description": "People are entering a building through a door.",
+   "confidence": 0.8,
+   "timestamp": 171.2
+  },
+  {
+   "objects": [
+    "person",
+    "jacket",
+    "purse"
+   ],
+   "action": "walking",
+   "description": "A person wearing a black jacket with a fur hood is walking down a hallway.",
+   "confidence": 0.8,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "water bottle",
+    "handbag",
+    "key",
+    "chair",
+    "ladder"
+   ],
+   "action": "walking",
+   "description": "A woman in a blue jacket carrying a water bottle, handbag, and keys, walking past a chair and ladder.",
+   "confidence": 0.8,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 68.4,
+   "latency_s": 2.260796032001963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.4,
+   "t_issue": 77.0,
+   "latency_s": 2.468795231980039,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 157.2,
+   "latency_s": 2.618300703994464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.6,
+   "t_issue": 171.2,
+   "latency_s": 2.7841237759857904,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.2,
+   "t_issue": 175.4,
+   "latency_s": 2.420935167989228,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.6,
+   "t_issue": 229.8,
+   "latency_s": 2.349590271973284,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 266.6,
+   "latency_s": 2.6470644479850307,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 498.97939999999994,
+  "peak_ram_mb": 5047,
+  "mean_power_w": 12.111150485436895,
+  "samples": 206
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 144,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 338,
+   "detect": 337
+  },
+  "stage_s": {
+   "diff": 2.4385585914715193,
+   "ssim": 0.7835436158638913,
+   "detect": 7.938723455707077
+  }
+ }
+}

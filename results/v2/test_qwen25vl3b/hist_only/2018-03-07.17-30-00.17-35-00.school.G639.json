@@ -1,0 +1,181 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 56.61297440000635,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a pathway leading to a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 58.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a sidewalk leading to a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 61.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a sidewalk leading to a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 77.8
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a brick wall and a metal railing, with a grassy area and a paved path in the background.",
+   "confidence": 0.9,
+   "timestamp": 160.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a metal sign on it, with a sidewalk and a grassy area in the background.",
+   "confidence": 0.9,
+   "timestamp": 163.8
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a brick wall and a pathway leading to a grassy area with a small building in the distance.",
+   "confidence": 0.9,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down the stairs.",
+   "confidence": 0.9,
+   "timestamp": 221.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people walking on a sidewalk near a building",
+   "confidence": 0.9,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 234.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 58.2,
+   "t_issue": 60.0,
+   "latency_s": 3.6505113279999932,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.2,
+   "t_issue": 62.8,
+   "latency_s": 3.5913091840047855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.8,
+   "t_issue": 79.4,
+   "latency_s": 3.5508278400084237,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.6,
+   "t_issue": 162.2,
+   "latency_s": 4.058399615998496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.8,
+   "t_issue": 165.6,
+   "latency_s": 3.9605869439983508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 167.2,
+   "latency_s": 3.874614432003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.8,
+   "t_issue": 223.4,
+   "latency_s": 3.5130874879978364,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 228.8,
+   "latency_s": 4.246492352001951,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 230.6,
+   "latency_s": 3.737079808008275,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 235.6,
+   "latency_s": 3.753173535995302,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 856.432,
+  "peak_ram_mb": 6608,
+  "mean_power_w": 15.628321167883213,
+  "samples": 274
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 19,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 2.0234643200674327
+  }
+ }
+}

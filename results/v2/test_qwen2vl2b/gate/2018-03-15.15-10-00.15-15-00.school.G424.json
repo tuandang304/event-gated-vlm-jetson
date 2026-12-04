@@ -1,0 +1,231 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 51.79177884798264,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "parking lot"
+   ],
+   "action": "parking",
+   "description": "A parking lot with several cars and a truck parked in it.",
+   "confidence": 0.8,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various vehicles including cars, trucks, and a bus. There is also a person walking on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "People are walking around the parking lot.",
+   "confidence": 0.5,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person",
+    "bus",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "A parking lot with various vehicles including cars, trucks, and a bus. There are also people and a motorcycle visible.",
+   "confidence": 0.8,
+   "timestamp": 79.6
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bus",
+    "parking lot"
+   ],
+   "action": "parking",
+   "description": "A parking lot with various vehicles including cars, trucks, and buses.",
+   "confidence": 0.8,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person",
+    "bus",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "A parking lot with various vehicles including cars, trucks, and a bus.",
+   "confidence": 0.8,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bus",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various vehicles, including cars, trucks, and a bus. There are also people visible, some of whom are walking and others are a",
+   "confidence": 0.8,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bus",
+    "parking lot"
+   ],
+   "action": "parking",
+   "description": "The image shows a parking lot with various vehicles parked in different spots. There are cars, trucks, and a bus visible in the scene. The parking lot appears a",
+   "confidence": 0.85,
+   "timestamp": 175.6
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "suv",
+    "parking lot"
+   ],
+   "action": "parking",
+   "description": "The image shows a parking lot with various cars parked in different spots. There are people walking around, and a truck is parked in the background.",
+   "confidence": 0.8,
+   "timestamp": 258.2
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various vehicles parked, including cars, trucks, and a bus. There is also a person walking in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 277.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 8.2,
+   "latency_s": 2.344298207986867,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 12.6,
+   "latency_s": 2.5148174080241006,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 18.6,
+   "latency_s": 2.0450606720114592,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.6,
+   "t_issue": 81.2,
+   "latency_s": 2.5010022720089182,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 88.2,
+   "latency_s": 2.258940191997681,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 2.2861120959860273,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 170.6,
+   "latency_s": 2.9752126400126144,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.6,
+   "t_issue": 178.0,
+   "latency_s": 2.9487198079878,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.2,
+   "t_issue": 263.6,
+   "latency_s": 2.7152330559911206,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.6,
+   "t_issue": 280.0,
+   "latency_s": 2.683309696003562,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 621.9516,
+  "peak_ram_mb": 5038,
+  "mean_power_w": 12.439032,
+  "samples": 250
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 85,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 421,
+   "detect": 359
+  },
+  "stage_s": {
+   "diff": 2.0118282562470995,
+   "ssim": 0.9696616962901317,
+   "detect": 9.223834688105853
+  }
+ }
+}

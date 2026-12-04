@@ -1,0 +1,67 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 19.057723168021766,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions, including a red car parked near the left edge of the image.",
+   "confidence": 0.85,
+   "timestamp": 145.8
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions, including a red car parked near the grassy area.",
+   "confidence": 0.85,
+   "timestamp": 196.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 145.8,
+   "t_issue": 147.6,
+   "latency_s": 2.753756511985557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.6,
+   "t_issue": 198.2,
+   "latency_s": 2.6668122240225784,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 216.992,
+  "peak_ram_mb": 5067,
+  "mean_power_w": 11.79304347826087,
+  "samples": 92
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 4,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.181169791787397
+  }
+ }
+}

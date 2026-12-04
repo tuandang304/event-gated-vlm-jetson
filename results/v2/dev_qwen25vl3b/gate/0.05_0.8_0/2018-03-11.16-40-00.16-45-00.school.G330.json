@@ -1,0 +1,29 @@
+{
+ "video": "2018-03-11.16-40-00.16-45-00.school.G330.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 0.0051016959914704785,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 0,
+   "detect": 0
+  },
+  "stage_s": {
+   "diff": 0.0009791680495254695,
+   "ssim": 0.0,
+   "detect": 0.0
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 41.683718432002934,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a door, looking out.",
+   "confidence": 0.8,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 61.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a hallway, with one person pointing at a door.",
+   "confidence": 0.9,
+   "timestamp": 71.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the door in a hallway.",
+   "confidence": 0.9,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking into a building through a door, while two other people are standing outside, one of whom is holding a camera.",
+   "confidence": 0.9,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are entering a building through a door.",
+   "confidence": 0.9,
+   "timestamp": 173.2
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading down.",
+   "confidence": 0.9,
+   "timestamp": 222.4
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with a window and a staircase.",
+   "confidence": 1.0,
+   "timestamp": 224.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a hallway with a door in the background.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 54.0,
+   "t_issue": 61.4,
+   "latency_s": 2.6628412480058614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.4,
+   "t_issue": 71.4,
+   "latency_s": 3.279172192007536,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.4,
+   "t_issue": 79.6,
+   "latency_s": 3.392843167996034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 163.0,
+   "latency_s": 2.574132672001724,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 173.2,
+   "latency_s": 3.419487104009022,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.2,
+   "t_issue": 181.6,
+   "latency_s": 2.6317054079991067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.4,
+   "t_issue": 224.0,
+   "latency_s": 2.6103729919996113,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.2,
+   "t_issue": 230.6,
+   "latency_s": 2.289839935998316,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 270.2,
+   "latency_s": 2.657110207990627,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 621.7926000000001,
+  "peak_ram_mb": 6583,
+  "mean_power_w": 15.467477611940298,
+  "samples": 201
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 338,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.452443968024454
+  }
+ }
+}

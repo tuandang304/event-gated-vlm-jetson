@@ -1,0 +1,101 @@
+{
+ "video": "2018-03-11.16-10-08.16-15-08.hospital.G301.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 8.91624025600322,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage.",
+   "confidence": 0.9,
+   "timestamp": 119.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a driveway and garage area.",
+   "confidence": 1.0,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the garage door.",
+   "confidence": 0.8,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in front of a garage, and a black SUV is parked in the driveway.",
+   "confidence": 0.9,
+   "timestamp": 285.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 119.8,
+   "t_issue": 121.4,
+   "latency_s": 2.563457632000791,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 182.8,
+   "latency_s": 2.7339451199950418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 250.2,
+   "latency_s": 2.7361098880064674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.2,
+   "t_issue": 291.2,
+   "latency_s": 3.0439250560011715,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 150,
+   "detect": 140
+  },
+  "stage_s": {
+   "diff": 0.001615839675650932,
+   "ssim": 0.00024121599562931806,
+   "detect": 0.003951775986934081
+  }
+ }
+}

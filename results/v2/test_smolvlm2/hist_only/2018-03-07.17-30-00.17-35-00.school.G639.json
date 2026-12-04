@@ -1,0 +1,225 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 42.52450531197246,
+ "records": [
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 58.2
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 61.2
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "truck",
+    "bus"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a person walking on a sidewalk, with a car and a bicycle also visible in the background.",
+   "confidence": 0.9,
+   "timestamp": 77.8
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 160.6
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 163.8
+  },
+  {
+   "objects": [
+    "brick building",
+    "steps",
+    "trees",
+    "grass",
+    "road"
+   ],
+   "action": "none",
+   "description": "looking out from a brick building",
+   "confidence": 0.9,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 221.8
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a person walking on the sidewalk"
+   ],
+   "action": "walking",
+   "description": "two people walking on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 234.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 58.2,
+   "t_issue": 60.0,
+   "latency_s": 2.402830144012114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.2,
+   "t_issue": 62.8,
+   "latency_s": 2.327639936003834,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.8,
+   "t_issue": 79.4,
+   "latency_s": 2.698486175999278,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.6,
+   "t_issue": 162.2,
+   "latency_s": 2.400513280008454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.8,
+   "t_issue": 165.6,
+   "latency_s": 2.3571913280175067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 167.2,
+   "latency_s": 2.3432077759935055,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.8,
+   "t_issue": 223.4,
+   "latency_s": 2.077351552026812,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 228.8,
+   "latency_s": 2.3805856959952507,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 230.6,
+   "latency_s": 2.3921291519945953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 235.6,
+   "latency_s": 2.658199359982973,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 598.0426000000001,
+  "peak_ram_mb": 4986,
+  "mean_power_w": 14.58640487804878,
+  "samples": 205
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 19,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 2.0340090875688475
+  }
+ }
+}

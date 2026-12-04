@@ -1,0 +1,95 @@
+{
+ "video": "2018-03-11.16-10-08.16-15-08.hospital.G301.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 35.42274316800467,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a driveway.",
+   "confidence": 1.0,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black SUV is parked on a paved surface.",
+   "confidence": 1.0,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black car is parked on the side of the road.",
+   "confidence": 1.0,
+   "timestamp": 286.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 93.0,
+   "t_issue": 94.6,
+   "latency_s": 2.270754527999088,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 182.8,
+   "latency_s": 2.486809344001813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 250.2,
+   "latency_s": 2.553997631999664,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 291.2,
+   "latency_s": 2.4412061760085635,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 525,
+   "detect": 312
+  },
+  "stage_s": {
+   "diff": 2.3749214401468635,
+   "ssim": 1.2248791677411646,
+   "detect": 7.8670428480545525
+  }
+ }
+}

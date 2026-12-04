@@ -1,0 +1,162 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 53.362745215999894,
+ "records": [
+  {
+   "objects": [
+    "black car",
+    "gray car",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A black car is parked in front of a building, with a person walking in the background.",
+   "confidence": 0.85,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "maroon SUV",
+    "sidewalk",
+    "street",
+    "car",
+    "road"
+   ],
+   "action": "none",
+   "description": "A maroon SUV is parked on the side of a street with a sidewalk and a road.",
+   "confidence": 0.85,
+   "timestamp": 196.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "moving",
+   "description": "Two cars are driving on a road with a person standing in the middle.",
+   "confidence": 0.8,
+   "timestamp": 209.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking towards a car.",
+   "confidence": 0.8,
+   "timestamp": 240.8
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking towards a car.",
+   "confidence": 0.8,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "man",
+    "car",
+    "person",
+    "vehicle",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A man is walking towards a car.",
+   "confidence": 0.8,
+   "timestamp": 250.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "moving",
+   "description": "Two cars are moving on a road near a building.",
+   "confidence": 0.8,
+   "timestamp": 261.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 2.0,
+   "latency_s": 2.10805667200475,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.4,
+   "t_issue": 198.8,
+   "latency_s": 2.3390448639984243,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.6,
+   "t_issue": 211.2,
+   "latency_s": 1.6075588480161969,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.8,
+   "t_issue": 242.4,
+   "latency_s": 2.0103223999904003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 244.6,
+   "latency_s": 1.4662348159763496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.6,
+   "t_issue": 252.2,
+   "latency_s": 1.8239394560223445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.6,
+   "t_issue": 263.2,
+   "latency_s": 1.5536214080057107,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 509.6624,
+  "peak_ram_mb": 5049,
+  "mean_power_w": 9.877178294573643,
+  "samples": 258
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 11,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 1290,
+   "detect": 889
+  },
+  "stage_s": {
+   "diff": 2.1358979516953696,
+   "ssim": 2.9416444794333074,
+   "detect": 21.99503315211041
+  }
+ }
+}

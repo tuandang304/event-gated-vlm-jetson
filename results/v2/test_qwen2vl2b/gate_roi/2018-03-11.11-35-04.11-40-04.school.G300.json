@@ -1,0 +1,101 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 37.54241760002333,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "parking",
+   "description": "A silver car is parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 113.2
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "door",
+    "window",
+    "wheel"
+   ],
+   "action": "none",
+   "description": "A silver car with its door open is parked on the side of the road.",
+   "confidence": 0.85,
+   "timestamp": 129.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person in a red jacket is standing next to a silver car.",
+   "confidence": 0.8,
+   "timestamp": 135.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black car is parked on the street.",
+   "confidence": 0.85,
+   "timestamp": 186.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 113.2,
+   "t_issue": 121.4,
+   "latency_s": 1.8553325440152548,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.6,
+   "t_issue": 131.2,
+   "latency_s": 2.3384846080152784,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.4,
+   "t_issue": 137.0,
+   "latency_s": 2.035646687989356,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 189.0,
+   "latency_s": 1.7631614720157813,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 351.047,
+  "peak_ram_mb": 5064,
+  "mean_power_w": 9.69743093922652,
+  "samples": 181
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 795,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 2.222154719871469,
+   "ssim": 1.8178672960784752,
+   "detect": 11.687069151812466
+  }
+ }
+}

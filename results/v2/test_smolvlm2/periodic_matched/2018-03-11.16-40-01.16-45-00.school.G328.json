@@ -1,0 +1,38 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "periodic:300.033",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 9.459177152020857,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.892698976007523,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 112.06120000000001,
+  "peak_ram_mb": 4995,
+  "mean_power_w": 12.451244444444445,
+  "samples": 45
+ },
+ "gate": null
+}

@@ -1,0 +1,67 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 17.37379683202016,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 145.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 1.0,
+   "timestamp": 196.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 145.8,
+   "t_issue": 147.6,
+   "latency_s": 1.9337784320232458,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.6,
+   "t_issue": 198.2,
+   "latency_s": 1.8565934080106672,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 194.55579999999998,
+  "peak_ram_mb": 4996,
+  "mean_power_w": 11.72022891566265,
+  "samples": 83
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 4,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.2416480320389383
+  }
+ }
+}

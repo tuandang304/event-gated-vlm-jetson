@@ -1,0 +1,69 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 20.80798979199608,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a covered entrance and a bench outside.",
+   "confidence": 0.9,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a small outdoor seating area.",
+   "confidence": 0.9,
+   "timestamp": 24.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.0,
+   "t_issue": 4.6,
+   "latency_s": 2.326766495985794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 17.6,
+   "latency_s": 2.1267624640022404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.4,
+   "t_issue": 26.0,
+   "latency_s": 2.1698369920050027,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 261.288,
+  "peak_ram_mb": 6571,
+  "mean_power_w": 13.0644,
+  "samples": 100
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 11,
+  "stage_runs": {
+   "hist": 1499
+  },
+  "stage_s": {
+   "hist": 0.6853731198934838
+  }
+ }
+}

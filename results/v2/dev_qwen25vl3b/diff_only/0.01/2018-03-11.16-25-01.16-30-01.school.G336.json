@@ -1,0 +1,63 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 0.4293067520047771,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a white car in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 214.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 10.0,
+   "t_issue": 11.6,
+   "latency_s": 3.300105023998185,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 218.0,
+   "latency_s": 2.541330559994094,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 8,
+  "stage_runs": {
+   "diff": 1499
+  },
+  "stage_s": {
+   "diff": 0.0019578879582695663
+  }
+ }
+}

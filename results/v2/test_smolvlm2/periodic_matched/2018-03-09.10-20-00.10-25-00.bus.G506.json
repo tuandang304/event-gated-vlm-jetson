@@ -1,0 +1,32 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "periodic:300.000",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 11.44387203201768,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.3995033919927664,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 126.56819999999999,
+  "peak_ram_mb": 4982,
+  "mean_power_w": 11.719277777777778,
+  "samples": 54
+ },
+ "gate": null
+}

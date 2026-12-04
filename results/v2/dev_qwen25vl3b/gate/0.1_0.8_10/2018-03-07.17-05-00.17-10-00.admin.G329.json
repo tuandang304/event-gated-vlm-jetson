@@ -1,0 +1,29 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.admin.G329.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 0.005424767994554713,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 0,
+   "detect": 29
+  },
+  "stage_s": {
+   "diff": 0.0009912957029882818,
+   "ssim": 0.0,
+   "detect": 2.8767972253262997e-05
+  }
+ }
+}

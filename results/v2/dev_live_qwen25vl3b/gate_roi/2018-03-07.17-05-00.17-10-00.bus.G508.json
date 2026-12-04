@@ -1,0 +1,384 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.bus.G508.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 104.80063865600096,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person wearing a brown coat, blue jeans, and a hat is standing in a public area.",
+   "confidence": 0.9,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "An older man with a beard and gray hair is standing in a public area, wearing a gray jacket and blue jeans. He is holding a white object in his right hand and a",
+   "confidence": 0.9,
+   "timestamp": 6.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a public area, one of them is covering their face with their hand.",
+   "confidence": 0.9,
+   "timestamp": 12.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person wearing a brown hat, brown coat, blue jeans, and brown shoes is walking on a white floor.",
+   "confidence": 0.9,
+   "timestamp": 16.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "A person is sitting on a chair, holding a blue object.",
+   "confidence": 0.9,
+   "timestamp": 21.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Three people standing close to each other, one of them is holding a piece of paper.",
+   "confidence": 0.9,
+   "timestamp": 42.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person in a brown coat and hat is walking on a light-colored floor, holding a phone in their right hand.",
+   "confidence": 0.9,
+   "timestamp": 95.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench, wearing a green jacket and a hood.",
+   "confidence": 0.9,
+   "timestamp": 113.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a public area, wearing a green jacket and a hood.",
+   "confidence": 0.9,
+   "timestamp": 140.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a public space, holding a black bag.",
+   "confidence": 0.9,
+   "timestamp": 203.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a wall with a large, colorful drawing of a face.",
+   "confidence": 0.9,
+   "timestamp": 216.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing with a briefcase in their right hand, bending slightly forward.",
+   "confidence": 0.9,
+   "timestamp": 219.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a trash can, holding a phone and adjusting their hair.",
+   "confidence": 0.9,
+   "timestamp": 222.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a sidewalk, looking at their phone.",
+   "confidence": 0.9,
+   "timestamp": 224.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a mural, talking on a phone.",
+   "confidence": 0.9,
+   "timestamp": 226.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A woman is standing in a public space, holding a drink and talking on her phone. Another person is standing nearby, and a child is sitting on the ground in the\u9060",
+   "confidence": 0.9,
+   "timestamp": 232.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person standing next to a bench, holding a phone",
+   "confidence": 0.9,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two individuals are standing close to each other, one of them is holding a phone to their ear.",
+   "confidence": 0.9,
+   "timestamp": 244.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing and looking at their phone.",
+   "confidence": 0.9,
+   "timestamp": 249.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public area, some are looking at their phones, and one person is sitting on a bench.",
+   "confidence": 0.9,
+   "timestamp": 256.2
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a public area, one of them is holding a bag and a newspaper.",
+   "confidence": 0.9,
+   "timestamp": 262.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 6.2,
+   "latency_s": 2.7182078400073806,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.6,
+   "t_issue": 9.4,
+   "latency_s": 4.014803104000748,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.8,
+   "t_issue": 14.4,
+   "latency_s": 3.044000384004903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.4,
+   "t_issue": 20.0,
+   "latency_s": 2.8861144320107996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.2,
+   "t_issue": 22.8,
+   "latency_s": 2.4952251840004465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.4,
+   "t_issue": 44.0,
+   "latency_s": 3.221779551997315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.8,
+   "t_issue": 97.8,
+   "latency_s": 3.130936000001384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.4,
+   "t_issue": 115.0,
+   "latency_s": 2.6944947199954186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.4,
+   "t_issue": 142.0,
+   "latency_s": 2.8611325759993633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.0,
+   "t_issue": 205.6,
+   "latency_s": 2.6892443519900553,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.2,
+   "t_issue": 219.2,
+   "latency_s": 2.672556320001604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 219.2,
+   "t_issue": 220.8,
+   "latency_s": 2.556866496001021,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.6,
+   "t_issue": 224.2,
+   "latency_s": 2.558315008005593,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.4,
+   "t_issue": 226.0,
+   "latency_s": 2.3554525439976715,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.8,
+   "t_issue": 228.4,
+   "latency_s": 2.479353600007016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 236.0,
+   "latency_s": 4.376819840006647,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 237.6,
+   "latency_s": 2.7566447040007915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.2,
+   "t_issue": 246.2,
+   "latency_s": 2.92308633599896,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.8,
+   "t_issue": 251.4,
+   "latency_s": 2.298179135992541,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.2,
+   "t_issue": 262.4,
+   "latency_s": 4.406816351998714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.4,
+   "t_issue": 265.0,
+   "latency_s": 2.791542495993781,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 77,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1067,
+   "detect": 1017
+  },
+  "stage_s": {
+   "diff": 2.4867996157117886,
+   "ssim": 2.430882688044221,
+   "detect": 24.256449695982155
+  }
+ }
+}

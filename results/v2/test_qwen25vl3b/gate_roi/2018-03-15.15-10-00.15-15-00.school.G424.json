@@ -1,0 +1,200 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 54.71241052800906,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a blue SUV on a road.",
+   "confidence": 0.9,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a sidewalk, carrying a bag.",
+   "confidence": 0.9,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a sidewalk.",
+   "confidence": 0.9,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked side by side on a road, with one car's rear end facing the camera.",
+   "confidence": 0.9,
+   "timestamp": 79.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road, and a person is sitting inside it. Another car is driving on the road, and a person is walking on the sidewalk. A crane",
+   "confidence": 0.9,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a silver car in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A maroon car is parked in a parking lot, and a person is visible inside the car.",
+   "confidence": 0.9,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A red sedan is driving on a paved road, passing a grassy area and a curb.",
+   "confidence": 0.9,
+   "timestamp": 175.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A maroon SUV is parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 258.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a paved surface.",
+   "confidence": 0.9,
+   "timestamp": 277.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 8.2,
+   "latency_s": 3.3493836800043937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 12.6,
+   "latency_s": 2.2934932799980743,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 18.6,
+   "latency_s": 2.010746815998573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.6,
+   "t_issue": 81.2,
+   "latency_s": 2.859242111997446,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 88.2,
+   "latency_s": 4.457960671992623,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 2.6883060480031418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 170.6,
+   "latency_s": 2.8522352639993187,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.6,
+   "t_issue": 178.0,
+   "latency_s": 2.7535791359987343,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.2,
+   "t_issue": 263.6,
+   "latency_s": 2.4733021120046033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.6,
+   "t_issue": 280.0,
+   "latency_s": 2.244969248000416,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 728.3304,
+  "peak_ram_mb": 6570,
+  "mean_power_w": 13.742083018867925,
+  "samples": 265
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 85,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 421,
+   "detect": 359
+  },
+  "stage_s": {
+   "diff": 2.0634551041584928,
+   "ssim": 0.9776975680433679,
+   "detect": 9.097046527982457
+  }
+ }
+}

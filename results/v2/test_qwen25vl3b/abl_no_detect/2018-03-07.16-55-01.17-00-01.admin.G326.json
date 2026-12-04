@@ -1,0 +1,183 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 42.761887232001754,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a hallway, with one person holding a black bag.",
+   "confidence": 0.9,
+   "timestamp": 67.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway with a blue bag in their hand.",
+   "confidence": 0.9,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a doorway in a building.",
+   "confidence": 0.9,
+   "timestamp": 161.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a doorway, some are holding items and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 169.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a doorway.",
+   "confidence": 0.8,
+   "timestamp": 177.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading down.",
+   "confidence": 0.9,
+   "timestamp": 222.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway towards a door.",
+   "confidence": 0.9,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a room with tiled walls and a door with a window.",
+   "confidence": 0.9,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 61.4,
+   "latency_s": 3.347354687997722,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.0,
+   "t_issue": 71.4,
+   "latency_s": 3.391755712000304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 79.6,
+   "latency_s": 2.669280511996476,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.4,
+   "t_issue": 163.0,
+   "latency_s": 2.5862521919916617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.8,
+   "t_issue": 173.2,
+   "latency_s": 3.5413277440093225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.0,
+   "t_issue": 181.6,
+   "latency_s": 2.4014922240021406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.4,
+   "t_issue": 224.0,
+   "latency_s": 2.6154924479924375,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.6,
+   "t_issue": 230.6,
+   "latency_s": 2.5249903360090684,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 270.2,
+   "latency_s": 2.928870175994234,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 639.6104,
+  "peak_ram_mb": 6580,
+  "mean_power_w": 15.44952657004831,
+  "samples": 207
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 337,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 338
+  },
+  "stage_s": {
+   "diff": 2.4637150077323895,
+   "ssim": 0.793817727942951
+  }
+ }
+}

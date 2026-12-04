@@ -1,0 +1,235 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 47.183256000003894,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 20.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 33.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 41.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 87.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 126.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 150.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 162.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 177.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 235.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 280.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 3.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.2,
+   "t_issue": 21.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 23.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 33.4,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.8,
+   "t_issue": 36.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 41.6,
+   "t_issue": 43.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.8,
+   "t_issue": 92.4,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.6,
+   "t_issue": 131.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.2,
+   "t_issue": 153.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.8,
+   "t_issue": 170.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.2,
+   "t_issue": 178.8,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.4,
+   "t_issue": 240.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.4,
+   "t_issue": 282.0,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 347.896,
+  "peak_ram_mb": 2449,
+  "mean_power_w": 7.629298245614035,
+  "samples": 228
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 80,
+  "stage_runs": {
+   "detect": 1500
+  },
+  "stage_s": {
+   "detect": 34.059565312069026
+  }
+ }
+}

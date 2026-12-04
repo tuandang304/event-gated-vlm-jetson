@@ -1,0 +1,98 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "periodic:75.058",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 21.03036617601174,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and tables in a gymnasium.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "people",
+    "chairs",
+    "tables",
+    "staircase",
+    "basketball hoop"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs and tables in a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 75.06666666666666
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are gathered in a gymnasium, with a basketball court in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 150.13333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "basketball hoop",
+    "basketball court"
+   ],
+   "action": "none",
+   "description": "People are sitting on chairs in a gymnasium, with a basketball hoop and a basketball court visible.",
+   "confidence": 0.85,
+   "timestamp": 225.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.4273551359947305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.06666666666666,
+   "t_issue": 75.06666666666666,
+   "latency_s": 2.3316259199928027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.13333333333333,
+   "t_issue": 150.13333333333333,
+   "latency_s": 2.4834392640041187,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.2,
+   "t_issue": 225.2,
+   "latency_s": 2.6462316480174195,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 264.89360000000005,
+  "peak_ram_mb": 5071,
+  "mean_power_w": 13.113544554455446,
+  "samples": 101
+ },
+ "gate": null
+}

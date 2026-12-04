@@ -1,0 +1,329 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 69.45391820798977,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars.",
+   "confidence": 0.8,
+   "timestamp": 4.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person is standing near a group of parked cars in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 17.4
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a group of parked cars.",
+   "confidence": 0.8,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a parking lot with cars and trucks around them.",
+   "confidence": 0.9,
+   "timestamp": 37.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a few moving vehicles, including a truck and a car with a crane attached to it.",
+   "confidence": 0.9,
+   "timestamp": 70.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 1.0,
+   "timestamp": 84.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 98.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 151.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 175.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a parking lot, with several cars parked around them.",
+   "confidence": 0.9,
+   "timestamp": 184.4
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a parking lot with several cars and trucks around them.",
+   "confidence": 0.9,
+   "timestamp": 220.4
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing near a construction vehicle in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 256.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a row of parked cars.",
+   "confidence": 0.9,
+   "timestamp": 277.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a parking lot with several cars and trucks around them.",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 4.8,
+   "t_issue": 12.8,
+   "latency_s": 3.293088960010209,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.4,
+   "t_issue": 23.0,
+   "latency_s": 3.359916768007679,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 31.2,
+   "latency_s": 3.2102678719966207,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 37.2,
+   "t_issue": 38.8,
+   "latency_s": 3.4528563839994604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.4,
+   "t_issue": 72.4,
+   "latency_s": 3.8138049920089543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.4,
+   "t_issue": 88.0,
+   "latency_s": 3.1198287360020913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.2,
+   "latency_s": 3.3857411200006027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.2,
+   "t_issue": 100.2,
+   "latency_s": 3.3701193919987418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 151.4,
+   "t_issue": 157.0,
+   "latency_s": 3.4040520960115828,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.6,
+   "t_issue": 178.6,
+   "latency_s": 3.39806988798955,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.4,
+   "t_issue": 186.2,
+   "latency_s": 3.4716335679986514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.4,
+   "t_issue": 222.0,
+   "latency_s": 3.485875455997302,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.8,
+   "t_issue": 264.2,
+   "latency_s": 3.3989486720092827,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.8,
+   "t_issue": 281.0,
+   "latency_s": 3.3381682879989967,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.2,
+   "latency_s": 3.494569760005106,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1107.2024,
+  "peak_ram_mb": 6621,
+  "mean_power_w": 16.47622619047619,
+  "samples": 336
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 359,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 421
+  },
+  "stage_s": {
+   "diff": 2.174248480150709,
+   "ssim": 1.0801823041401803
+  }
+ }
+}

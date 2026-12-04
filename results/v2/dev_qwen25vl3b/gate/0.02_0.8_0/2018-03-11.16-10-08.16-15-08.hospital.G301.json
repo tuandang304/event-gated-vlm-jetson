@@ -1,0 +1,106 @@
+{
+ "video": "2018-03-11.16-10-08.16-15-08.hospital.G301.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 7.465704191999976,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars parked in a garage and outside, with no visible movement.",
+   "confidence": 0.9,
+   "timestamp": 124.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a driveway and garage area.",
+   "confidence": 1.0,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars are parked in a garage and on the street, with no visible movement.",
+   "confidence": 0.9,
+   "timestamp": 246.8
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in front of a garage, and a black SUV is parked in the driveway.",
+   "confidence": 0.9,
+   "timestamp": 285.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 124.4,
+   "t_issue": 126.0,
+   "latency_s": 3.397328416001983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 182.6,
+   "latency_s": 2.7339451199950418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.8,
+   "t_issue": 250.0,
+   "latency_s": 3.514555935995304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.2,
+   "t_issue": 291.2,
+   "latency_s": 3.0439250560011715,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 46,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 85,
+   "detect": 85
+  },
+  "stage_s": {
+   "diff": 0.0014295682194642723,
+   "ssim": 0.00011904000712092966,
+   "detect": 0.0022673920320812613
+  }
+ }
+}

@@ -1,0 +1,1212 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "periodic:5",
+ "frames": 60,
+ "dropped": 0,
+ "wall_s": 184.2874058559828,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a street with cars, a parking meter, a sidewalk, and buildings in the background.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and trees.",
+   "confidence": 0.85,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the sidewalk, a parking meter on the left side, and patches of grass in a",
+   "confidence": 0.85,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various objects such as cars, people, a parking meter, and grass. The scene appears to be a public area with a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a parking meter, a building, trees, and a sidewalk. There are no moving objects or people visible.",
+   "confidence": 0.85,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the sidewalk, a parking meter on the left side, and patches of grass in a",
+   "confidence": 0.85,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with grass and trees, and a road with a car driving on it.",
+   "confidence": 0.85,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, grass, and trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, grassy areas, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with grass and trees on both sides, a parking meter, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "grass",
+    "trees",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a road with grass and trees on both sides, a parking lot in the background, and a sidewalk with a car parked on it.",
+   "confidence": 0.85,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a park with a winding path, grassy areas, trees, and a parking meter.",
+   "confidence": 0.85,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a car parked on the side, a parking meter, grassy areas, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a sidewalk and grass areas, with a car parked on the side of the road.",
+   "confidence": 0.85,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and some trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, surrounded by trees and sidewalks.",
+   "confidence": 0.85,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and some trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a surveillance camera view of a parking lot with a car parked on the right side, a person walking on the sidewalk, a building in the background,",
+   "confidence": 0.85,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, grass, and trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with grass and trees on the sides, with a person walking on the sidewalk and a car parked on the side.",
+   "confidence": 0.85,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "bicycle",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "walking",
+   "description": "The image shows a person walking on a sidewalk in a park-like area with grass, trees, and a few parked cars in the background.",
+   "confidence": 0.8,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a sidewalk, grass, trees, and a car parked on the side.",
+   "confidence": 0.85,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "pole"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and a pole.",
+   "confidence": 0.85,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "bicycle",
+    "car",
+    "person",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a bicycle, a car, a person, and a parking meter. The road is surrounded by grass and a building in the background.",
+   "confidence": 0.8,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and a car is parked on the road.",
+   "confidence": 0.8,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "walking",
+   "description": "The image shows a road with a person walking on it, a car parked on the side, a building in the background, and a parking lot with cars.",
+   "confidence": 0.8,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a parking lot on the left and grass on the right. There are cars parked in the parking lot and people walking on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the sidewalk, a parking meter on the left side, and patches of grass in a",
+   "confidence": 0.85,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "curved road"
+   ],
+   "action": "none",
+   "description": "The image shows a curved road with a parking meter on the side, a person walking on the sidewalk, and a car parked on the side of the road.",
+   "confidence": 0.85,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a surveillance camera view of a parking lot with a car parked on the right side, a person walking on the sidewalk, and patches of grass and a p-",
+   "confidence": 0.85,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the sidewalk, a parking meter on the left side, and patches of grass in a",
+   "confidence": 0.85,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the sidewalk, a parking meter on the left side, and patches of grass in a",
+   "confidence": 0.85,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a sidewalk and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a person walking on the left side, and a parking meter in the middle.",
+   "confidence": 0.85,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the left side and a person walking on the sidewalk. There is also grass on the right side of the image.",
+   "confidence": 0.8,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, grass, and trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a car parked on the side, a person walking on the sidewalk, a parking meter, grass, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car driving on a curved road, surrounded by grass and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, surrounded by trees and a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and some trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a few cars parked, a sidewalk, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking meter",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a person walking on the sidewalk, a parking meter on the grass, and a section of grass in the lot.",
+   "confidence": 0.85,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a curved road.",
+   "confidence": 0.85,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the sides, a sidewalk, trees, and a sign in the middle of the lot.",
+   "confidence": 0.85,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a street with cars parked on the side, grassy areas, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with grass and trees on both sides, with a parked car on the right side.",
+   "confidence": 0.85,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with grass and trees on both sides, with a parked car on the right side.",
+   "confidence": 0.85,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked near a building, trees on the right side, and a sidewalk with a parking meter in the middle.",
+   "confidence": 0.85,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "building",
+    "trees",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a parking meter, a building, trees, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "trees",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a parking meter, trees, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk with trees and grass, and a road with a sign.",
+   "confidence": 0.85,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and some trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a sidewalk, grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the side, a parking meter on the sidewalk, trees and grass in the background, and a curved road with a few p\u6162",
+   "confidence": 0.85,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "trees",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a parking meter, trees, buildings, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 295.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.9350022719881963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.8982896959932987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.9177386879746336,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 3.6402347840194125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 3.1960334079922177,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 3.147073920001276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 3.4948024319892284,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 3.296742656006245,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.1510497919807676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 3.0201399360084906,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 3.031435295997653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 3.073157631995855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.962858752027387,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 3.213212319999002,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.831302784004947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 3.516543072008062,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.37917657601065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 3.288850975979585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 3.197091839974746,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 3.5088519680139143,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 3.410391392011661,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 3.255290272005368,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 3.579905983991921,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.797314688010374,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.477602464001393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.4717809279973153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 1.8624268479761668,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.674827744020149,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.724895200022729,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.959498751995852,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.747724704007851,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.8822843200177886,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.8867458879831247,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.964614911994431,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.3129198719980195,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.3427971200144384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.726685887988424,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.659701408003457,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.6461799039971083,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.4618486080144066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.420116383989807,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.5606671999848913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.5034607679990586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.469145600014599,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.5132353600056376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.8998854719975498,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.497200255980715,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.596948895981768,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.5005829440196976,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.467071519989986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.468694751994917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.6683027840044815,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.4061593920050655,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.5883600959787145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.593680256017251,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.483160192001378,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.559527136007091,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.5515634559851605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 3.1223134720057715,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.40092015999835,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 3017.7563999999998,
+  "peak_ram_mb": 6416,
+  "mean_power_w": 16.877832214765103,
+  "samples": 894
+ },
+ "gate": null
+}

@@ -1,0 +1,604 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 93.32615507200535,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "Two people are walking near a white car in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 1.2
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car in a park-like setting.",
+   "confidence": 0.8,
+   "timestamp": 5.2
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a parked car.",
+   "confidence": 0.8,
+   "timestamp": 17.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting with other cars parked nearby.",
+   "confidence": 0.9,
+   "timestamp": 27.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road, passing by a grassy area and a building.",
+   "confidence": 0.9,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near the park.",
+   "confidence": 0.8,
+   "timestamp": 56.8
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 68.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is driving on a curved road in a park-like setting with trees and buildings in the background.",
+   "confidence": 0.9,
+   "timestamp": 78.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 88.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 98.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a white car in a park-like setting.",
+   "confidence": 0.8,
+   "timestamp": 108.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 118.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 128.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on the road, and there are other cars parked or moving in the background.",
+   "confidence": 0.9,
+   "timestamp": 138.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a white car in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 148.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 158.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 168.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road, passing by a green bush and a street sign.",
+   "confidence": 0.9,
+   "timestamp": 178.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 188.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 198.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting with other cars and a flagpole in the background.",
+   "confidence": 0.9,
+   "timestamp": 208.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 218.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 228.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 238.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 248.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road.",
+   "confidence": 0.9,
+   "timestamp": 258.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A white car is parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 268.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a curved road in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 278.6
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 288.6
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a paved road.",
+   "confidence": 0.9,
+   "timestamp": 298.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 1.2,
+   "t_issue": 2.8,
+   "latency_s": 2.7918211840005824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.2,
+   "t_issue": 7.8,
+   "latency_s": 3.291712448000908,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.8,
+   "t_issue": 17.8,
+   "latency_s": 2.599396448000334,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 27.8,
+   "t_issue": 27.8,
+   "latency_s": 3.5844942399999127,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 3.4116700159938773,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 3.594453184006852,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.8,
+   "t_issue": 58.4,
+   "latency_s": 3.2090703360008774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.4,
+   "t_issue": 68.4,
+   "latency_s": 2.681133056001272,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.4,
+   "t_issue": 78.4,
+   "latency_s": 3.6247725120047107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.4,
+   "t_issue": 88.4,
+   "latency_s": 2.6791240960010327,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.4,
+   "t_issue": 98.4,
+   "latency_s": 2.859715327998856,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.4,
+   "t_issue": 108.4,
+   "latency_s": 2.7838854720030213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.4,
+   "t_issue": 118.4,
+   "latency_s": 3.4066819199942984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.4,
+   "t_issue": 128.4,
+   "latency_s": 3.405022912003915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.4,
+   "t_issue": 138.4,
+   "latency_s": 3.6209216639981605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.4,
+   "t_issue": 148.4,
+   "latency_s": 2.7317809920059517,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.4,
+   "t_issue": 158.4,
+   "latency_s": 3.409983744000783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.4,
+   "t_issue": 168.4,
+   "latency_s": 3.4030053119931836,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.4,
+   "t_issue": 178.4,
+   "latency_s": 3.6244880000012927,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.4,
+   "t_issue": 188.4,
+   "latency_s": 3.408668479998596,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.4,
+   "t_issue": 198.4,
+   "latency_s": 2.530229952011723,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.4,
+   "t_issue": 208.4,
+   "latency_s": 3.7841435839945916,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.4,
+   "t_issue": 218.4,
+   "latency_s": 2.5370482559956145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.4,
+   "t_issue": 228.4,
+   "latency_s": 2.5355404799920507,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.4,
+   "t_issue": 238.4,
+   "latency_s": 3.4122922560054576,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.4,
+   "t_issue": 248.4,
+   "latency_s": 2.5397193920071004,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.6,
+   "t_issue": 258.6,
+   "latency_s": 2.5151399999886053,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.6,
+   "t_issue": 268.6,
+   "latency_s": 3.1900909440009855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.6,
+   "t_issue": 278.6,
+   "latency_s": 3.3755076480010757,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.6,
+   "t_issue": 288.6,
+   "latency_s": 2.621490720004658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.6,
+   "t_issue": 298.6,
+   "latency_s": 2.669253215994104,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 6,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 698,
+   "detect": 364
+  },
+  "stage_s": {
+   "diff": 0.0024428805481875315,
+   "ssim": 0.0011380803189240396,
+   "detect": 0.009426816119230352
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 16.03607091199956,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": 138.58219999999997,
+  "peak_ram_mb": 5047,
+  "mean_power_w": 8.998844155844155,
+  "samples": 77
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 10,
+   "detect": 10
+  },
+  "stage_s": {
+   "diff": 2.141379584558308,
+   "ssim": 0.022750943986466154,
+   "detect": 0.21625244794995524
+  }
+ }
+}

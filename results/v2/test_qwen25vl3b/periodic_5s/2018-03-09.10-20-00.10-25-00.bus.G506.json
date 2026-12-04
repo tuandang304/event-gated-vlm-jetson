@@ -1,0 +1,860 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "periodic:5",
+ "frames": 60,
+ "dropped": 0,
+ "wall_s": 146.3958837120008,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building with a covered walkway and a bench.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and a bench.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a small bench and a trash can outside.",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a covered entrance.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 0.9,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a metal roof and a small bench.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a metal roof and a small, covered seating area.",
+   "confidence": 1.0,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a covered entrance.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and a bench.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a small bench and a sign on the door.",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and a paved surface.",
+   "confidence": 1.0,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "There are no visible moving things in the image.",
+   "confidence": 1.0,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a covered entrance.",
+   "confidence": 1.0,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a small covered area.",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a covered area and a bench.",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An outdoor view of a building with a covered seating area and a bench.",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a metal roof and a small bench.",
+   "confidence": 0.9,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a covered entrance and a bench outside.",
+   "confidence": 1.0,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 0.9,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An outdoor area with a building, a bench, and a covered area.",
+   "confidence": 1.0,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A static image of a building with a covered entrance and a bench.",
+   "confidence": 1.0,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk in front of a building with a metal roof and a concrete entrance.",
+   "confidence": 1.0,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 1.0,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near the building.",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a small concrete patio and a metal roof.",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and a bench.",
+   "confidence": 1.0,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty outdoor area with a building and benches.",
+   "confidence": 0.9,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty parking lot with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty storefront with a small bench and a trash can in front of it.",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "An empty sidewalk with a building in the background.",
+   "confidence": 1.0,
+   "timestamp": 295.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.2969654720072867,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.1978809279971756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.134484128007898,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.287884256002144,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.2768614719971083,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.2079877439973643,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.2107804480037885,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.167324512003688,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.42592857600539,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.1409991680120584,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.4670383680058876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.27974060800625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.2083762559923343,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.3151284479972674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.125061503989855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.1585258879931644,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.124218208002276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.133250623999629,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.089972415997181,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.125936415992328,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.1284563199878903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.1973746559961,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.1214513280137908,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.122787423999398,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.3086665279988665,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.4071548799984157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.1246391360036796,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.1226196799980244,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.347998944009305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.1229177600034745,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.122901759998058,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.434823839997989,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.212012672011042,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.168119071997353,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.127373568000621,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.1610797439934686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.207885632000398,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.2726582399918698,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.1291330559906783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.1232496320008067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.129343456006609,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.159692287998041,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.2387798720010323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.130200256011449,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.3471428799966816,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.1640783680049935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.127197376001277,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.094169535994297,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.517004192006425,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.1284343040024396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.17359270399902,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.201520543996594,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.127444031997584,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.2750172480009496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.2061365760018816,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.121369087995845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.1596128640085226,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.118707264002296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.389984255991294,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.0882159039902035,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 2660.7576,
+  "peak_ram_mb": 5236,
+  "mean_power_w": 18.73772957746479,
+  "samples": 710
+ },
+ "gate": null
+}

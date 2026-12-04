@@ -1,0 +1,343 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "periodic:17.651",
+ "frames": 17,
+ "dropped": 0,
+ "wall_s": 45.7991860480106,
+ "records": [
+  {
+   "objects": [
+    "bus",
+    "parking lot",
+    "parking lot",
+    "parking lot",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "A bus is parked in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "bag",
+    "car"
+   ],
+   "action": "none",
+   "description": "People are standing near a bus and a car.",
+   "confidence": 0.8,
+   "timestamp": 17.666666666666668
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "bag",
+    "child",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are boarding a bus at a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 35.333333333333336
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "bag",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are walking around a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 52.96666666666667
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a bus and two cars parked in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 70.63333333333334
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a bus and a car parked at a bus stop.",
+   "confidence": 0.85,
+   "timestamp": 88.26666666666667
+  },
+  {
+   "objects": [
+    "bus",
+    "people",
+    "parking meter",
+    "car",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "People are getting off a bus at a bus stop.",
+   "confidence": 0.85,
+   "timestamp": 105.93333333333334
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are standing near a bus at a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 123.56666666666666
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "Two people are walking towards a bus at a bus stop.",
+   "confidence": 0.85,
+   "timestamp": 141.23333333333332
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a bus parked at a bus stop with a person standing nearby, a building in the background, and a parking lot with a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 158.86666666666667
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a bus and a car parked in a parking lot, with a person standing near the bus.",
+   "confidence": 0.85,
+   "timestamp": 176.53333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "sidewalk",
+    "building",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a bus parked near a building with a person standing on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 194.16666666666666
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "A person is standing next to a bus on a concrete platform.",
+   "confidence": 0.8,
+   "timestamp": 211.83333333333334
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A bus is parked at a bus stop with a person walking towards it.",
+   "confidence": 0.85,
+   "timestamp": 229.46666666666667
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "A person is standing next to a bus in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 247.13333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "car"
+   ],
+   "action": "none",
+   "description": "A person is standing next to a bus, and there is a car parked nearby.",
+   "confidence": 0.8,
+   "timestamp": 264.76666666666665
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a bus and a car parked at a bus stop.",
+   "confidence": 0.85,
+   "timestamp": 282.43333333333334
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.2958771839912515,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.666666666666668,
+   "t_issue": 17.666666666666668,
+   "latency_s": 1.9248949759930838,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.333333333333336,
+   "t_issue": 35.333333333333336,
+   "latency_s": 2.082238431990845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.96666666666667,
+   "t_issue": 52.96666666666667,
+   "latency_s": 2.0555365119944327,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.63333333333334,
+   "t_issue": 70.63333333333334,
+   "latency_s": 1.918436831998406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.26666666666667,
+   "t_issue": 88.26666666666667,
+   "latency_s": 1.9710695999965537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.93333333333334,
+   "t_issue": 105.93333333333334,
+   "latency_s": 2.217175263998797,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.56666666666666,
+   "t_issue": 123.56666666666666,
+   "latency_s": 2.186697439989075,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.23333333333332,
+   "t_issue": 141.23333333333332,
+   "latency_s": 2.2348922560049687,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.86666666666667,
+   "t_issue": 158.86666666666667,
+   "latency_s": 2.6570977279916406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.53333333333333,
+   "t_issue": 176.53333333333333,
+   "latency_s": 2.1016348479897715,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.16666666666666,
+   "t_issue": 194.16666666666666,
+   "latency_s": 2.217067584017059,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 211.83333333333334,
+   "t_issue": 211.83333333333334,
+   "latency_s": 1.7836459839891177,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.46666666666667,
+   "t_issue": 229.46666666666667,
+   "latency_s": 2.3011406720033847,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.13333333333333,
+   "t_issue": 247.13333333333333,
+   "latency_s": 2.0450039360148367,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.76666666666665,
+   "t_issue": 264.76666666666665,
+   "latency_s": 2.025409056019271,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.43333333333334,
+   "t_issue": 282.43333333333334,
+   "latency_s": 1.9759089600120205,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 721.2905999999999,
+  "peak_ram_mb": 5064,
+  "mean_power_w": 16.245283783783783,
+  "samples": 222
+ },
+ "gate": null
+}

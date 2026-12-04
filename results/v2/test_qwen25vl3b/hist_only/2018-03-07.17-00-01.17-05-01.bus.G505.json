@@ -1,0 +1,332 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 64.1652244799916,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking towards a bus at a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 17.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are standing at a bus stop, some are waiting for the bus while others are just standing.",
+   "confidence": 0.9,
+   "timestamp": 22.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking towards a bus.",
+   "confidence": 0.9,
+   "timestamp": 31.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking towards a bus at a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 55.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 59.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a bus, while another person is standing near the bus, and two more people are walking in the background.",
+   "confidence": 0.9,
+   "timestamp": 62.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a bus, and a car is parked in the background.",
+   "confidence": 0.9,
+   "timestamp": 70.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a parking lot near a bus.",
+   "confidence": 0.9,
+   "timestamp": 77.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a bus",
+   "confidence": 0.8,
+   "timestamp": 82.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the bus, while another person is standing near the bus, and two more people are walking away from the bus.",
+   "confidence": 0.9,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a bus.",
+   "confidence": 0.8,
+   "timestamp": 150.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the bus.",
+   "confidence": 0.8,
+   "timestamp": 198.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a bus, and a car is parked in the background.",
+   "confidence": 0.9,
+   "timestamp": 202.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the bus.",
+   "confidence": 0.8,
+   "timestamp": 268.4
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A bus is parked at a bus stop with a person standing near the entrance.",
+   "confidence": 0.9,
+   "timestamp": 270.8
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a bus at a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 290.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing near a bus at a bus stop.",
+   "confidence": 0.9,
+   "timestamp": 296.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 17.8,
+   "t_issue": 22.2,
+   "latency_s": 3.315991904004477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.2,
+   "t_issue": 24.4,
+   "latency_s": 3.5281784320104634,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.8,
+   "t_issue": 35.2,
+   "latency_s": 3.189812640004675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.2,
+   "t_issue": 56.8,
+   "latency_s": 3.3443844799912767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.2,
+   "t_issue": 61.0,
+   "latency_s": 3.094468544004485,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.6,
+   "t_issue": 64.2,
+   "latency_s": 3.7979812160047004,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.2,
+   "t_issue": 72.0,
+   "latency_s": 2.8840441280044615,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.6,
+   "t_issue": 79.2,
+   "latency_s": 3.218848192002042,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.8,
+   "t_issue": 84.6,
+   "latency_s": 2.416035168003873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 99.8,
+   "latency_s": 3.8562465920113027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.6,
+   "t_issue": 152.2,
+   "latency_s": 2.443405824000365,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.6,
+   "t_issue": 200.4,
+   "latency_s": 2.432860064000124,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.4,
+   "t_issue": 207.4,
+   "latency_s": 2.898234495994984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.4,
+   "t_issue": 270.0,
+   "latency_s": 2.4199110079935053,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.8,
+   "t_issue": 272.8,
+   "latency_s": 2.384098559996346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.2,
+   "t_issue": 294.8,
+   "latency_s": 2.70240864000516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.4,
+   "t_issue": 298.2,
+   "latency_s": 2.5552253760106396,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1079.4564,
+  "peak_ram_mb": 6560,
+  "mean_power_w": 17.354604501607717,
+  "samples": 311
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 62,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.7051275520498166
+  }
+ }
+}

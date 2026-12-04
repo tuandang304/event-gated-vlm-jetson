@@ -1,0 +1,624 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 124.44479603201034,
+ "records": [
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a building and trees visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 6.8
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "grass",
+    "building",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a car driving on a road, a sidewalk with grass, and trees in the background.",
+   "confidence": 0.85,
+   "timestamp": 21.2
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "building",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a car driving on the road, a sidewalk, and some trees and grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 21.6
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 38.6
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "parking lot",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a parking lot and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 54.2
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "parking lot",
+    "building with a clock tower"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a clock tower in the background, a sidewalk with grass, and a parking lot with a building.",
+   "confidence": 0.85,
+   "timestamp": 61.6
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "bench",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background. There is a bench and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 69.6
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 79.8
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "building",
+    "trees",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk, trees, and grass in the background. There is a car on the road, and the sky is cloudy.",
+   "confidence": 0.85,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "building",
+    "trees",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a car parked on the sidewalk, trees in the background, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 112.6
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "bench",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background. There is a bench and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "parking lot",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background. There is a parking lot and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a tree and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 168.2
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 170.2
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background. There are trees and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 176.8
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "parking lot",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a parking lot and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a tree and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building with a clock tower"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a clock tower in the background, a sidewalk with grass, and trees on the right side.",
+   "confidence": 0.85,
+   "timestamp": 203.8
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "bench",
+    "street light"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background. There is a bench and a street light visible.",
+   "confidence": 0.85,
+   "timestamp": 213.4
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 218.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking down a set of stairs.",
+   "confidence": 0.8,
+   "timestamp": 222.2
+  },
+  {
+   "objects": [
+    "two people",
+    "car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building, with a car parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "two people",
+    "car",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk, with a car parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 241.2
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 255.4
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a brick building with a car and a person walking on a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 270.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 6.8,
+   "t_issue": 11.6,
+   "latency_s": 3.4091827840020414,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.2,
+   "t_issue": 21.6,
+   "latency_s": 3.193567071983125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.6,
+   "t_issue": 31.8,
+   "latency_s": 3.2893591680040117,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.6,
+   "t_issue": 42.0,
+   "latency_s": 3.3119043839978985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 52.2,
+   "latency_s": 3.4056575679860543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.2,
+   "t_issue": 60.0,
+   "latency_s": 3.4980250560038257,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 61.6,
+   "latency_s": 3.4336127679853234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.6,
+   "t_issue": 63.2,
+   "latency_s": 3.5920898240001407,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.6,
+   "t_issue": 72.4,
+   "latency_s": 3.345667424000567,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.8,
+   "t_issue": 82.6,
+   "latency_s": 3.403724287985824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 92.8,
+   "latency_s": 3.461776832002215,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 103.0,
+   "latency_s": 3.317707968002651,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.6,
+   "t_issue": 113.2,
+   "latency_s": 3.422474944003625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 123.4,
+   "latency_s": 3.335945344006177,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 133.6,
+   "latency_s": 3.42437452802551,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 143.8,
+   "latency_s": 3.32363740800065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.2,
+   "t_issue": 169.8,
+   "latency_s": 3.3006829119985923,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.2,
+   "t_issue": 171.8,
+   "latency_s": 3.264812736015301,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.8,
+   "t_issue": 178.6,
+   "latency_s": 3.3082694400218315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 189.4,
+   "latency_s": 3.386595647985814,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 191.6,
+   "latency_s": 3.313588672026526,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.8,
+   "t_issue": 211.6,
+   "latency_s": 3.554516767995665,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.4,
+   "t_issue": 215.0,
+   "latency_s": 3.3416196159960236,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.6,
+   "t_issue": 220.4,
+   "latency_s": 3.406574335996993,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.2,
+   "t_issue": 230.6,
+   "latency_s": 2.9262584960088134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 240.8,
+   "latency_s": 3.164853983995272,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 241.2,
+   "t_issue": 251.0,
+   "latency_s": 3.071572256012587,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.4,
+   "t_issue": 261.8,
+   "latency_s": 3.44990783999674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 263.6,
+   "latency_s": 3.32648815997527,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.8,
+   "t_issue": 276.0,
+   "latency_s": 2.689641375996871,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1907.3934000000002,
+  "peak_ram_mb": 5088,
+  "mean_power_w": 15.789680463576158,
+  "samples": 604
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 864,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 6.388823135581333
+  }
+ }
+}

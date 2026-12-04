@@ -1,0 +1,573 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 81.24862374400254,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked in it, a sidewalk, and some grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk leading to the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 30.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 40.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk leading to the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 60.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "trash can"
+   ],
+   "action": "parking",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.85,
+   "timestamp": 70.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 80.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot"
+   ],
+   "action": "moving",
+   "description": "A red car is driving on the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 90.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk leading to the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 100.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 110.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 120.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 130.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 140.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot"
+   ],
+   "action": "parking",
+   "description": "A black car is parked in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 150.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 160.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 170.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 180.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "An empty parking lot with a sidewalk and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 190.2
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking in the parking lot.",
+   "confidence": 0.5,
+   "timestamp": 200.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 210.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 220.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 230.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked, a building in the background, and a sidewalk with grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "pole"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 250.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 260.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 270.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 280.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 290.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 10.0,
+   "t_issue": 11.6,
+   "latency_s": 2.495721119979862,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 21.6,
+   "latency_s": 2.4386984960001428,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.2,
+   "t_issue": 31.8,
+   "latency_s": 2.3715493440104183,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.2,
+   "t_issue": 41.8,
+   "latency_s": 2.2814909759908915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.2,
+   "t_issue": 61.8,
+   "latency_s": 2.458980735973455,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.2,
+   "t_issue": 71.8,
+   "latency_s": 1.912339360016631,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.2,
+   "t_issue": 81.8,
+   "latency_s": 2.380314495996572,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.2,
+   "t_issue": 91.8,
+   "latency_s": 1.790624287998071,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.2,
+   "t_issue": 101.8,
+   "latency_s": 2.428595999983372,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.2,
+   "t_issue": 111.8,
+   "latency_s": 2.2950816960074008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.2,
+   "t_issue": 121.8,
+   "latency_s": 2.385977695987094,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.2,
+   "t_issue": 131.8,
+   "latency_s": 2.378050239989534,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.2,
+   "t_issue": 141.8,
+   "latency_s": 2.388486144016497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.2,
+   "t_issue": 151.8,
+   "latency_s": 1.8031318400171585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.2,
+   "t_issue": 161.8,
+   "latency_s": 2.4379994880000595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.2,
+   "t_issue": 171.8,
+   "latency_s": 2.3725086720078252,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.2,
+   "t_issue": 181.8,
+   "latency_s": 2.3924957439885475,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.2,
+   "t_issue": 191.8,
+   "latency_s": 2.069500320008956,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.2,
+   "t_issue": 201.8,
+   "latency_s": 1.6808765759924427,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.2,
+   "t_issue": 211.8,
+   "latency_s": 2.4039195840014145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.2,
+   "t_issue": 221.8,
+   "latency_s": 2.40265548802563,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.2,
+   "t_issue": 231.8,
+   "latency_s": 2.4402543359901756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 241.8,
+   "latency_s": 2.5332910399883986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.2,
+   "t_issue": 251.8,
+   "latency_s": 2.358613279997371,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.2,
+   "t_issue": 261.8,
+   "latency_s": 2.3692336000094656,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.2,
+   "t_issue": 271.8,
+   "latency_s": 2.36434476802242,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.2,
+   "t_issue": 281.8,
+   "latency_s": 2.3703925120062195,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.2,
+   "t_issue": 291.8,
+   "latency_s": 2.3906726080167573,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1273.6994000000002,
+  "peak_ram_mb": 5085,
+  "mean_power_w": 16.204826972010178,
+  "samples": 393
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 28,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.8904832964472007
+  }
+ }
+}

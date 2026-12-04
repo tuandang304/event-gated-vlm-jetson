@@ -1,0 +1,78 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "periodic:100.022",
+ "frames": 3,
+ "dropped": 0,
+ "wall_s": 19.712378336000256,
+ "records": [
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building exterior"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with trees and a building visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "bench",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk, benches, and trees. There is a car parked on the street, and the building has a sign on it.",
+   "confidence": 0.85,
+   "timestamp": 100.03333333333333
+  },
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "trees",
+    "building with a clock tower"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a clock tower in the background, a sidewalk with grass, and trees on the right side.",
+   "confidence": 0.85,
+   "timestamp": 200.06666666666666
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.406155199976638,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.03333333333333,
+   "t_issue": 100.03333333333333,
+   "latency_s": 3.426163776020985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.06666666666666,
+   "t_issue": 200.06666666666666,
+   "latency_s": 3.559502048010472,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 271.90239999999994,
+  "peak_ram_mb": 5056,
+  "mean_power_w": 14.310652631578947,
+  "samples": 95
+ },
+ "gate": null
+}

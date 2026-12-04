@@ -1,0 +1,25 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.bus.G508.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 0.003839936005533673,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 0,
+  "stage_runs": {
+   "hist": 1501
+  },
+  "stage_s": {
+   "hist": 0.0008438078803010285
+  }
+ }
+}

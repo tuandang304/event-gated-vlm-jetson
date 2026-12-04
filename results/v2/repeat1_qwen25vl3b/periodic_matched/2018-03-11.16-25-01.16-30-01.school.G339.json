@@ -1,0 +1,354 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "periodic:16.667",
+ "frames": 18,
+ "dropped": 0,
+ "wall_s": 68.4309538880043,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, including a red car, a black car, a silver car, and a blue car. There is also a red stop sign in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Several cars are parked in a lot with some snow patches on the ground.",
+   "confidence": 0.9,
+   "timestamp": 16.7
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked in front of a building.",
+   "confidence": 0.9,
+   "timestamp": 33.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, including a red car and a blue car.",
+   "confidence": 0.9,
+   "timestamp": 50.03333333333333
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 66.7
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 83.36666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 100.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, some moving and some stationary.",
+   "confidence": 0.9,
+   "timestamp": 116.7
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked in a lot near a building.",
+   "confidence": 0.9,
+   "timestamp": 133.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 166.7
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in a row.",
+   "confidence": 0.9,
+   "timestamp": 183.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a school building in the background.",
+   "confidence": 0.9,
+   "timestamp": 200.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, some of which are moving.",
+   "confidence": 0.9,
+   "timestamp": 216.7
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked in front of a building.",
+   "confidence": 0.9,
+   "timestamp": 233.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few people walking around.",
+   "confidence": 0.8,
+   "timestamp": 250.03333333333333
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a road.",
+   "confidence": 0.9,
+   "timestamp": 266.7
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in a row, including a construction vehicle in the middle.",
+   "confidence": 0.9,
+   "timestamp": 283.3666666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 4.290453408000758,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.7,
+   "t_issue": 16.7,
+   "latency_s": 3.3600811200012686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.36666666666667,
+   "t_issue": 33.36666666666667,
+   "latency_s": 2.514226143990527,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.03333333333333,
+   "t_issue": 50.03333333333333,
+   "latency_s": 3.5246648639877094,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.7,
+   "t_issue": 66.7,
+   "latency_s": 2.5229410879983334,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.36666666666666,
+   "t_issue": 83.36666666666666,
+   "latency_s": 3.1950830400019186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.03333333333333,
+   "t_issue": 100.03333333333333,
+   "latency_s": 3.1932338240003446,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.7,
+   "t_issue": 116.7,
+   "latency_s": 3.417477119990508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.36666666666667,
+   "t_issue": 133.36666666666667,
+   "latency_s": 2.51922624000872,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 3.4284343679901212,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.7,
+   "t_issue": 166.7,
+   "latency_s": 2.5273767040052917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.36666666666667,
+   "t_issue": 183.36666666666667,
+   "latency_s": 3.208552544005215,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.03333333333333,
+   "t_issue": 200.03333333333333,
+   "latency_s": 3.48619548798888,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.7,
+   "t_issue": 216.7,
+   "latency_s": 3.402927903996897,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.36666666666667,
+   "t_issue": 233.36666666666667,
+   "latency_s": 2.4843077439873014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.03333333333333,
+   "t_issue": 250.03333333333333,
+   "latency_s": 3.4407349760003854,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.7,
+   "t_issue": 266.7,
+   "latency_s": 2.52620096001192,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.3666666666667,
+   "t_issue": 283.3666666666667,
+   "latency_s": 3.507755583996186,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1175.5148,
+  "peak_ram_mb": 6580,
+  "mean_power_w": 17.75702114803625,
+  "samples": 331
+ },
+ "gate": null
+}

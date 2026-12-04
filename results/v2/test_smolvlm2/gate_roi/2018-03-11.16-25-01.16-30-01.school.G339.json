@@ -1,0 +1,358 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 61.42466700801742,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.99,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "Jeep",
+    "license plate",
+    "tire",
+    "wheel",
+    "bumper"
+   ],
+   "action": "driving",
+   "description": "black SUV",
+   "confidence": 0.99,
+   "timestamp": 50.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A black car is parked on the street.",
+   "confidence": 0.99,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "tractor",
+    "bike",
+    "person"
+   ],
+   "action": "none",
+   "description": "A variety of vehicles and objects are parked in the lot.",
+   "confidence": 0.99,
+   "timestamp": 74.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.99,
+   "timestamp": 84.4
+  },
+  {
+   "objects": [
+    "red pickup truck",
+    "black SUV",
+    "white van",
+    "gray car",
+    "black car"
+   ],
+   "action": "none",
+   "description": "a red pickup truck is driving down the street",
+   "confidence": 0.99,
+   "timestamp": 89.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "bike",
+    "person"
+   ],
+   "action": "none",
+   "description": "The car is parked on the street.",
+   "confidence": 0.99,
+   "timestamp": 137.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "car",
+    "suv",
+    "truck",
+    "boat",
+    "bike"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.99,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.99,
+   "timestamp": 185.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "three cars",
+   "confidence": 0.99,
+   "timestamp": 202.6
+  },
+  {
+   "objects": [
+    "car",
+    "benches"
+   ],
+   "action": "none",
+   "description": "a car is parked on the side of the road",
+   "confidence": 0.99,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is parked in the driveway",
+   "confidence": 0.99,
+   "timestamp": 235.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "a silver car is driving down the street",
+   "confidence": 0.99,
+   "timestamp": 251.4
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "tractor"
+   ],
+   "action": "none",
+   "description": "The car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "red pickup truck",
+    "black SUV",
+    "white SUV"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 284.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "t_issue": 10.6,
+   "latency_s": 1.7617671040061396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.6,
+   "t_issue": 52.2,
+   "latency_s": 2.090921503986465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 61.4,
+   "latency_s": 1.7508946240122896,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.6,
+   "t_issue": 76.4,
+   "latency_s": 2.173334432009142,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.4,
+   "t_issue": 86.0,
+   "latency_s": 1.8012994240270928,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.2,
+   "t_issue": 91.6,
+   "latency_s": 2.217410720011685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.4,
+   "t_issue": 108.2,
+   "latency_s": 1.741425343992887,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 1.7431648319761734,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.6,
+   "t_issue": 139.2,
+   "latency_s": 1.829710719990544,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 155.6,
+   "latency_s": 1.737766111997189,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.8,
+   "t_issue": 172.4,
+   "latency_s": 2.0149286079977173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.8,
+   "t_issue": 189.0,
+   "latency_s": 1.9096697919885628,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.6,
+   "t_issue": 205.2,
+   "latency_s": 1.7036921919789165,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 221.6,
+   "latency_s": 1.830687776004197,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.8,
+   "t_issue": 237.4,
+   "latency_s": 1.6613592960056849,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.4,
+   "t_issue": 253.2,
+   "latency_s": 1.8156828799983487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 270.0,
+   "latency_s": 1.8634579839999788,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 286.6,
+   "latency_s": 1.8063265280216,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 833.6854,
+  "peak_ram_mb": 5039,
+  "mean_power_w": 14.035107744107743,
+  "samples": 297
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 67,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 342,
+   "detect": 316
+  },
+  "stage_s": {
+   "diff": 2.769046399538638,
+   "ssim": 0.7927064960531425,
+   "detect": 7.950941120041534
+  }
+ }
+}

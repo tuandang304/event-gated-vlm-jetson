@@ -1,0 +1,156 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 46.95500611199532,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a hallway, one is holding a phone and the other is looking at a screen on a door.",
+   "confidence": 0.9,
+   "timestamp": 73.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a door with a large screen displaying a map.",
+   "confidence": 0.9,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking out of a building.",
+   "confidence": 0.9,
+   "timestamp": 170.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are entering a building through a door.",
+   "confidence": 0.9,
+   "timestamp": 171.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway towards a door.",
+   "confidence": 0.9,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a room with tiled walls and a door with a window.",
+   "confidence": 0.9,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 68.4,
+   "latency_s": 3.376501440012362,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.4,
+   "t_issue": 77.0,
+   "latency_s": 3.2245126720081316,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 157.2,
+   "latency_s": 2.8169612799974857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.6,
+   "t_issue": 171.2,
+   "latency_s": 3.280495967992465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.2,
+   "t_issue": 175.4,
+   "latency_s": 3.2417991039983463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.6,
+   "t_issue": 229.8,
+   "latency_s": 2.5859097600041423,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 266.6,
+   "latency_s": 2.9356161920004524,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 612.3481999999999,
+  "peak_ram_mb": 6436,
+  "mean_power_w": 13.487845814977975,
+  "samples": 227
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 144,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 338,
+   "detect": 337
+  },
+  "stage_s": {
+   "diff": 2.4384386562014697,
+   "ssim": 0.7905028799723368,
+   "detect": 8.506862495996756
+  }
+ }
+}

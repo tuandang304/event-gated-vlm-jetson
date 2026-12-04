@@ -1,0 +1,158 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "periodic:42.886",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 35.65170537600352,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 42.9
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 85.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a parking lot with other cars around it.",
+   "confidence": 0.9,
+   "timestamp": 128.66666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 171.56666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 214.43333333333334
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 257.3333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.234684864000883,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.9,
+   "t_issue": 42.9,
+   "latency_s": 3.543118591987877,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.8,
+   "t_issue": 85.8,
+   "latency_s": 3.5334178880002582,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.66666666666666,
+   "t_issue": 128.66666666666666,
+   "latency_s": 3.3685057279944886,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.56666666666666,
+   "t_issue": 171.56666666666666,
+   "latency_s": 3.5344561280071503,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.43333333333334,
+   "t_issue": 214.43333333333334,
+   "latency_s": 3.5276725760049885,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.3333333333333,
+   "t_issue": 257.3333333333333,
+   "latency_s": 3.5268709439988015,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 568.8358000000001,
+  "peak_ram_mb": 6520,
+  "mean_power_w": 16.53592441860465,
+  "samples": 172
+ },
+ "gate": null
+}

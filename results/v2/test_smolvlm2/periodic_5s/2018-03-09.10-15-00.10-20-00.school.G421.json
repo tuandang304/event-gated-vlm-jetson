@@ -1,0 +1,1207 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 147.58542419201694,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "door",
+    "glass",
+    "window"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.5,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "a person is standing in the room",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "table",
+    "laptop",
+    "glass table"
+   ],
+   "action": "none",
+   "description": "people are walking",
+   "confidence": 0.9,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "entering",
+   "confidence": 0.5,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "person"
+   ],
+   "action": "none",
+   "description": "a person is standing in the room",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair",
+    "door"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the chair",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "coffee",
+    "glass",
+    "table"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people",
+   "confidence": 1.0,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "cup"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "table",
+    "glass",
+    "door"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 1.0,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking",
+   "confidence": 1.0,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "group of people",
+    "group of people",
+    "group of people"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "group of people walking",
+    "group of people walking",
+    "group of people walking",
+    "group of people walking",
+    "group of people walking"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 1.0,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "group of people standing",
+   "confidence": 0.9,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "plant"
+   ],
+   "action": "none",
+   "description": "a person sitting on a couch",
+   "confidence": 0.9,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "plant"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "couch",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "a person sitting on a couch",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 1.0,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "plant"
+   ],
+   "action": "none",
+   "description": "people sitting at tables",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "couch",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 1.0,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "plant"
+   ],
+   "action": "none",
+   "description": "people sitting at tables",
+   "confidence": 0.9,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "table",
+    "chairs",
+    "plant"
+   ],
+   "action": "none",
+   "description": "people are walking",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors"
+   ],
+   "action": "walking",
+   "description": "two people walking through the doors",
+   "confidence": 1.0,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.99,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "couch",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "plant"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "coffee",
+    "glass",
+    "bottle"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors",
+    "two people walking through the doors"
+   ],
+   "action": "walking",
+   "description": "two people walking through the doors",
+   "confidence": 1.0,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "bottle"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair",
+    "door"
+   ],
+   "action": "none",
+   "description": "person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.9148257600027137,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 1.8255609600164462,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 1.6764306880068034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 1.7682529599987902,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 1.8656864320219029,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.0934870399942156,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 1.6889108800096437,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 1.8476442880055401,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 1.8563540160248522,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 1.610540575988125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 1.7725810559932142,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 1.8881572159880307,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 1.7355506239982788,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 1.8551999679766595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.16871580798761,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.402782688004663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.5687095999892335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.3280319039768074,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.109024544013664,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.2212123519857414,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.356328511988977,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.4370796159782913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.1985155520087574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.3145317119779065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.3260134080192074,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.199472192005487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.223558880010387,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.1602128639933653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.4795819520077202,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.345394528005272,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.086693376011681,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.241213280009106,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.360009888012428,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.335622943995986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 1.866620832006447,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.4114246079989243,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.4796656320104375,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.3979052799986675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.9730347199947573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.306735328020295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.385681056010071,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.357381408015499,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.33655180799542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.236966880009277,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.3822066560096573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.2747393600002397,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.199843968002824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.0920174719940405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.367773727979511,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.7339631039940286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.124029248021543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.2664335040026344,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.0885181759949774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.2182393280090764,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.5137594880070537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.960608991998015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.418462303990964,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.2225114240136463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.3348188799864147,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.2729145599878393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 2.3993686079920735,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 2605.6,
+  "peak_ram_mb": 6521,
+  "mean_power_w": 18.220979020979023,
+  "samples": 715
+ },
+ "gate": null
+}

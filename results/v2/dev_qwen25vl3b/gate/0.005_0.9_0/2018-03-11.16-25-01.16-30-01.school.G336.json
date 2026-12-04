@@ -1,0 +1,51 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 0.18857350399775896,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a car in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 6.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 6.4,
+   "t_issue": 8.0,
+   "latency_s": 3.305655071992078,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 1,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 184,
+   "detect": 184
+  },
+  "stage_s": {
+   "diff": 0.0012868159828940406,
+   "ssim": 0.00021212789579294622,
+   "detect": 0.0031595840700902045
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 35.30024700801005,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a sign on it, a light fixture above, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building through a doorway.",
+   "confidence": 0.8,
+   "timestamp": 61.4
+  },
+  {
+   "objects": [
+    "man in black jacket",
+    "man in black beanie",
+    "man in blue jacket",
+    "man in white shirt",
+    "man in gray hoodie"
+   ],
+   "action": "standing",
+   "description": "People are gathered in a hallway.",
+   "confidence": 0.8,
+   "timestamp": 71.4
+  },
+  {
+   "objects": [
+    "person",
+    "staircase",
+    "door",
+    "light"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a staircase towards a door.",
+   "confidence": 0.8,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "man",
+    "woman",
+    "man"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "man",
+    "door",
+    "floor",
+    "light"
+   ],
+   "action": "entering",
+   "description": "Two people are entering a building through a door.",
+   "confidence": 0.8,
+   "timestamp": 173.2
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 222.4
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, leading to an unknown area.",
+   "confidence": 0.85,
+   "timestamp": 224.2
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "floor",
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a window, a chair on the floor, a light on the wall, and a person standing in the doorway.",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 54.0,
+   "t_issue": 61.4,
+   "latency_s": 2.186065056012012,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.4,
+   "t_issue": 71.4,
+   "latency_s": 2.1643175999925006,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.4,
+   "t_issue": 79.6,
+   "latency_s": 2.3809717440162785,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 163.0,
+   "latency_s": 2.0254418879922014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 173.2,
+   "latency_s": 2.0746007679845206,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.2,
+   "t_issue": 181.6,
+   "latency_s": 1.9317437119898386,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.4,
+   "t_issue": 224.0,
+   "latency_s": 1.9491922239831183,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.2,
+   "t_issue": 230.6,
+   "latency_s": 1.8968468479870353,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 270.2,
+   "latency_s": 2.466547455987893,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 470.4704,
+  "peak_ram_mb": 5072,
+  "mean_power_w": 13.837364705882354,
+  "samples": 170
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 338,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.470199359842809
+  }
+ }
+}

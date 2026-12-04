@@ -1,0 +1,98 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "periodic:75.058",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 25.630673471998307,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are seated on bleachers, and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers.",
+   "confidence": 0.9,
+   "timestamp": 75.06666666666666
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A group of people are sitting in bleachers in a gymnasium, watching a basketball game.",
+   "confidence": 0.9,
+   "timestamp": 150.13333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 225.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.83359321601165,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.06666666666666,
+   "t_issue": 75.06666666666666,
+   "latency_s": 3.533110240008682,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.13333333333333,
+   "t_issue": 150.13333333333333,
+   "latency_s": 3.516247616003966,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.2,
+   "t_issue": 225.2,
+   "latency_s": 3.499281696000253,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 377.31239999999997,
+  "peak_ram_mb": 6611,
+  "mean_power_w": 15.33790243902439,
+  "samples": 123
+ },
+ "gate": null
+}

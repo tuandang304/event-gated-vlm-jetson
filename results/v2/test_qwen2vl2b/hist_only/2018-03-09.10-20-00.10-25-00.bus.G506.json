@@ -1,0 +1,87 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 21.270031007996295,
+ "records": [
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "table",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, two benches, a chair, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 24.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.0,
+   "t_issue": 4.6,
+   "latency_s": 2.349305408017244,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 17.6,
+   "latency_s": 2.4588432000018656,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.4,
+   "t_issue": 26.0,
+   "latency_s": 2.4442080640001222,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 257.221,
+  "peak_ram_mb": 5064,
+  "mean_power_w": 12.608872549019608,
+  "samples": 102
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 11,
+  "stage_runs": {
+   "hist": 1499
+  },
+  "stage_s": {
+   "hist": 0.6749050244106911
+  }
+ }
+}

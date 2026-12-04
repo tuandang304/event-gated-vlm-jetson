@@ -1,0 +1,71 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 3.689083456003573,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a white car in a park-like setting.",
+   "confidence": 0.9,
+   "timestamp": 5.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near the park.",
+   "confidence": 0.8,
+   "timestamp": 56.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 5.8,
+   "t_issue": 7.4,
+   "latency_s": 3.324057759993593,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.8,
+   "t_issue": 58.4,
+   "latency_s": 3.2090703360008774,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 9,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 698,
+   "detect": 616
+  },
+  "stage_s": {
+   "diff": 0.0022315200476441532,
+   "ssim": 0.0010819199087563902,
+   "detect": 0.013334272036445327
+  }
+ }
+}

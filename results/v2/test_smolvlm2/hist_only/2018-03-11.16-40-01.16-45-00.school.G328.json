@@ -1,0 +1,167 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 25.478892896004254,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 267.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 272.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 279.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 284.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the parking lot",
+   "confidence": 1.0,
+   "timestamp": 288.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 257.0,
+   "t_issue": 258.8,
+   "latency_s": 1.9099372799973935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 264.6,
+   "latency_s": 1.8556766719848383,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.2,
+   "t_issue": 269.4,
+   "latency_s": 1.8831370880070608,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.8,
+   "t_issue": 276.8,
+   "latency_s": 1.8606634880125057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.6,
+   "t_issue": 281.8,
+   "latency_s": 1.8865883520047646,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 285.8,
+   "latency_s": 1.8752588479837868,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.2,
+   "t_issue": 289.8,
+   "latency_s": 1.9498598400095943,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 357.198,
+  "peak_ram_mb": 4992,
+  "mean_power_w": 14.520243902439024,
+  "samples": 123
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 27,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.7089136956783477
+  }
+ }
+}

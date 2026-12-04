@@ -1,0 +1,145 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 25.829134815983707,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 1.0,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 0.0,
+   "timestamp": 210.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 40.0,
+   "t_issue": 41.6,
+   "latency_s": 1.4621028800029308,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 51.6,
+   "latency_s": 1.2502158719871659,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 61.6,
+   "latency_s": 1.4572370880050585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 71.6,
+   "latency_s": 1.2527928960043937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 121.6,
+   "latency_s": 1.660058816021774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 151.6,
+   "latency_s": 1.2800261760130525,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 161.6,
+   "latency_s": 1.6260476479947101,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 211.6,
+   "latency_s": 1.2622099520231131,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 338.3188,
+  "peak_ram_mb": 5016,
+  "mean_power_w": 13.641887096774193,
+  "samples": 124
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 8,
+  "stage_runs": {
+   "hist": 1499
+  },
+  "stage_s": {
+   "hist": 0.7127223675197456
+  }
+ }
+}

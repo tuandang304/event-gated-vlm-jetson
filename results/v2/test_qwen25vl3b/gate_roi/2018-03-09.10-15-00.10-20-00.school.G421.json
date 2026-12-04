@@ -1,0 +1,272 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 77.54617231999873,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking out of a building through a glass door.",
+   "confidence": 0.9,
+   "timestamp": 3.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a doorway.",
+   "confidence": 0.9,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a building, some of them are carrying bags and one person is talking on a phone.",
+   "confidence": 0.9,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway, with one person carrying a bag and another person holding a folder.",
+   "confidence": 0.9,
+   "timestamp": 40.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people standing close to each other, one wearing a dark jacket and the other wearing a light-colored top and a hat.",
+   "confidence": 0.9,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a hallway, holding a cup in their right hand and wearing a hoodie and pants.",
+   "confidence": 0.9,
+   "timestamp": 103.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a hallway, one holding a book.",
+   "confidence": 0.9,
+   "timestamp": 135.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a hallway with a backpack on their back.",
+   "confidence": 0.9,
+   "timestamp": 153.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking in a hallway, with one person entering a building through a glass door.",
+   "confidence": 0.9,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people standing near a glass door, one appears to be holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a room, with one person in a white sweater and another in a black jacket.",
+   "confidence": 0.9,
+   "timestamp": 186.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking towards the entrance of a building.",
+   "confidence": 0.9,
+   "timestamp": 188.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "drinking",
+   "description": "A person is drinking from a cup.",
+   "confidence": 0.9,
+   "timestamp": 250.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a building with a backpack.",
+   "confidence": 0.9,
+   "timestamp": 279.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.4,
+   "t_issue": 5.0,
+   "latency_s": 2.455121695995331,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 7.0,
+   "latency_s": 2.4338100800086977,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 39.0,
+   "latency_s": 4.109413632002543,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.6,
+   "t_issue": 49.4,
+   "latency_s": 3.6462110400025267,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 51.8,
+   "latency_s": 3.085746016004123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.4,
+   "t_issue": 105.0,
+   "latency_s": 3.0878996800020104,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.8,
+   "t_issue": 140.2,
+   "latency_s": 3.0721071680018213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.6,
+   "t_issue": 155.2,
+   "latency_s": 2.6854716800007736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 174.2,
+   "latency_s": 3.363350496001658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 3.022734975995263,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.6,
+   "t_issue": 188.2,
+   "latency_s": 4.2264329919999,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.6,
+   "t_issue": 191.0,
+   "latency_s": 3.4034691840060987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.4,
+   "t_issue": 252.0,
+   "latency_s": 2.360093440001947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 283.8,
+   "latency_s": 2.7432432000059634,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1077.6216000000002,
+  "peak_ram_mb": 6553,
+  "mean_power_w": 14.330074468085106,
+  "samples": 376
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 155,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716,
+   "detect": 690
+  },
+  "stage_s": {
+   "diff": 2.469643776130397,
+   "ssim": 1.611340767791262,
+   "detect": 15.869949983796687
+  }
+ }
+}

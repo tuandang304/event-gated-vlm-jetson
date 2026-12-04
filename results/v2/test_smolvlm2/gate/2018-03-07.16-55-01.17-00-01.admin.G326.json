@@ -1,0 +1,165 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 38.90080886398209,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 73.4
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "banister"
+   ],
+   "action": "approaching",
+   "description": "approaching the door",
+   "confidence": 0.9,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 170.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 171.2
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "staircase"
+   ],
+   "action": "walking",
+   "description": "person walking up the stairs",
+   "confidence": 0.9,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "woman",
+    "bag",
+    "water bottle"
+   ],
+   "action": "walking",
+   "description": "woman walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 68.4,
+   "latency_s": 2.0387897919863462,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.4,
+   "t_issue": 77.0,
+   "latency_s": 1.6892866879934445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 157.2,
+   "latency_s": 2.0662937920133118,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.6,
+   "t_issue": 171.2,
+   "latency_s": 1.9983269440126605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.2,
+   "t_issue": 175.4,
+   "latency_s": 1.9692396799800918,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.6,
+   "t_issue": 229.8,
+   "latency_s": 1.8397882879944518,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 266.6,
+   "latency_s": 1.826190975989448,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 463.6974,
+  "peak_ram_mb": 5086,
+  "mean_power_w": 12.332377659574467,
+  "samples": 188
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 144,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 338,
+   "detect": 337
+  },
+  "stage_s": {
+   "diff": 2.504511680075666,
+   "ssim": 0.786376096017193,
+   "detect": 8.564609184366418
+  }
+ }
+}

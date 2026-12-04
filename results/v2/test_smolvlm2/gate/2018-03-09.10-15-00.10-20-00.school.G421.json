@@ -1,0 +1,306 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 61.84997699200176,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking into the room",
+   "confidence": 0.5,
+   "timestamp": 3.4
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "door",
+    "laptop",
+    "sofa"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.5,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 40.6
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.9,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 103.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 135.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 153.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.9,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "group of people",
+    "group of people",
+    "group of people"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking",
+   "confidence": 0.9,
+   "timestamp": 186.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 188.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 250.4
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two people walking",
+    "two people walking",
+    "two people walking",
+    "two people walking"
+   ],
+   "action": "walking",
+   "description": "two people walking",
+   "confidence": 1.0,
+   "timestamp": 279.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.4,
+   "t_issue": 5.0,
+   "latency_s": 1.731924703984987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 7.0,
+   "latency_s": 1.9373912000155542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 39.0,
+   "latency_s": 1.964636767981574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.6,
+   "t_issue": 49.4,
+   "latency_s": 1.9701826559903566,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 51.8,
+   "latency_s": 1.9313039040134754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.4,
+   "t_issue": 105.0,
+   "latency_s": 1.7416879040247295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.8,
+   "t_issue": 140.2,
+   "latency_s": 1.9724475519906264,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.6,
+   "t_issue": 155.2,
+   "latency_s": 2.0066362240177114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 174.2,
+   "latency_s": 1.9492047039966565,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 2.117400415998418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.6,
+   "t_issue": 188.2,
+   "latency_s": 2.031508127984125,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.6,
+   "t_issue": 191.0,
+   "latency_s": 1.9628889599989634,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.4,
+   "t_issue": 252.0,
+   "latency_s": 2.0501205119944643,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 283.8,
+   "latency_s": 2.1087944640021306,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 775.1274000000001,
+  "peak_ram_mb": 4980,
+  "mean_power_w": 12.961996655518394,
+  "samples": 299
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 155,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716,
+   "detect": 690
+  },
+  "stage_s": {
+   "diff": 2.484189600625541,
+   "ssim": 1.6230852478474844,
+   "detect": 16.222349504183512
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 61.829850367998006,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "door",
+    "brick wall"
+   ],
+   "action": "walking",
+   "description": "person walking through the door",
+   "confidence": 0.99,
+   "timestamp": 3.4
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window"
+   ],
+   "action": "walking",
+   "description": "person walking through the door",
+   "confidence": 0.9,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 40.6
+  },
+  {
+   "objects": [
+    "person",
+    "table"
+   ],
+   "action": "none",
+   "description": "a woman in a black coat is standing in the room",
+   "confidence": 0.99,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "a man",
+    "wearing a black hoodie",
+    "black pants",
+    "white sneakers",
+    "a white hat"
+   ],
+   "action": "walking",
+   "description": "the man is walking",
+   "confidence": 0.99,
+   "timestamp": 103.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "two people walking",
+   "confidence": 0.5,
+   "timestamp": 135.8
+  },
+  {
+   "objects": [
+    "person",
+    "bag",
+    "table"
+   ],
+   "action": "walking",
+   "description": "a man walking",
+   "confidence": 0.99,
+   "timestamp": 153.6
+  },
+  {
+   "objects": [
+    "two women walking",
+    "a man walking",
+    "a person walking",
+    "a person sitting",
+    "a person standing"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "two people standing in a room",
+   "confidence": 0.5,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people standing and talking",
+   "confidence": 0.9,
+   "timestamp": 186.6
+  },
+  {
+   "objects": [
+    "woman",
+    "man",
+    "black bag",
+    "black shoes",
+    "black pants"
+   ],
+   "action": "standing",
+   "description": "men and woman standing",
+   "confidence": 0.99,
+   "timestamp": 188.6
+  },
+  {
+   "objects": [
+    "person",
+    "bag"
+   ],
+   "action": "none",
+   "description": "person drinking from a cup",
+   "confidence": 0.99,
+   "timestamp": 250.4
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window"
+   ],
+   "action": "walking",
+   "description": "a man walking",
+   "confidence": 0.99,
+   "timestamp": 279.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.4,
+   "t_issue": 5.0,
+   "latency_s": 1.871541728003649,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 7.0,
+   "latency_s": 1.7325196800229605,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 39.0,
+   "latency_s": 1.9816277119971346,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.6,
+   "t_issue": 49.4,
+   "latency_s": 1.7336865600082092,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 51.8,
+   "latency_s": 1.8247154240089003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.4,
+   "t_issue": 105.0,
+   "latency_s": 2.573810687987134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.8,
+   "t_issue": 140.2,
+   "latency_s": 1.672635936003644,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.6,
+   "t_issue": 155.2,
+   "latency_s": 1.7639194559887983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 174.2,
+   "latency_s": 2.1638816320046317,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 1.9663510080135893,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.6,
+   "t_issue": 188.2,
+   "latency_s": 1.9842940800008364,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.6,
+   "t_issue": 191.0,
+   "latency_s": 2.33573558399803,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.4,
+   "t_issue": 252.0,
+   "latency_s": 1.7316951359971426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 283.8,
+   "latency_s": 2.0651819839840755,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 774.8174,
+  "peak_ram_mb": 5008,
+  "mean_power_w": 12.9568127090301,
+  "samples": 299
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 155,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716,
+   "detect": 690
+  },
+  "stage_s": {
+   "diff": 2.4786354239622597,
+   "ssim": 1.621290336275706,
+   "detect": 16.28127830356243
+  }
+ }
+}

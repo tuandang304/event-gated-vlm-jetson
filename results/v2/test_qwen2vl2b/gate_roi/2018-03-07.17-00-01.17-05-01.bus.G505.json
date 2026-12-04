@@ -1,0 +1,350 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 71.91433312001755,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a bus, wearing a dark jacket and jeans.",
+   "confidence": 0.8,
+   "timestamp": 12.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "boarding",
+   "description": "People are getting on a bus.",
+   "confidence": 0.85,
+   "timestamp": 19.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking towards a bus.",
+   "confidence": 0.8,
+   "timestamp": 29.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are getting off a bus.",
+   "confidence": 0.8,
+   "timestamp": 43.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are getting off a bus.",
+   "confidence": 0.85,
+   "timestamp": 46.6
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are standing outside a bus.",
+   "confidence": 0.8,
+   "timestamp": 59.8
+  },
+  {
+   "objects": [
+    "man",
+    "truck"
+   ],
+   "action": "standing",
+   "description": "A man is standing next to a truck.",
+   "confidence": 0.8,
+   "timestamp": 67.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk, with a car parked in the background.",
+   "confidence": 0.8,
+   "timestamp": 74.4
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "walking",
+   "description": "Two men are walking towards a bus.",
+   "confidence": 0.8,
+   "timestamp": 79.4
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A man in a black jacket and hat is walking on a gravel path, with a car visible in the background.",
+   "confidence": 0.8,
+   "timestamp": 96.8
+  },
+  {
+   "objects": [
+    "man",
+    "car",
+    "woman",
+    "man",
+    "car"
+   ],
+   "action": "walking",
+   "description": "People are walking on a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 99.4
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "building",
+    "pole"
+   ],
+   "action": "none",
+   "description": "Two people are walking near a bus and a building.",
+   "confidence": 0.8,
+   "timestamp": 116.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "car",
+    "pole"
+   ],
+   "action": "walking",
+   "description": "Two people are standing on a sidewalk, with one person holding a bag.",
+   "confidence": 0.8,
+   "timestamp": 123.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "sidewalk",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "A person is walking towards a bus at a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 140.6
+  },
+  {
+   "objects": [
+    "man",
+    "van",
+    "garbage bin"
+   ],
+   "action": "standing",
+   "description": "A man is standing next to a van and a garbage bin.",
+   "confidence": 0.8,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "man",
+    "building",
+    "pole"
+   ],
+   "action": "walking",
+   "description": "A man wearing a black jacket and hat is walking on a concrete surface with a building and a pole in the background.",
+   "confidence": 0.8,
+   "timestamp": 228.8
+  },
+  {
+   "objects": [
+    "car",
+    "street sign"
+   ],
+   "action": "moving",
+   "description": "A silver car is driving on the road, and there is a street sign next to it.",
+   "confidence": 0.8,
+   "timestamp": 285.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 12.4,
+   "t_issue": 14.0,
+   "latency_s": 1.7861414719955064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.4,
+   "t_issue": 25.6,
+   "latency_s": 2.147041440010071,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.8,
+   "t_issue": 36.2,
+   "latency_s": 2.255584992002696,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.2,
+   "t_issue": 46.4,
+   "latency_s": 2.157401887991,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.6,
+   "t_issue": 56.6,
+   "latency_s": 2.211650016019121,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.8,
+   "t_issue": 63.8,
+   "latency_s": 2.0716606079949997,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.2,
+   "t_issue": 68.8,
+   "latency_s": 1.5388839679944795,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.4,
+   "t_issue": 79.4,
+   "latency_s": 2.6530590079782996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.4,
+   "t_issue": 81.0,
+   "latency_s": 1.5566136320121586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.8,
+   "t_issue": 99.2,
+   "latency_s": 2.2045884160033893,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.4,
+   "t_issue": 108.0,
+   "latency_s": 2.073870624008123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.8,
+   "t_issue": 123.2,
+   "latency_s": 2.117213567980798,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.8,
+   "t_issue": 130.8,
+   "latency_s": 2.506834304018412,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.6,
+   "t_issue": 145.6,
+   "latency_s": 2.3369996799738146,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 155.8,
+   "latency_s": 1.7367310400004499,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.8,
+   "t_issue": 234.0,
+   "latency_s": 2.2492443200026173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.6,
+   "t_issue": 287.2,
+   "latency_s": 1.7572173759981524,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 866.5646,
+  "peak_ram_mb": 5059,
+  "mean_power_w": 12.4506408045977,
+  "samples": 348
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 226,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 824,
+   "detect": 792
+  },
+  "stage_s": {
+   "diff": 2.394883200060576,
+   "ssim": 1.8904120957886335,
+   "detect": 19.381390880589606
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1396,
+ "dropped": 105,
+ "wall_s": 300.0227562880027,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 32.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A red car is driving on the road, passing by other cars parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving on a road, passing by other cars in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 127.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A black car is driving on a road, surrounded by other cars in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 151.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, and one car is driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 237.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 32.2,
+   "t_issue": 33.8,
+   "latency_s": 3.338790751993656,
+   "n_images": 1,
+   "t_done": 37.15406681600143
+  },
+  {
+   "t": 88.0,
+   "t_issue": 92.4,
+   "latency_s": 3.727078176001669,
+   "n_images": 1,
+   "t_done": 96.13772652800253
+  },
+  {
+   "t": 127.2,
+   "t_issue": 131.2,
+   "latency_s": 3.700562975995126,
+   "n_images": 1,
+   "t_done": 134.91084617600427
+  },
+  {
+   "t": 151.0,
+   "t_issue": 153.6,
+   "latency_s": 3.6683428160031326,
+   "n_images": 1,
+   "t_done": 157.27835590401082
+  },
+  {
+   "t": 165.0,
+   "t_issue": 170.2,
+   "latency_s": 3.6861877760093194,
+   "n_images": 1,
+   "t_done": 173.89851091201126
+  },
+  {
+   "t": 237.0,
+   "t_issue": 240.0,
+   "latency_s": 3.634019008008181,
+   "n_images": 1,
+   "t_done": 243.64529564800614
+  }
+ ],
+ "power": {
+  "energy_j": 1674.988,
+  "peak_ram_mb": 6476,
+  "mean_power_w": 5.763895388850654,
+  "samples": 1453
+ },
+ "gate": {
+  "frames": 1395,
+  "fired": 66,
+  "stage_runs": {
+   "diff": 1395,
+   "ssim": 133,
+   "detect": 125
+  },
+  "stage_s": {
+   "diff": 3.4571955201827222,
+   "ssim": 0.5853022400115151,
+   "detect": 5.586170176015003
+  }
+ }
+}

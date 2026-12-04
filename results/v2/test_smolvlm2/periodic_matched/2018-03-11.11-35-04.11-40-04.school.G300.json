@@ -1,0 +1,87 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "periodic:75.008",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 16.823534751980333,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no moving objects or people detected",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 75.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "tree"
+   ],
+   "action": "none",
+   "description": "there is a car and a tree in the image",
+   "confidence": 1.0,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "silver car",
+    "gray car",
+    "gray car",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 225.03333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.4142227519769222,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.03333333333333,
+   "t_issue": 75.03333333333333,
+   "latency_s": 1.8503741760214325,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 1.7369257280079182,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.03333333333333,
+   "t_issue": 225.03333333333333,
+   "latency_s": 2.011711136001395,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 223.123,
+  "peak_ram_mb": 5001,
+  "mean_power_w": 13.9451875,
+  "samples": 80
+ },
+ "gate": null
+}

@@ -1,0 +1,143 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 29.72638931198162,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 31.2
+  },
+  {
+   "objects": [
+    "red car",
+    "gray car",
+    "black car",
+    "white car",
+    "blue car"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 87.4
+  },
+  {
+   "objects": [
+    "white car",
+    "red car",
+    "black car",
+    "gray car",
+    "blue car"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 126.2
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 149.6
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 163.2
+  },
+  {
+   "objects": [
+    "white car",
+    "red car",
+    "blue car",
+    "gray car",
+    "black car"
+   ],
+   "action": "none",
+   "description": "A white car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 235.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 31.2,
+   "t_issue": 37.8,
+   "latency_s": 1.7905466560041532,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.4,
+   "t_issue": 93.0,
+   "latency_s": 2.1050872640043963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.2,
+   "t_issue": 131.6,
+   "latency_s": 2.065264480013866,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.6,
+   "t_issue": 154.0,
+   "latency_s": 1.906002272007754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.2,
+   "t_issue": 170.2,
+   "latency_s": 2.0907504959905054,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 240.4,
+   "latency_s": 2.1863367999903858,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 368.06419999999997,
+  "peak_ram_mb": 5006,
+  "mean_power_w": 12.869377622377622,
+  "samples": 143
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 143,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.183099135872908
+  }
+ }
+}

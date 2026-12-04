@@ -1,0 +1,338 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 44.417134432005696,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "bus",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "waiting for bus",
+   "confidence": 0.9,
+   "timestamp": 17.8
+  },
+  {
+   "objects": [
+    "white bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "waiting at bus stop",
+   "confidence": 0.9,
+   "timestamp": 22.2
+  },
+  {
+   "objects": [
+    "white bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "waiting for bus",
+   "confidence": 0.9,
+   "timestamp": 31.8
+  },
+  {
+   "objects": [
+    "white bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "waiting for bus",
+   "confidence": 0.9,
+   "timestamp": 55.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "waiting for bus",
+   "confidence": 0.9,
+   "timestamp": 59.2
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "vehicle"
+   ],
+   "action": "none",
+   "description": "waiting at the bus stop",
+   "confidence": 0.9,
+   "timestamp": 62.6
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "white_sUV",
+    "bike"
+   ],
+   "action": "none",
+   "description": "two people standing near the bus",
+   "confidence": 0.9,
+   "timestamp": 70.2
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "waiting for bus",
+   "confidence": 0.9,
+   "timestamp": 77.6
+  },
+  {
+   "objects": [
+    "bus",
+    "person"
+   ],
+   "action": "none",
+   "description": "a white and blue bus is parked at a gas station",
+   "confidence": 0.99,
+   "timestamp": 82.8
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "vehicle"
+   ],
+   "action": "none",
+   "description": "two people standing near the bus",
+   "confidence": 0.9,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "a person standing next to a bus",
+   "confidence": 0.99,
+   "timestamp": 150.6
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "person standing next to a bus",
+   "confidence": 0.99,
+   "timestamp": 198.6
+  },
+  {
+   "objects": [
+    "person",
+    "bus",
+    "car"
+   ],
+   "action": "none",
+   "description": "person standing next to a bus",
+   "confidence": 0.99,
+   "timestamp": 202.4
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "a person standing next to a bus",
+   "confidence": 0.99,
+   "timestamp": 268.4
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "a person standing next to a bus",
+   "confidence": 0.9,
+   "timestamp": 270.8
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "none",
+   "description": "a person standing next to a bus",
+   "confidence": 0.9,
+   "timestamp": 290.2
+  },
+  {
+   "objects": [
+    "person",
+    "bus"
+   ],
+   "action": "entering",
+   "description": "person getting on bus",
+   "confidence": 0.99,
+   "timestamp": 296.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 17.8,
+   "t_issue": 22.2,
+   "latency_s": 1.9081819519924466,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.2,
+   "t_issue": 24.4,
+   "latency_s": 1.943200479989173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.8,
+   "t_issue": 35.2,
+   "latency_s": 1.93719465599861,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.2,
+   "t_issue": 56.8,
+   "latency_s": 1.977076159993885,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.2,
+   "t_issue": 61.0,
+   "latency_s": 1.924647072009975,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.6,
+   "t_issue": 64.2,
+   "latency_s": 1.747029535996262,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.2,
+   "t_issue": 72.0,
+   "latency_s": 1.9205806080135517,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.6,
+   "t_issue": 79.2,
+   "latency_s": 1.7976493439928163,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.8,
+   "t_issue": 84.6,
+   "latency_s": 1.7957142399973236,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 99.8,
+   "latency_s": 1.781932128011249,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.6,
+   "t_issue": 152.2,
+   "latency_s": 1.7311996800126508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.6,
+   "t_issue": 200.4,
+   "latency_s": 1.7164035519817844,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.4,
+   "t_issue": 207.4,
+   "latency_s": 1.8060773120087106,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.4,
+   "t_issue": 270.0,
+   "latency_s": 1.7374548799998593,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.8,
+   "t_issue": 272.8,
+   "latency_s": 1.6857935360167176,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.2,
+   "t_issue": 294.8,
+   "latency_s": 1.6888981759839226,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.4,
+   "t_issue": 298.2,
+   "latency_s": 1.670255423989147,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 709.3915999999999,
+  "peak_ram_mb": 4987,
+  "mean_power_w": 16.497479069767444,
+  "samples": 215
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 62,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.7208003831619862
+  }
+ }
+}

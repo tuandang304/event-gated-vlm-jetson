@@ -1,0 +1,296 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 65.56440300800023,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "garment",
+    "garment",
+    "garment",
+    "garment"
+   ],
+   "action": "walking",
+   "description": "A person wearing a jacket and a hat is walking through a doorway.",
+   "confidence": 0.8,
+   "timestamp": 3.4
+  },
+  {
+   "objects": [
+    "person",
+    "garbage can",
+    "door",
+    "wall"
+   ],
+   "action": "walking",
+   "description": "A person wearing a hoodie and khaki pants is walking through a doorway with a garbage can in the background.",
+   "confidence": 0.8,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a lobby.",
+   "confidence": 0.85,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "man",
+    "woman",
+    "man"
+   ],
+   "action": "standing",
+   "description": "People in a lobby.",
+   "confidence": 0.8,
+   "timestamp": 40.6
+  },
+  {
+   "objects": [
+    "person",
+    "table"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a table.",
+   "confidence": 0.8,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "cup",
+    "hat"
+   ],
+   "action": "walking",
+   "description": "A man wearing a Dallas Cowboys sweatshirt and a hat is walking towards a door.",
+   "confidence": 0.8,
+   "timestamp": 103.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a lobby, one holding a book.",
+   "confidence": 0.8,
+   "timestamp": 135.8
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "mirror"
+   ],
+   "action": "walking",
+   "description": "A person wearing a beanie and jacket is walking in a room with a chair, table, and mirror.",
+   "confidence": 0.8,
+   "timestamp": 153.6
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "man",
+    "woman",
+    "man"
+   ],
+   "action": "walking",
+   "description": "People are walking in a lobby.",
+   "confidence": 0.8,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a lobby.",
+   "confidence": 0.8,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are standing in a room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 186.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "garbage can",
+    "door",
+    "table"
+   ],
+   "action": "none",
+   "description": "Two people are standing in a lobby, with one person holding a cell phone.",
+   "confidence": 0.8,
+   "timestamp": 188.6
+  },
+  {
+   "objects": [
+    "person",
+    "bag",
+    "phone"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a room with a bag and a phone.",
+   "confidence": 0.8,
+   "timestamp": 250.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a tiled hallway.",
+   "confidence": 0.8,
+   "timestamp": 279.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.4,
+   "t_issue": 5.0,
+   "latency_s": 2.206437279994134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 7.0,
+   "latency_s": 2.2611407680087723,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 39.0,
+   "latency_s": 2.4009749440010637,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.6,
+   "t_issue": 49.4,
+   "latency_s": 2.41256700802478,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 51.8,
+   "latency_s": 1.6162600319948979,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.4,
+   "t_issue": 105.0,
+   "latency_s": 2.1817694719939027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.8,
+   "t_issue": 140.2,
+   "latency_s": 2.5064786239818204,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.6,
+   "t_issue": 155.2,
+   "latency_s": 2.26923859200906,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 174.2,
+   "latency_s": 2.167034144018544,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 1.8271333439915907,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.6,
+   "t_issue": 188.2,
+   "latency_s": 2.634312640002463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.6,
+   "t_issue": 191.0,
+   "latency_s": 2.831665536010405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.4,
+   "t_issue": 252.0,
+   "latency_s": 1.9337785600218922,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 283.8,
+   "latency_s": 1.792582975991536,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 785.4096,
+  "peak_ram_mb": 5037,
+  "mean_power_w": 12.388164037854889,
+  "samples": 317
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 155,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716,
+   "detect": 690
+  },
+  "stage_s": {
+   "diff": 2.464960191893624,
+   "ssim": 1.6548990081937518,
+   "detect": 16.288513759791385
+  }
+ }
+}

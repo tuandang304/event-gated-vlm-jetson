@@ -1,0 +1,842 @@
+{
+ "video": "2018-03-11.16-40-00.16-45-00.school.G330.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 183.9028155200067,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing on a basketball court, one of them is holding a basketball.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a gymnasium, interacting with chairs.",
+   "confidence": 0.9,
+   "timestamp": 10.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in an indoor setting, possibly a gymnasium or a similar venue, with their back to the camera.",
+   "confidence": 0.9,
+   "timestamp": 15.2
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing close to each other in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a gymnasium with chairs and bleachers in the background.",
+   "confidence": 0.9,
+   "timestamp": 20.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking across a gymnasium floor.",
+   "confidence": 0.9,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person standing on a basketball court",
+   "confidence": 0.9,
+   "timestamp": 36.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 40.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a basketball court, holding a chair.",
+   "confidence": 0.9,
+   "timestamp": 42.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a gymnasium, holding a blue object.",
+   "confidence": 0.9,
+   "timestamp": 44.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is pushing a cart with a large object on it across a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 48.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a line, possibly waiting or participating in an activity.",
+   "confidence": 0.9,
+   "timestamp": 50.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a gymnasium with a basket in their hand.",
+   "confidence": 0.9,
+   "timestamp": 54.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 58.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 60.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a basketball court, facing away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 62.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a basketball court, holding a basketball.",
+   "confidence": 0.9,
+   "timestamp": 65.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 68.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a line on a wooden floor, possibly in a gymnasium or indoor sports facility.",
+   "confidence": 0.9,
+   "timestamp": 91.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a basketball court, holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 93.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor, possibly in a gym or indoor facility.",
+   "confidence": 0.9,
+   "timestamp": 98.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor, possibly in a gym or indoor sports facility.",
+   "confidence": 0.9,
+   "timestamp": 101.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person is standing on a basketball court, holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person standing on a basketball court",
+   "confidence": 0.9,
+   "timestamp": 114.2
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 116.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, with one person in the foreground looking at a phone.",
+   "confidence": 0.9,
+   "timestamp": 119.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person in a purple sweater and dark pants is walking on a concrete surface.",
+   "confidence": 0.9,
+   "timestamp": 126.2
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 139.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a wooden floor, one in a dark jacket and the other in a blue jacket.",
+   "confidence": 0.9,
+   "timestamp": 144.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Three people are walking on a basketball court, with one person in the foreground and two in the background.",
+   "confidence": 0.9,
+   "timestamp": 155.8
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 171.6
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 181.8
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 183.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 196.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing near a table with a few items on it.",
+   "confidence": 0.9,
+   "timestamp": 207.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a basketball court, holding a water bottle.",
+   "confidence": 0.9,
+   "timestamp": 213.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing on a basketball court, holding a basketball.",
+   "confidence": 0.9,
+   "timestamp": 222.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "a person is standing on a basketball court",
+   "confidence": 0.9,
+   "timestamp": 231.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor, possibly in a gymnasium or similar indoor space.",
+   "confidence": 0.9,
+   "timestamp": 233.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 238.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing on a basketball court, one of them is facing the other.",
+   "confidence": 0.9,
+   "timestamp": 247.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 259.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing on a basketball court, possibly preparing for a game or practice.",
+   "confidence": 0.9,
+   "timestamp": 271.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 284.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor, possibly in a gymnasium or indoor sports facility.",
+   "confidence": 0.9,
+   "timestamp": 286.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a wooden floor, possibly in a gym or indoor sports facility.",
+   "confidence": 0.9,
+   "timestamp": 291.8
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "two individuals standing on a basketball court, one holding a white object and the other looking at a phone.",
+   "confidence": 0.9,
+   "timestamp": 299.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 5.0,
+   "t_issue": 6.6,
+   "latency_s": 2.67461955199542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.2,
+   "t_issue": 11.8,
+   "latency_s": 2.354768735996913,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.2,
+   "t_issue": 16.8,
+   "latency_s": 2.7446874559973367,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 19.6,
+   "latency_s": 2.4606412800058024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.4,
+   "t_issue": 22.0,
+   "latency_s": 2.472038623993285,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 23.0,
+   "t_issue": 25.4,
+   "latency_s": 2.263329216002603,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.2,
+   "t_issue": 37.8,
+   "latency_s": 2.132242783991387,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.2,
+   "t_issue": 41.8,
+   "latency_s": 2.161608927999623,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.8,
+   "t_issue": 44.4,
+   "latency_s": 2.3198495040123817,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.4,
+   "t_issue": 46.0,
+   "latency_s": 2.3589898880018154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.8,
+   "t_issue": 50.4,
+   "latency_s": 2.3490915519942064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.8,
+   "t_issue": 52.4,
+   "latency_s": 3.1561821439972846,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.8,
+   "t_issue": 56.4,
+   "latency_s": 2.401037119998364,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.2,
+   "t_issue": 59.8,
+   "latency_s": 2.1430152639950393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.6,
+   "t_issue": 62.2,
+   "latency_s": 2.116080352003337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.6,
+   "t_issue": 64.2,
+   "latency_s": 2.34626307200233,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.2,
+   "t_issue": 66.8,
+   "latency_s": 2.2743005759984953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.8,
+   "t_issue": 78.6,
+   "latency_s": 2.1493569599988405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 91.2,
+   "t_issue": 92.8,
+   "latency_s": 3.4719436159939505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.6,
+   "t_issue": 95.2,
+   "latency_s": 2.2445788479963085,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.6,
+   "t_issue": 100.2,
+   "latency_s": 2.405809663992841,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.4,
+   "t_issue": 103.0,
+   "latency_s": 2.4559309759933967,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 111.6,
+   "latency_s": 2.305412959991372,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.2,
+   "t_issue": 115.8,
+   "latency_s": 2.1155716159992153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.2,
+   "t_issue": 118.0,
+   "latency_s": 2.3771724160033045,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.6,
+   "t_issue": 121.2,
+   "latency_s": 3.4897102399991127,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.2,
+   "t_issue": 129.4,
+   "latency_s": 2.3921059200074524,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.4,
+   "t_issue": 139.8,
+   "latency_s": 2.6539470400020946,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.2,
+   "t_issue": 147.2,
+   "latency_s": 2.9763729280093685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.8,
+   "t_issue": 161.6,
+   "latency_s": 3.415601055996376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.6,
+   "t_issue": 172.6,
+   "latency_s": 2.629368895999505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.8,
+   "t_issue": 183.0,
+   "latency_s": 3.570807264011819,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.6,
+   "t_issue": 191.2,
+   "latency_s": 2.8754266559990356,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.2,
+   "t_issue": 199.4,
+   "latency_s": 2.234629919999861,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 207.8,
+   "t_issue": 209.6,
+   "latency_s": 2.359015391994035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.6,
+   "t_issue": 215.2,
+   "latency_s": 2.4327970879967324,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.8,
+   "t_issue": 224.4,
+   "latency_s": 2.5281261119962437,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 231.8,
+   "t_issue": 233.4,
+   "latency_s": 2.5456160320027266,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.6,
+   "t_issue": 235.2,
+   "latency_s": 2.8825543679995462,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.4,
+   "t_issue": 243.8,
+   "latency_s": 3.3866447680047713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.6,
+   "t_issue": 254.0,
+   "latency_s": 3.124692960001994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.6,
+   "t_issue": 264.2,
+   "latency_s": 3.088622591996682,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 271.4,
+   "t_issue": 274.6,
+   "latency_s": 3.372402143999352,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 280.0,
+   "latency_s": 2.9190618559950963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.8,
+   "t_issue": 286.4,
+   "latency_s": 2.601462143997196,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.8,
+   "t_issue": 288.4,
+   "latency_s": 2.586333632003516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 291.8,
+   "t_issue": 293.4,
+   "latency_s": 2.6536355200078106,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 299.4,
+   "t_issue": 300.2,
+   "latency_s": 3.319234623995726,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 323,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1492,
+   "detect": 1483
+  },
+  "stage_s": {
+   "diff": 2.372912832084694,
+   "ssim": 3.443465183736407,
+   "detect": 35.15714719973039
+  }
+ }
+}

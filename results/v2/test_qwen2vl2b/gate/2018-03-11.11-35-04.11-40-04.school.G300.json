@@ -1,0 +1,107 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 38.99521366399131,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "building",
+    "tree"
+   ],
+   "action": "none",
+   "description": "A car is parked on the street, with a building and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 113.2
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the left, a trash can on the right, a sidewalk in the middle, and some grass and a tree on the right.",
+   "confidence": 0.85,
+   "timestamp": 129.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a car.",
+   "confidence": 0.8,
+   "timestamp": 135.4
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 186.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 113.2,
+   "t_issue": 121.4,
+   "latency_s": 2.2326206080033444,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.6,
+   "t_issue": 131.2,
+   "latency_s": 2.7045198080013506,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.4,
+   "t_issue": 137.0,
+   "latency_s": 1.7534287039889023,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 189.0,
+   "latency_s": 3.0101624320086557,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 379.75620000000004,
+  "peak_ram_mb": 4990,
+  "mean_power_w": 10.099898936170213,
+  "samples": 188
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 795,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 2.246071135799866,
+   "ssim": 1.7983687358500902,
+   "detect": 11.480357535241637
+  }
+ }
+}

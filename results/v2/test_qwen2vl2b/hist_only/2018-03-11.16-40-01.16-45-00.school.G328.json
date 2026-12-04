@@ -1,0 +1,167 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 30.34860835201107,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "building",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked, a building in the background, and some trees in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "building",
+    "tree",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked, a building in the background, and some trees around. The sky is overcast.",
+   "confidence": 0.85,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions. The background features buildings and trees, indicating an urban setting.",
+   "confidence": 0.85,
+   "timestamp": 267.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "building",
+    "trees",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked, a building in the background, and some trees around. The sky is overcast.",
+   "confidence": 0.85,
+   "timestamp": 272.8
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions.",
+   "confidence": 0.85,
+   "timestamp": 279.6
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "building",
+    "tree",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked, a building in the background, and some trees around. The sky is overcast.",
+   "confidence": 0.85,
+   "timestamp": 284.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "building",
+    "trees",
+    "parking meter"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked, a building in the background, and some trees around. The sky is overcast.",
+   "confidence": 0.85,
+   "timestamp": 288.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 257.0,
+   "t_issue": 258.8,
+   "latency_s": 2.596270623995224,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 264.6,
+   "latency_s": 2.616993535979418,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.2,
+   "t_issue": 269.4,
+   "latency_s": 2.670455007988494,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.8,
+   "t_issue": 276.8,
+   "latency_s": 2.600092256005155,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.6,
+   "t_issue": 281.8,
+   "latency_s": 2.378865920007229,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 285.8,
+   "latency_s": 2.6010411199822556,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.2,
+   "t_issue": 289.8,
+   "latency_s": 2.616675167984795,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 419.82759999999996,
+  "peak_ram_mb": 5065,
+  "mean_power_w": 14.377657534246575,
+  "samples": 146
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 27,
+  "stage_runs": {
+   "hist": 1500
+  },
+  "stage_s": {
+   "hist": 0.6997908802004531
+  }
+ }
+}

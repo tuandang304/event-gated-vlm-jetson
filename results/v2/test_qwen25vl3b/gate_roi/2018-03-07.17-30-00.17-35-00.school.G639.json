@@ -1,0 +1,79 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 45.01356527999451,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white SUV is driving on a road, passing by a lamppost.",
+   "confidence": 0.9,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a snowy environment, holding a fishing rod.",
+   "confidence": 0.9,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on a sidewalk.",
+   "confidence": 0.9,
+   "timestamp": 232.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 2.4998837120074313,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 228.6,
+   "latency_s": 2.3638269119983306,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 235.0,
+   "latency_s": 2.1005704319977667,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 406.6144,
+  "peak_ram_mb": 6566,
+  "mean_power_w": 9.326018348623853,
+  "samples": 218
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 21,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 5.499076607855386,
+   "ssim": 5.519684256054461,
+   "detect": 10.05364038409607
+  }
+ }
+}

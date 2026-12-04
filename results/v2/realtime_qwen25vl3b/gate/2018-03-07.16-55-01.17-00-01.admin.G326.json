@@ -1,0 +1,176 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1376,
+ "dropped": 125,
+ "wall_s": 300.0238619840093,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a stairwell, with one person holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 68.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in a stairwell, one is holding a phone and the other is looking at a screen.",
+   "confidence": 0.9,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a door, holding a door handle.",
+   "confidence": 0.9,
+   "timestamp": 153.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking out of a building.",
+   "confidence": 0.9,
+   "timestamp": 170.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking down a hallway and entering a building.",
+   "confidence": 0.9,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway towards a door.",
+   "confidence": 0.9,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a room with tiled walls and a door with a window.",
+   "confidence": 0.9,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 68.4,
+   "latency_s": 3.5466828479984542,
+   "n_images": 1,
+   "t_done": 72.01275897600863
+  },
+  {
+   "t": 68.4,
+   "t_issue": 72.0,
+   "latency_s": 3.4732367679971503,
+   "n_images": 1,
+   "t_done": 75.72043046400358
+  },
+  {
+   "t": 72.0,
+   "t_issue": 75.8,
+   "latency_s": 3.1151490560005186,
+   "n_images": 1,
+   "t_done": 79.033732736003
+  },
+  {
+   "t": 153.8,
+   "t_issue": 157.2,
+   "latency_s": 2.8030971199914347,
+   "n_images": 1,
+   "t_done": 160.05584448001173
+  },
+  {
+   "t": 170.6,
+   "t_issue": 170.8,
+   "latency_s": 3.3997321920032846,
+   "n_images": 1,
+   "t_done": 174.26052560000971
+  },
+  {
+   "t": 170.8,
+   "t_issue": 174.4,
+   "latency_s": 3.3313880960049573,
+   "n_images": 1,
+   "t_done": 177.8257964800141
+  },
+  {
+   "t": 227.6,
+   "t_issue": 229.4,
+   "latency_s": 2.6442831680033123,
+   "n_images": 1,
+   "t_done": 232.05490224000823
+  },
+  {
+   "t": 261.0,
+   "t_issue": 266.6,
+   "latency_s": 3.082444415995269,
+   "n_images": 1,
+   "t_done": 269.73548416000267
+  }
+ ],
+ "power": {
+  "energy_j": 1779.0878,
+  "peak_ram_mb": 6470,
+  "mean_power_w": 6.122119064005505,
+  "samples": 1453
+ },
+ "gate": {
+  "frames": 1375,
+  "fired": 109,
+  "stage_runs": {
+   "diff": 1375,
+   "ssim": 242,
+   "detect": 241
+  },
+  "stage_s": {
+   "diff": 4.215518208176945,
+   "ssim": 1.0327659839967964,
+   "detect": 11.168215327954385
+  }
+ }
+}

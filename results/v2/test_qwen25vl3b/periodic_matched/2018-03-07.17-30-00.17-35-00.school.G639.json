@@ -1,0 +1,62 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "periodic:100.022",
+ "frames": 3,
+ "dropped": 0,
+ "wall_s": 20.651271488008206,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a brick wall and a metal plaque, with a paved path and a grassy area in the background.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on a road near a building.",
+   "confidence": 0.9,
+   "timestamp": 100.03333333333333
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a building's exterior with a sidewalk and steps leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 200.06666666666666
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.9647767360002035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.03333333333333,
+   "t_issue": 100.03333333333333,
+   "latency_s": 3.698225119995186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.06666666666666,
+   "t_issue": 200.06666666666666,
+   "latency_s": 3.549144224001793,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 303.0772,
+  "peak_ram_mb": 6569,
+  "mean_power_w": 15.306929292929293,
+  "samples": 99
+ },
+ "gate": null
+}

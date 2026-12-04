@@ -1,0 +1,147 @@
+{
+ "video": "2018-03-11.16-40-00.16-45-00.school.G330.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 0.9405459840054391,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 171.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 182.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 260.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly preparing for a game or event.",
+   "confidence": 0.9,
+   "timestamp": 267.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 276.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 163.0,
+   "t_issue": 164.6,
+   "latency_s": 3.2756031040044036,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.6,
+   "t_issue": 174.8,
+   "latency_s": 3.2501824960054364,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.2,
+   "t_issue": 185.4,
+   "latency_s": 3.252820192006766,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.6,
+   "t_issue": 262.4,
+   "latency_s": 3.1648962239996763,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.2,
+   "t_issue": 268.8,
+   "latency_s": 3.556493727999623,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.6,
+   "t_issue": 278.4,
+   "latency_s": 3.1570977280061925,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 33,
+  "stage_runs": {
+   "diff": 1501
+  },
+  "stage_s": {
+   "diff": 0.0016910399863263592
+  }
+ }
+}

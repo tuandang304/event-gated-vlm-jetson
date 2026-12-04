@@ -1,0 +1,5917 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "periodic:1",
+ "frames": 301,
+ "dropped": 0,
+ "wall_s": 849.1818816640007,
+ "records": [
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The floor is covered",
+   "confidence": 0.9,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The staircase has ",
+   "confidence": 0.99,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window,",
+   "confidence": 0.99,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white tiled wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The staircase has ",
+   "confidence": 0.9,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.99,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. There is a staircase leading up to the door.",
+   "confidence": 0.99,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.9,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. There is a staircase leading up to the door.",
+   "confidence": 0.99,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "steps"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The window allows a ",
+   "confidence": 0.99,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no movement or people visible.",
+   "confidence": 0.99,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.99,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is orange and has a sign on it. There is a staircase leading up to the door.",
+   "confidence": 0.99,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.9,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.9,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no movement or people visible.",
+   "confidence": 0.99,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 49.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 51.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "floor"
+   ],
+   "action": "none",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 53.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "floor"
+   ],
+   "action": "standing",
+   "description": "standing at the door",
+   "confidence": 0.99,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "No people or vehicles are visible in the image.",
+   "confidence": 0.5,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "No action is taking place in the image.",
+   "confidence": 0.5,
+   "timestamp": 57.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "banner"
+   ],
+   "action": "walking",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 61.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "woman",
+    "man",
+    "child",
+    "guard",
+    "guard"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 63.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "group of people standing at the entrance of a building",
+   "confidence": 0.99,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "entering",
+   "confidence": 0.99,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "grouping",
+   "description": "grouping",
+   "confidence": 0.99,
+   "timestamp": 67.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "entering",
+   "confidence": 0.99,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are standing around the door",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 71.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "looking at the door",
+   "confidence": 0.5,
+   "timestamp": 73.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "banner"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "wall"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banner"
+   ],
+   "action": "none",
+   "description": "No action is taking place in the image.",
+   "confidence": 0.99,
+   "timestamp": 77.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 79.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 81.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 83.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 87.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there are no people or vehicles visible in the image.",
+   "confidence": 0.99,
+   "timestamp": 89.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The floor is covered",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 91.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.9,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 99.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 101.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "floor"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 103.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 107.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 109.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 111.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 113.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 117.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 119.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. There is a staircase next to the door.",
+   "confidence": 0.99,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 121.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 123.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no movement or people visible.",
+   "confidence": 0.99,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 127.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it, a staircase, and a wall in the background.",
+   "confidence": 0.99,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 129.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it, a staircase with a railing, and a floor with tiles.",
+   "confidence": 0.99,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 133.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is orange and has a handle on it.",
+   "confidence": 0.99,
+   "timestamp": 137.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. There is a staircase to the right of the door.",
+   "confidence": 0.99,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 139.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 141.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 143.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is orange and has a handle on the right side. The window is rectangular and has a white frame. The door is located 1",
+   "confidence": 0.99,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 147.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 149.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing",
+    "floor"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The staircase has ",
+   "confidence": 0.99,
+   "timestamp": 151.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase"
+   ],
+   "action": "none",
+   "description": "a person is walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "banister"
+   ],
+   "action": "approaching",
+   "description": "approaching the door",
+   "confidence": 0.9,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "dog",
+    "person"
+   ],
+   "action": "none",
+   "description": "a dog and a person are present in the image",
+   "confidence": 0.5,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "door",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is open and leads to a stairway.",
+   "confidence": 0.9,
+   "timestamp": 157.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is open and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is open and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 159.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "a person is standing on the stairs",
+   "confidence": 0.99,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "ladder"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 161.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "person",
+    "dog",
+    "person",
+    "dog"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "two people",
+    "door",
+    "window",
+    "staircase",
+    "banister"
+   ],
+   "action": "entering",
+   "description": "entering the building",
+   "confidence": 0.9,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking into a building",
+   "confidence": 0.99,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "person",
+    "group of people",
+    "person",
+    "group of people"
+   ],
+   "action": "entering",
+   "description": "entering",
+   "confidence": 0.99,
+   "timestamp": 167.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "door",
+    "staircase",
+    "wall",
+    "floor"
+   ],
+   "action": "entering",
+   "description": "group of people entering",
+   "confidence": 0.99,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "woman",
+    "man",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "woman",
+    "man",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "wall",
+    "floor",
+    "staircase"
+   ],
+   "action": "entering",
+   "description": "entering the building",
+   "confidence": 0.99,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "two people",
+    "door",
+    "staircase",
+    "wall"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 173.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "wall"
+   ],
+   "action": "opening",
+   "description": "opening the door",
+   "confidence": 0.99,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "staircase"
+   ],
+   "action": "opening",
+   "description": "opening the door",
+   "confidence": 0.99,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "staircase"
+   ],
+   "action": "opening",
+   "description": "opening the door",
+   "confidence": 0.99,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "staircase"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 177.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "person"
+   ],
+   "action": "none",
+   "description": "The door is open and there is a window on the door.",
+   "confidence": 0.99,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "person"
+   ],
+   "action": "none",
+   "description": "The door is open and there is a window on the door.",
+   "confidence": 0.99,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. There is a staircase leading up to the door.",
+   "confidence": 0.99,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 187.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is located at the top of a staircase with a raf",
+   "confidence": 0.99,
+   "timestamp": 189.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "a closed door with a window on it",
+   "confidence": 0.99,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 191.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 193.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white walls and a staircase on the right side. The floor is covered in ",
+   "confidence": 0.5,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on the top half, a doormat in front, and a staircase on the right side.",
+   "confidence": 0.99,
+   "timestamp": 197.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The window allows ",
+   "confidence": 0.99,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on the top half, a doormat in front, and a staircase on the right side.",
+   "confidence": 0.99,
+   "timestamp": 199.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 201.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white walls and a staircase on the right side. The floor is covered in ",
+   "confidence": 0.5,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 203.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on top is at the center of the image. The door is framed by a white brick wall on the left and a white wall on the left",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 207.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 209.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 211.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the room.",
+   "confidence": 0.9,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 213.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is located at the top of a staircase with a red",
+   "confidence": 0.99,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "railing"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people inside the building.",
+   "confidence": 0.9,
+   "timestamp": 217.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 219.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The floor is covered",
+   "confidence": 0.9,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 221.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 223.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "woman",
+    "door",
+    "staircase",
+    "wall"
+   ],
+   "action": "walking",
+   "description": "woman walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "two people walking up the stairs",
+   "confidence": 0.99,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 231.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 233.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is located at the center of the image, with a t",
+   "confidence": 0.99,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 237.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 239.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.99,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 241.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it, a staircase, and a wall in the background.",
+   "confidence": 0.99,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no movement or people visible.",
+   "confidence": 0.99,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The door is",
+   "confidence": 0.99,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 249.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 251.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 253.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right and a f.",
+   "confidence": 0.9,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people around it.",
+   "confidence": 0.9,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 259.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "person"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible movement or people inside the building.",
+   "confidence": 0.99,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "woman",
+    "bag",
+    "water bottle"
+   ],
+   "action": "walking",
+   "description": "woman walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 261.0
+  },
+  {
+   "objects": [
+    "woman",
+    "bag",
+    "door",
+    "window",
+    "staircase"
+   ],
+   "action": "walking",
+   "description": "woman walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "woman",
+    "door",
+    "window",
+    "staircase",
+    "banana"
+   ],
+   "action": "walking",
+   "description": "woman walking up the stairs",
+   "confidence": 0.99,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "person",
+    "bag"
+   ],
+   "action": "walking",
+   "description": "person walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "floor"
+   ],
+   "action": "opening",
+   "description": "opening the door",
+   "confidence": 0.99,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase",
+    "fence"
+   ],
+   "action": "walking",
+   "description": "person walking",
+   "confidence": 0.99,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is open and there is a window on it.",
+   "confidence": 0.99,
+   "timestamp": 267.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on it. The door is positioned in the center of the image, with the window on the left side. The door",
+   "confidence": 0.99,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 269.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 271.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it.",
+   "confidence": 0.99,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white tiled wall.",
+   "confidence": 0.99,
+   "timestamp": 273.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 277.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "a closed door with a window on it",
+   "confidence": 0.99,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made,",
+   "confidence": 0.99,
+   "timestamp": 279.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on top is at the center of the image. To the right of the door, there is a staircase with orange handrails. The walls, ",
+   "confidence": 0.99,
+   "timestamp": 281.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The floor is covered",
+   "confidence": 0.9,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase leading upwards. The floor is covered",
+   "confidence": 0.9,
+   "timestamp": 283.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "banister",
+    "floor"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it.",
+   "confidence": 0.99,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on top is at the center of the image. The door is framed by a white brick wall on the left and a white wall on the left",
+   "confidence": 0.9,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "a closed door with a window on it",
+   "confidence": 0.99,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it.",
+   "confidence": 0.99,
+   "timestamp": 287.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor is made-",
+   "confidence": 0.99,
+   "timestamp": 289.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is located at the bottom of a staircase with a ",
+   "confidence": 0.55,
+   "timestamp": 291.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible activity or people in the image.",
+   "confidence": 0.99,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 293.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no movement or people visible.",
+   "confidence": 0.99,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it.",
+   "confidence": 0.99,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by two orange-colored metal bars. To",
+   "confidence": 0.99,
+   "timestamp": 297.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is flanked by a staircase on the right side and",
+   "confidence": 0.99,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a window on it. The door is located in a white brick wall.",
+   "confidence": 0.99,
+   "timestamp": 299.0
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "A closed wooden door with a glass window on top is at the center of the image. The door is framed by a white brick wall on the left and a white wall on the left",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.471474912017584,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 1.0,
+   "t_issue": 1.0,
+   "latency_s": 2.090192608011421,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.0821567999955732,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 3.0,
+   "t_issue": 3.0,
+   "latency_s": 2.578504512028303,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.206548896007007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.040439744014293,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 2.587747967976611,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 7.0,
+   "t_issue": 7.0,
+   "latency_s": 2.1011007679917384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.1035790400055703,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 9.0,
+   "latency_s": 2.6317770239838865,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 3.2443836480088066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 11.0,
+   "t_issue": 11.0,
+   "latency_s": 3.6033603200048674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 3.295214143989142,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 13.0,
+   "t_issue": 13.0,
+   "latency_s": 3.120029279991286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 3.0900696000026073,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.6668350720137823,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 2.9303870720032137,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 17.0,
+   "latency_s": 2.414813855983084,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 3.4255353280168492,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.0,
+   "t_issue": 19.0,
+   "latency_s": 3.6965775360004045,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.6045569280104246,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.0,
+   "t_issue": 21.0,
+   "latency_s": 3.3740794240147807,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.438513183995383,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 23.0,
+   "t_issue": 23.0,
+   "latency_s": 2.471449311997276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 2.51984051198815,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.807695839990629,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 3.2847519039933104,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 27.0,
+   "t_issue": 27.0,
+   "latency_s": 2.1886644159967545,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.411318783997558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.0,
+   "t_issue": 29.0,
+   "latency_s": 2.5927092480123974,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.5542267200071365,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.0,
+   "t_issue": 31.0,
+   "latency_s": 2.3824391039961483,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.2434700799931306,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.0,
+   "t_issue": 33.0,
+   "latency_s": 2.6836611200124025,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 2.5668101760093123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 3.0000272000033874,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 3.175410144001944,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 37.0,
+   "t_issue": 37.0,
+   "latency_s": 2.57358524799929,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 2.654695264005568,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 39.0,
+   "t_issue": 39.0,
+   "latency_s": 3.0654772160050925,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.491341343993554,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 41.0,
+   "t_issue": 41.0,
+   "latency_s": 2.5352559679886326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 3.291864511993481,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.0,
+   "t_issue": 43.0,
+   "latency_s": 3.2903196800034493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.193487007985823,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.434582783986116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.4938443200080656,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 47.0,
+   "t_issue": 47.0,
+   "latency_s": 3.0155789440032095,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 3.0872454079799354,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 49.0,
+   "t_issue": 49.0,
+   "latency_s": 2.346623871999327,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.432754015986575,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 51.0,
+   "t_issue": 51.0,
+   "latency_s": 2.31340294398251,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 1.8594138879852835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 53.0,
+   "t_issue": 53.0,
+   "latency_s": 2.3999388800002635,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 1.8298560640250798,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.340422431996558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.0118624000169802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 57.0,
+   "t_issue": 57.0,
+   "latency_s": 2.0698771519819275,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 2.309245696000289,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.0,
+   "t_issue": 59.0,
+   "latency_s": 2.1298226559883915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.426916288008215,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.0,
+   "t_issue": 61.0,
+   "latency_s": 2.452060095994966,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.1952400320151355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 63.0,
+   "t_issue": 63.0,
+   "latency_s": 2.3909100480086636,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.364945215987973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.427526751998812,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 2.2503012800007127,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.0,
+   "t_issue": 67.0,
+   "latency_s": 2.2958304960047826,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 2.270022336015245,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.0,
+   "t_issue": 69.0,
+   "latency_s": 2.1513545920024626,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.263370272004977,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.0,
+   "t_issue": 71.0,
+   "latency_s": 2.03723852802068,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.0219059199735057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.0,
+   "t_issue": 73.0,
+   "latency_s": 1.9919539200200234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.3835992960084695,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.3823879359988496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 1.8758264639764093,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.0,
+   "t_issue": 77.0,
+   "latency_s": 2.3080048320116475,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 2.9733862720022444,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.0,
+   "t_issue": 79.0,
+   "latency_s": 3.23893372801831,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.2790995840041433,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 81.0,
+   "t_issue": 81.0,
+   "latency_s": 2.7674664320074953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 3.188763071986614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.0,
+   "t_issue": 83.0,
+   "latency_s": 3.2886870400107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 2.3824630079907365,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 3.2754004160233308,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.463631519989576,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.0,
+   "t_issue": 87.0,
+   "latency_s": 3.345029696007259,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 3.272553920018254,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.0,
+   "t_issue": 89.0,
+   "latency_s": 2.399906815990107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.8049380159936845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 91.0,
+   "t_issue": 91.0,
+   "latency_s": 3.186266815988347,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.9418531520059332,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.0,
+   "t_issue": 93.0,
+   "latency_s": 3.0739750399952754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.729098336014431,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.454423807997955,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 2.6347626879869495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 97.0,
+   "latency_s": 2.675588256010087,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.5502453760127537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.0,
+   "t_issue": 99.0,
+   "latency_s": 3.2618288320081774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.657376351999119,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.0,
+   "t_issue": 101.0,
+   "latency_s": 2.6125951359863393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 3.3217241280071903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.0,
+   "t_issue": 103.0,
+   "latency_s": 3.1382438400178216,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 3.1078584639762994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 3.442717216006713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 3.3881790400191676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 107.0,
+   "t_issue": 107.0,
+   "latency_s": 2.559864959999686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.690379264007788,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 109.0,
+   "t_issue": 109.0,
+   "latency_s": 3.3380628480226733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 3.1483098239987157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.0,
+   "t_issue": 111.0,
+   "latency_s": 3.3078953599906527,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 3.4232750720111653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.0,
+   "t_issue": 113.0,
+   "latency_s": 3.093667200009804,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 3.2348460479988717,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.571782879997045,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 3.273280384019017,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 117.0,
+   "t_issue": 117.0,
+   "latency_s": 3.209278112015454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 2.56729452800937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.0,
+   "t_issue": 119.0,
+   "latency_s": 3.291320543998154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.674407615995733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 121.0,
+   "t_issue": 121.0,
+   "latency_s": 3.1930082559993025,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 3.3345870079938322,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.0,
+   "t_issue": 123.0,
+   "latency_s": 3.3366421760001685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 3.1058708160126116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.343833024002379,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 3.3394009600160643,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 127.0,
+   "t_issue": 127.0,
+   "latency_s": 3.0555188480066136,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.7713815360039007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.0,
+   "t_issue": 129.0,
+   "latency_s": 3.3632855680189095,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.5190413759846706,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 131.0,
+   "latency_s": 2.8657383999961894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 3.360979616001714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.0,
+   "t_issue": 133.0,
+   "latency_s": 3.089970272005303,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.7330694400006905,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 3.094324895995669,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 2.777227776008658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.0,
+   "t_issue": 137.0,
+   "latency_s": 2.8084837440110277,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 2.4175192640104797,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.0,
+   "t_issue": 139.0,
+   "latency_s": 3.2740881600184366,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.7962652160204016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.0,
+   "t_issue": 141.0,
+   "latency_s": 3.702108095982112,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 3.020617216010578,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 143.0,
+   "t_issue": 143.0,
+   "latency_s": 2.7195452159794513,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 3.4378473599790595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 3.560435936000431,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 3.527031231991714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 147.0,
+   "t_issue": 147.0,
+   "latency_s": 3.081220575986663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 3.621723711985396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.0,
+   "t_issue": 149.0,
+   "latency_s": 3.184723776008468,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.4545101760013495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 151.0,
+   "t_issue": 151.0,
+   "latency_s": 3.2243930559779983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 3.3156531200220343,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 153.0,
+   "latency_s": 2.315296736021992,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 2.1843891839962453,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 1.7995347839896567,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 2.0975735039974097,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 157.0,
+   "t_issue": 157.0,
+   "latency_s": 2.32864438398974,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 2.275819616013905,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 159.0,
+   "t_issue": 159.0,
+   "latency_s": 2.4403989760030527,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 1.958151552011259,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.0,
+   "t_issue": 161.0,
+   "latency_s": 2.375307359994622,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 1.6782692479901016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 163.0,
+   "latency_s": 1.8565215360140428,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.3812187199946493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.526826688001165,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.685056927992264,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 167.0,
+   "t_issue": 167.0,
+   "latency_s": 3.0402112960000522,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.9408297920017503,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 169.0,
+   "latency_s": 2.336198783974396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.418567136017373,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.0,
+   "t_issue": 171.0,
+   "latency_s": 2.484303295990685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.399382528004935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.0,
+   "t_issue": 173.0,
+   "latency_s": 2.257954944012454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.3528952639899217,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.1562582080077846,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.165222112002084,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.0,
+   "t_issue": 177.0,
+   "latency_s": 2.222816639987286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.565192032023333,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 179.0,
+   "latency_s": 2.5430500159855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.8200013440218754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 181.0,
+   "latency_s": 3.3227180159883574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 3.4383159359858837,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 183.0,
+   "latency_s": 2.805121343990322,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.9461353280057665,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 3.4778510720061604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 3.1367701120034326,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 187.0,
+   "t_issue": 187.0,
+   "latency_s": 4.851695104007376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 3.5418700159934815,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 189.0,
+   "t_issue": 189.0,
+   "latency_s": 3.0536116160219535,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.2498743039905094,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 191.0,
+   "t_issue": 191.0,
+   "latency_s": 2.461959615990054,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 3.012605664000148,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 193.0,
+   "t_issue": 193.0,
+   "latency_s": 2.269874847988831,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.964368192013353,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 5.450011103996076,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 6.96345487999497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 197.0,
+   "t_issue": 197.0,
+   "latency_s": 6.360618751990842,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 2.691938591975486,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 199.0,
+   "t_issue": 199.0,
+   "latency_s": 2.4399104960029945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.7586233920010272,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 201.0,
+   "t_issue": 201.0,
+   "latency_s": 2.033838912000647,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 2.8273584640119225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.0,
+   "t_issue": 203.0,
+   "latency_s": 2.2457969920069445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.754272000020137,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.6883753920265008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 2.763654079986736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 207.0,
+   "t_issue": 207.0,
+   "latency_s": 2.2550759040168487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 2.6585224959999323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.0,
+   "t_issue": 209.0,
+   "latency_s": 2.6797228479990736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.7510641279804986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 211.0,
+   "t_issue": 211.0,
+   "latency_s": 2.6839695039961953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 2.1066106559883337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.0,
+   "t_issue": 213.0,
+   "latency_s": 2.7022104320058133,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.694333663996076,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.626323520002188,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.773597471998073,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 217.0,
+   "t_issue": 217.0,
+   "latency_s": 2.401050143991597,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 3.8395878080045804,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 219.0,
+   "t_issue": 219.0,
+   "latency_s": 2.3623471360187978,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 3.4702913599903695,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.0,
+   "t_issue": 221.0,
+   "latency_s": 3.271196671994403,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.744193535996601,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 223.0,
+   "t_issue": 223.0,
+   "latency_s": 2.434628832008457,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.919074368022848,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 3.5544121919956524,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 1.5910253759939224,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 227.0,
+   "latency_s": 1.863781824009493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 1.693756927998038,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 229.0,
+   "latency_s": 2.7587563520064577,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.1919663680018857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 231.0,
+   "t_issue": 231.0,
+   "latency_s": 2.7103246079932433,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 2.756505888013635,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.0,
+   "t_issue": 233.0,
+   "latency_s": 2.6808972799917683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 2.6923368319985457,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.7248907200118992,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 2.678354528005002,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 237.0,
+   "t_issue": 237.0,
+   "latency_s": 2.7634591999812983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 2.728402175998781,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 239.0,
+   "t_issue": 239.0,
+   "latency_s": 2.111204576009186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.1116504319943488,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 241.0,
+   "t_issue": 241.0,
+   "latency_s": 2.7542565439944156,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 2.268378495995421,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 243.0,
+   "latency_s": 2.0552111680153757,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 2.265630847978173,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.2552616320026573,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 2.748088927997742,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 247.0,
+   "latency_s": 2.6646289599884767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.261621184006799,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.0,
+   "t_issue": 249.0,
+   "latency_s": 2.784105344006093,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.065905504015973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.0,
+   "t_issue": 251.0,
+   "latency_s": 2.749401887995191,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 2.734081887989305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 253.0,
+   "t_issue": 253.0,
+   "latency_s": 2.2668336000060663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 2.725752479978837,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.7472815360233653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 2.68418886399013,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.0,
+   "t_issue": 257.0,
+   "latency_s": 2.090189823997207,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 3.066743231989676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.0,
+   "t_issue": 259.0,
+   "latency_s": 3.3086592000036035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.7862129919813015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 261.0,
+   "latency_s": 2.2083361920085736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 2.243567967991112,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 263.0,
+   "latency_s": 2.5652807359874714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 1.9000857920036651,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.4958188159798738,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 2.467589184001554,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.0,
+   "t_issue": 267.0,
+   "latency_s": 2.4984398399828933,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 3.322373343980871,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 269.0,
+   "t_issue": 269.0,
+   "latency_s": 3.703748224012088,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.7757671359868255,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 271.0,
+   "t_issue": 271.0,
+   "latency_s": 3.4716491200088058,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 2.4123937920085154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.0,
+   "t_issue": 273.0,
+   "latency_s": 2.7150334719917737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 3.289596128015546,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.7633544959826395,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 3.279940991982585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.0,
+   "t_issue": 277.0,
+   "latency_s": 3.014942751993658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 2.4556255680217873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.0,
+   "t_issue": 279.0,
+   "latency_s": 3.390748224017443,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 3.2719347839883994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.0,
+   "t_issue": 281.0,
+   "latency_s": 3.230341023998335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 2.9894842880021315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.0,
+   "t_issue": 283.0,
+   "latency_s": 3.1275824640179053,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 2.509324992017355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 3.2909964800055604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 2.502428128005704,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 287.0,
+   "t_issue": 287.0,
+   "latency_s": 2.3813762560021132,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 3.1300317760033067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 289.0,
+   "t_issue": 289.0,
+   "latency_s": 3.31361430400284,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 3.218013183999574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 291.0,
+   "t_issue": 291.0,
+   "latency_s": 3.416672863997519,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 2.3567918080079835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 293.0,
+   "t_issue": 293.0,
+   "latency_s": 2.697060223988956,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 3.2205560640140902,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.4469972799997777,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 2.405761183996219,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 297.0,
+   "t_issue": 297.0,
+   "latency_s": 3.165652543975739,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 3.102187328011496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 299.0,
+   "t_issue": 299.0,
+   "latency_s": 2.784542879991932,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 3.3082488639920484,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 15295.119399999998,
+  "peak_ram_mb": 6185,
+  "mean_power_w": 18.557533851007037,
+  "samples": 4121
+ },
+ "gate": null
+}

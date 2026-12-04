@@ -1,0 +1,84 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 44.95049683199613,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building.",
+   "confidence": 0.9,
+   "timestamp": 232.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 3.7679961280082352,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 228.6,
+   "latency_s": 4.396135775998118,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 235.0,
+   "latency_s": 3.816626367988647,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 464.8476,
+  "peak_ram_mb": 6628,
+  "mean_power_w": 10.710774193548387,
+  "samples": 217
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 21,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 0.767159615556011,
+   "ssim": 5.609991360077402,
+   "detect": 10.092339167953469
+  }
+ }
+}

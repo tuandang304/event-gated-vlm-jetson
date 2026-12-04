@@ -1,0 +1,2504 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "periodic:2",
+ "frames": 150,
+ "dropped": 0,
+ "wall_s": 291.1343306879862,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "car",
+    "bike",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.99,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving down the road",
+   "confidence": 0.99,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "none",
+   "confidence": 1.0,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 1.0,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 1.0,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving down the road",
+   "confidence": 0.9,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving down the road",
+   "confidence": 0.9,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a car is driving down the road",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 0.9,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "no people or cars are visible",
+   "confidence": 1.0,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "no people or cars are visible",
+   "confidence": 1.0,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "no people or cars are visible",
+   "confidence": 1.0,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "a car driving on the road",
+    "a car parked on the side of the road"
+   ],
+   "action": "none",
+   "description": "two people walking on the sidewalk",
+   "confidence": 1.0,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "a person walking a car",
+   "confidence": 0.9,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "a person walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "a person is riding a bike",
+   "confidence": 0.9,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "a person walking",
+   "confidence": 0.9,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two cars",
+    "one person walking on the sidewalk",
+    "one person walking on the sidewalk",
+    "one person walking on the sidewalk"
+   ],
+   "action": "none",
+   "description": "two people walking on the sidewalk",
+   "confidence": 1.0,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "a car driving on the road",
+    "a car parked on the side of the road"
+   ],
+   "action": "none",
+   "description": "two people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "two people walking on the sidewalk",
+    "two cars in the parking lot",
+    "two cars driving on the road"
+   ],
+   "action": "none",
+   "description": "two people walking on the sidewalk",
+   "confidence": 1.0,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "two people walking on the sidewalk",
+   "confidence": 0.9,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "none",
+   "confidence": 1.0,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car",
+    "tree"
+   ],
+   "action": "none",
+   "description": "a car is driving on the road",
+   "confidence": 0.9,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "none",
+   "confidence": 1.0,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 0.0,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.9,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "no cars, people or bicycles are visible",
+   "confidence": 0.99,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.99,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 0.9,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 1.0,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.9,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.9,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "no vehicles or people are visible",
+   "confidence": 0.9,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.9,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "no cars, trucks, bicycles, or pedestrians are visible",
+   "confidence": 0.99,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.99,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 0.99,
+   "timestamp": 298.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.441357888019411,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 1.4752245119889267,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 1.692659584019566,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 1.9578897279861849,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 1.530606751999585,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 1.5842503680032678,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 1.8025411200069357,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 1.4656268479884602,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 1.3235278720094357,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 1.4284785600029863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 1.799444575997768,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 1.4280613439914305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 1.6097776959941257,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.1472309439850505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.2366353920078836,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 1.5875454719935078,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.1992491199926008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 1.9615624640136957,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 1.7785505919891875,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 1.9064166080206633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 1.824741376010934,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 1.3594559360062703,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 1.5933953600178938,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 1.771652064024238,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 1.5805298880150076,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 1.4257379200134892,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 1.552167935995385,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 1.7838967360148672,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.1850597120064776,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 1.4088962560053915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 1.7225841599865817,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.0082860160036944,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 1.6757623679877724,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 1.48838937599794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 1.917732480011182,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 1.336955359991407,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.1444655359955505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 1.9785089279757813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 1.3101566080003977,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 1.4208227839844767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 1.4734614399785642,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 1.5448015359870624,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 1.9866034879814833,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 1.5436736319970805,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 1.7668036480026785,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 1.9609283519966993,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.1312176320061553,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 1.532290720002493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 1.396997759991791,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 1.2797530239913613,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 1.5799415679939557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 2.022268768021604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 1.921462623984553,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 1.921014304010896,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 1.932834752020426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.020026432001032,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 2.5318024959997274,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 2.002891167998314,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 1.9868820160045289,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 1.3399198719998822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 1.8719908159982879,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 1.970694111980265,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 2.036173216009047,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 1.7635301759873983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.777241824020166,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 1.9564018240198493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 2.5088980160071515,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 1.6291220800194424,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 2.481434591987636,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 2.2380107200006023,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.592120799992699,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 1.5557776639761869,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 2.0807126400177367,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 2.0438033280079253,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 2.016782623977633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 1.529981312021846,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 1.975637919997098,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 1.9791873920185026,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 2.004107935994398,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 1.9950651199906133,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.0000796479871497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 1.7758142719976604,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.0321864639990963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.0019415360002313,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.034970975975739,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.1292567680065986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.155358047981281,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.26312716800021,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.2526100480172317,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.1489044160116464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 1.6099727999826428,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 1.5267163520038594,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 1.5547313599963672,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 2.149187808012357,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 1.6802190399903338,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.798502688005101,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 1.8787862719909754,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.008184895996237,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 1.8186930240190122,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 1.7341819200082682,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 3.3483530239900574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 1.6752408320026007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 1.9036217920074705,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 1.866835616005119,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 1.7363755840051454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 1.5077366720070131,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 2.5565147520101164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.28639900800772,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 1.9816363840072881,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 2.3990952000021935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 1.932437855983153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.1988516160054132,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.2249473920091987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 2.158073760016123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 2.1776691519771703,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 1.6534740480128676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 1.5056454720033798,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 1.2569111680204514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 1.2426035839889664,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 1.240458624000894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 1.8920903359830845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 1.67078688001493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 1.6248981440148782,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 1.7942250240012072,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 1.8809919360210188,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 1.6202049920102581,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 1.6364939519844484,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 1.7458878400211688,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 1.802791744004935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 1.7882044480065815,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 1.814534912002273,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 1.7568028479872737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 1.7452329600055236,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 1.8116889919911046,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 1.7456858880177606,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 1.798963487992296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 1.7803867839975283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 1.7988866560044698,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 1.8546441920043435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 1.8926882880041376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 1.674544479988981,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 1.7229742400231771,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 1.7870050240017008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 1.7069131199968979,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 1.6924916160060093,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 1.8066085439932067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 1.9252858879917767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 2.0536060800077394,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 1.9334917119995225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 1.894811807986116,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 5211.7937999999995,
+  "peak_ram_mb": 6258,
+  "mean_power_w": 18.442299363057327,
+  "samples": 1413
+ },
+ "gate": null
+}

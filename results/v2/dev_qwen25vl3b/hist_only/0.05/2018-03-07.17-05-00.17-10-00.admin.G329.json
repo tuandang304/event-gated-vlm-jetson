@@ -1,0 +1,117 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.admin.G329.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 15.543476192004164,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway with a staircase to their right.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway in a building.",
+   "confidence": 0.9,
+   "timestamp": 137.6
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A staircase with a red railing and a hallway with a white wall and a window in the background.",
+   "confidence": 1.0,
+   "timestamp": 210.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 10.0,
+   "t_issue": 13.0,
+   "latency_s": 2.6795198719919426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 17.6,
+   "latency_s": 2.514366688003065,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 20.6,
+   "latency_s": 2.2116026880103163,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.6,
+   "t_issue": 143.6,
+   "latency_s": 2.503392063998035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 209.6,
+   "latency_s": 2.20547292799165,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 211.6,
+   "latency_s": 2.463682304005488,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 24,
+  "stage_runs": {
+   "hist": 1499
+  },
+  "stage_s": {
+   "hist": 0.00215321610448882
+  }
+ }
+}

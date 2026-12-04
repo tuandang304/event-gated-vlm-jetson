@@ -1,0 +1,146 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 32.233686335996026,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk leading to the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 31.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grassy area and a sidewalk leading to the parking lot.",
+   "confidence": 0.85,
+   "timestamp": 87.4
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 126.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "parking",
+   "description": "A car is parked in a parking lot with grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 149.6
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a trash can.",
+   "confidence": 0.85,
+   "timestamp": 163.2
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars parked on the grass, a sidewalk, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 235.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 31.2,
+   "t_issue": 37.8,
+   "latency_s": 2.500368543987861,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.4,
+   "t_issue": 93.0,
+   "latency_s": 2.4004324800043833,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.2,
+   "t_issue": 131.6,
+   "latency_s": 2.4567472000198904,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.6,
+   "t_issue": 154.0,
+   "latency_s": 2.2923228800063953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.2,
+   "t_issue": 170.2,
+   "latency_s": 2.3891487039800268,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 240.4,
+   "latency_s": 2.459984799992526,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 392.2342,
+  "peak_ram_mb": 5076,
+  "mean_power_w": 12.652716129032259,
+  "samples": 155
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 143,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.174941312376177
+  }
+ }
+}

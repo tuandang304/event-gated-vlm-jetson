@@ -1,0 +1,91 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 44.30642870400334,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 185.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "detected",
+   "description": "",
+   "confidence": 1.0,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.0,
+   "t_issue": 42.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.4,
+   "t_issue": 190.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 0.0,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 331.4718,
+  "peak_ram_mb": 2333,
+  "mean_power_w": 7.744668224299065,
+  "samples": 214
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "detect": 1501
+  },
+  "stage_s": {
+   "detect": 32.34455148817506
+  }
+ }
+}

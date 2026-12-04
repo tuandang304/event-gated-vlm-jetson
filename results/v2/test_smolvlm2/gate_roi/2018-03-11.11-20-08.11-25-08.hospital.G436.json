@@ -1,0 +1,151 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 53.54634931200417,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A black minivan is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "a maroon SUV is driving on the road",
+   "confidence": 0.99,
+   "timestamp": 196.4
+  },
+  {
+   "objects": [
+    "car",
+    "minivan"
+   ],
+   "action": "driving",
+   "description": "passing by a building",
+   "confidence": 0.9,
+   "timestamp": 209.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "two people are standing next to a car",
+   "confidence": 0.9,
+   "timestamp": 240.8
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "two people walking by the cars",
+   "confidence": 0.9,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "two cars parked in front of a building",
+   "confidence": 0.9,
+   "timestamp": 250.6
+  },
+  {
+   "objects": [
+    "SUV",
+    "SUV"
+   ],
+   "action": "none",
+   "description": "two SUVs driving down the road",
+   "confidence": 0.9,
+   "timestamp": 261.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 2.0,
+   "latency_s": 1.8313533439941239,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.4,
+   "t_issue": 198.8,
+   "latency_s": 1.7507362239994109,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.6,
+   "t_issue": 211.2,
+   "latency_s": 1.7571561280055903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.8,
+   "t_issue": 242.4,
+   "latency_s": 1.7695056320226286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 244.6,
+   "latency_s": 1.8323484159773216,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.6,
+   "t_issue": 252.2,
+   "latency_s": 1.7339718079892918,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.6,
+   "t_issue": 263.2,
+   "latency_s": 1.763197216001572,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 530.3208,
+  "peak_ram_mb": 5027,
+  "mean_power_w": 10.237853281853281,
+  "samples": 259
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 11,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 1290,
+   "detect": 889
+  },
+  "stage_s": {
+   "diff": 2.251149888150394,
+   "ssim": 2.94790051158634,
+   "detect": 22.15255756789702
+  }
+ }
+}

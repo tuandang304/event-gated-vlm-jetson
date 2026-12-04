@@ -1,0 +1,346 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 77.18560198399064,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row.",
+   "confidence": 1.0,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black SUV is parked on the side of a road.",
+   "confidence": 0.9,
+   "timestamp": 50.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black SUV is parked on a paved surface.",
+   "confidence": 1.0,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A row of parked cars in a parking lot.",
+   "confidence": 1.0,
+   "timestamp": 74.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A silver car is driving on a road.",
+   "confidence": 0.9,
+   "timestamp": 84.4
+  },
+  {
+   "objects": [
+    "red truck",
+    "black SUV"
+   ],
+   "action": "none",
+   "description": "A red truck and a black SUV are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 89.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row on a paved surface.",
+   "confidence": 0.9,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A red car is driving on a wet road, possibly during a rainstorm.",
+   "confidence": 0.9,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A car is driving on a road next to a sidewalk and a bench.",
+   "confidence": 0.9,
+   "timestamp": 137.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A light blue car is driving on a road.",
+   "confidence": 0.9,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, with one car moving towards the camera.",
+   "confidence": 0.9,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A row of parked cars in a parking lot with a construction vehicle in the background.",
+   "confidence": 0.9,
+   "timestamp": 185.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row, with the middle car slightly ahead of the other two.",
+   "confidence": 0.9,
+   "timestamp": 202.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A dark-colored car is parked on the side of a road.",
+   "confidence": 1.0,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A dark-colored car is parked on the side of a road.",
+   "confidence": 0.9,
+   "timestamp": 235.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row on a paved surface, with the middle car slightly ahead of the other two.",
+   "confidence": 0.9,
+   "timestamp": 251.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A car is driving on a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "red truck",
+    "black SUV",
+    "stop sign"
+   ],
+   "action": "none",
+   "description": "A red truck and a black SUV are parked in a parking lot next to a stop sign.",
+   "confidence": 0.9,
+   "timestamp": 284.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "t_issue": 10.6,
+   "latency_s": 2.505326528000296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.6,
+   "t_issue": 52.2,
+   "latency_s": 2.3859215999982553,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 61.4,
+   "latency_s": 2.8318262079992564,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.6,
+   "t_issue": 76.4,
+   "latency_s": 2.819756352007971,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.4,
+   "t_issue": 86.0,
+   "latency_s": 2.5066315199946985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.2,
+   "t_issue": 91.6,
+   "latency_s": 2.7320714880042942,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.4,
+   "t_issue": 108.2,
+   "latency_s": 2.689297215998522,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 2.460044191990164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.6,
+   "t_issue": 139.2,
+   "latency_s": 2.4623182720097248,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 155.6,
+   "latency_s": 2.4394568639982026,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.8,
+   "t_issue": 172.4,
+   "latency_s": 3.5288178240007255,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.8,
+   "t_issue": 189.0,
+   "latency_s": 3.1534573120006826,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.6,
+   "t_issue": 205.2,
+   "latency_s": 3.041809888003627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 221.6,
+   "latency_s": 2.3530111360014416,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.8,
+   "t_issue": 237.4,
+   "latency_s": 2.296421727995039,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.4,
+   "t_issue": 253.2,
+   "latency_s": 3.0437903359998018,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 270.0,
+   "latency_s": 3.242381888005184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 286.6,
+   "latency_s": 3.0698852479981724,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 1138.801,
+  "peak_ram_mb": 6575,
+  "mean_power_w": 15.22461229946524,
+  "samples": 374
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 67,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 342,
+   "detect": 316
+  },
+  "stage_s": {
+   "diff": 2.6899187203671318,
+   "ssim": 0.7851379201601958,
+   "detect": 7.657309056012309
+  }
+ }
+}

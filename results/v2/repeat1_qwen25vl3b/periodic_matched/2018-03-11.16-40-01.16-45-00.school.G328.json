@@ -1,0 +1,38 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "periodic:300.033",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 11.29761270400195,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a row of parked cars in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.412273951995303,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 144.0792,
+  "peak_ram_mb": 6555,
+  "mean_power_w": 13.340666666666666,
+  "samples": 54
+ },
+ "gate": null
+}

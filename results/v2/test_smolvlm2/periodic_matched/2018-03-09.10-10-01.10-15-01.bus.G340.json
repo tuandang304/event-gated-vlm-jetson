@@ -1,0 +1,145 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "periodic:42.886",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 24.68570441598422,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 42.9
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 85.8
+  },
+  {
+   "objects": [
+    "white car",
+    "red car",
+    "black car",
+    "gray car",
+    "yellow car"
+   ],
+   "action": "none",
+   "description": "white car",
+   "confidence": 0.99,
+   "timestamp": 128.66666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 171.56666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 214.43333333333334
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 257.3333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.7748000640131067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.9,
+   "t_issue": 42.9,
+   "latency_s": 1.7467522560036741,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.8,
+   "t_issue": 85.8,
+   "latency_s": 1.8690171519992873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.66666666666666,
+   "t_issue": 128.66666666666666,
+   "latency_s": 2.056983296002727,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.56666666666666,
+   "t_issue": 171.56666666666666,
+   "latency_s": 2.09811164799612,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.43333333333334,
+   "t_issue": 214.43333333333334,
+   "latency_s": 1.7547590079775546,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.3333333333333,
+   "t_issue": 257.3333333333333,
+   "latency_s": 2.400845920026768,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 360.37359999999995,
+  "peak_ram_mb": 5003,
+  "mean_power_w": 15.141747899159663,
+  "samples": 119
+ },
+ "gate": null
+}

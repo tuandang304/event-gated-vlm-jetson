@@ -1,0 +1,81 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 41.813895264000166,
+ "records": [
+  {
+   "objects": [
+    "white SUV",
+    "gray sedan"
+   ],
+   "action": "none",
+   "description": "white SUV",
+   "confidence": 0.9,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person walking",
+   "confidence": 0.99,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "two people walking on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 232.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 1.7539862400153652,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 228.6,
+   "latency_s": 1.6406550080282614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 235.0,
+   "latency_s": 1.7349591359961778,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 362.4974,
+  "peak_ram_mb": 5012,
+  "mean_power_w": 8.972707920792079,
+  "samples": 202
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 21,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 5.359566080558579,
+   "ssim": 5.441526848153444,
+   "detect": 10.072508383862441
+  }
+ }
+}

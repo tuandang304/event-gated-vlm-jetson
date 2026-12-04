@@ -1,0 +1,144 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 38.15321993599355,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in front of a building.",
+   "confidence": 0.9,
+   "timestamp": 31.2
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking near a row of parked cars in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 87.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked and a person walking in the distance.",
+   "confidence": 0.8,
+   "timestamp": 126.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a grassy area in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 149.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 163.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a person walking in the distance.",
+   "confidence": 0.8,
+   "timestamp": 235.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 31.2,
+   "t_issue": 37.8,
+   "latency_s": 3.655294623997179,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.4,
+   "t_issue": 93.0,
+   "latency_s": 2.8986517440062016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.2,
+   "t_issue": 131.6,
+   "latency_s": 3.395677087988588,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.6,
+   "t_issue": 154.0,
+   "latency_s": 3.5318409920000704,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.2,
+   "t_issue": 170.2,
+   "latency_s": 3.174264064000454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 240.4,
+   "latency_s": 3.5295898240001407,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 519.1196,
+  "peak_ram_mb": 6620,
+  "mean_power_w": 14.106510869565218,
+  "samples": 184
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 143,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.176034495860222
+  }
+ }
+}

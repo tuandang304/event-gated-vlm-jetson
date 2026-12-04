@@ -1,0 +1,89 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 42.76077964800061,
+ "records": [
+  {
+   "objects": [
+    "white car",
+    "person",
+    "tree"
+   ],
+   "action": "none",
+   "description": "a white car is parked on the street",
+   "confidence": 0.99,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two cars",
+    "a truck",
+    "a bicycle",
+    "a motorcycle"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.99,
+   "timestamp": 232.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 2.218134591996204,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 228.6,
+   "latency_s": 2.4444759679900017,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 235.0,
+   "latency_s": 2.3776569600158837,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 398.23859999999996,
+  "peak_ram_mb": 5043,
+  "mean_power_w": 9.619289855072465,
+  "samples": 207
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 21,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 5.271550399571424,
+   "ssim": 5.358372191723902,
+   "detect": 9.969081440212904
+  }
+ }
+}

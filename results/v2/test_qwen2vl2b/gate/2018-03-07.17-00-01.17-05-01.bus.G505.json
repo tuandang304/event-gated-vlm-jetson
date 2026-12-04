@@ -1,0 +1,371 @@
+{
+ "video": "2018-03-07.17-00-01.17-05-01.bus.G505.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 75.36115350399632,
+ "records": [
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are standing near a bus.",
+   "confidence": 0.8,
+   "timestamp": 12.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are getting off a bus.",
+   "confidence": 0.8,
+   "timestamp": 19.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a sidewalk near a bus.",
+   "confidence": 0.8,
+   "timestamp": 29.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are boarding a bus.",
+   "confidence": 0.8,
+   "timestamp": 43.2
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are getting off a bus.",
+   "confidence": 0.8,
+   "timestamp": 46.6
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are getting off a bus and walking around.",
+   "confidence": 0.8,
+   "timestamp": 59.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a bus and two people standing near a concrete structure with pillars.",
+   "confidence": 0.85,
+   "timestamp": 67.2
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking towards a bus.",
+   "confidence": 0.8,
+   "timestamp": 74.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 79.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A bus is parked at a bus stop with several people standing around it.",
+   "confidence": 0.85,
+   "timestamp": 96.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are standing near a bus at a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 99.4
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A bus is parked at a bus stop with a person walking towards it.",
+   "confidence": 0.85,
+   "timestamp": 116.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "People are standing near a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 123.8
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A person is standing on a platform with a bus in the background.",
+   "confidence": 0.8,
+   "timestamp": 140.6
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "A bus is parked in a parking lot with a person standing near it.",
+   "confidence": 0.8,
+   "timestamp": 154.2
+  },
+  {
+   "objects": [
+    "bus",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A person is walking towards a bus at a bus stop.",
+   "confidence": 0.8,
+   "timestamp": 228.8
+  },
+  {
+   "objects": [
+    "bus",
+    "car",
+    "parking meter",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a bus parked at a bus stop with a car and a parking meter nearby. The scene appears to be outdoors, possibly in a parking lot or a bus terminal.",
+   "confidence": 0.85,
+   "timestamp": 285.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 12.4,
+   "t_issue": 14.0,
+   "latency_s": 2.1034483200055547,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.4,
+   "t_issue": 25.6,
+   "latency_s": 2.1113916799949948,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.8,
+   "t_issue": 36.2,
+   "latency_s": 2.16931801600731,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.2,
+   "t_issue": 46.4,
+   "latency_s": 2.0590456959907897,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.6,
+   "t_issue": 56.6,
+   "latency_s": 2.09053583999048,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.8,
+   "t_issue": 63.8,
+   "latency_s": 2.1211000320035964,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.2,
+   "t_issue": 68.8,
+   "latency_s": 2.3309523520001676,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.4,
+   "t_issue": 79.4,
+   "latency_s": 2.0926778559805825,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.4,
+   "t_issue": 81.0,
+   "latency_s": 2.06406425597379,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.8,
+   "t_issue": 99.2,
+   "latency_s": 2.291825376014458,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.4,
+   "t_issue": 108.0,
+   "latency_s": 2.249704128014855,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.8,
+   "t_issue": 123.2,
+   "latency_s": 2.372744896012591,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.8,
+   "t_issue": 130.8,
+   "latency_s": 2.170884480001405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.6,
+   "t_issue": 145.6,
+   "latency_s": 2.3212812159908935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.2,
+   "t_issue": 155.8,
+   "latency_s": 2.316065183986211,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.8,
+   "t_issue": 234.0,
+   "latency_s": 2.2664000320073683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.6,
+   "t_issue": 287.2,
+   "latency_s": 2.8701167359831743,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 893.2700000000001,
+  "peak_ram_mb": 4873,
+  "mean_power_w": 12.236575342465754,
+  "samples": 365
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 226,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 824,
+   "detect": 792
+  },
+  "stage_s": {
+   "diff": 2.3918184319336433,
+   "ssim": 1.881649728573393,
+   "detect": 19.355396768660285
+  }
+ }
+}

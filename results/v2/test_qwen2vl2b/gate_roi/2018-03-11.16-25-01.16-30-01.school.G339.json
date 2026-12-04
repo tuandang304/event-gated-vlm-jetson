@@ -1,0 +1,357 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 62.29806233601994,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row on a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "A black SUV is driving on a road.",
+   "confidence": 0.85,
+   "timestamp": 50.6
+  },
+  {
+   "objects": [
+    "Jeep SUV",
+    "license plate"
+   ],
+   "action": "none",
+   "description": "A black Jeep SUV with a license plate is parked on a paved surface.",
+   "confidence": 0.85,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars and a truck are parked in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 74.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver Hyundai Sonata is parked on a grassy area.",
+   "confidence": 0.85,
+   "timestamp": 84.4
+  },
+  {
+   "objects": [
+    "red truck",
+    "black car",
+    "stop sign"
+   ],
+   "action": "none",
+   "description": "A red truck is driving on a road, with a black car and a stop sign nearby.",
+   "confidence": 0.85,
+   "timestamp": 89.2
+  },
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row on a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "driving",
+   "description": "A red car is driving on a road.",
+   "confidence": 0.8,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked on the street, with a person standing next to it.",
+   "confidence": 0.8,
+   "timestamp": 137.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "moving",
+   "description": "A light blue car is driving on a road with grass on the side.",
+   "confidence": 0.85,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions.",
+   "confidence": 0.85,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "parked car"
+   ],
+   "action": "parking",
+   "description": "A person is parking a car in a parking lot, with a truck and several parked cars visible.",
+   "confidence": 0.8,
+   "timestamp": 185.8
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "car",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a row on a street.",
+   "confidence": 0.8,
+   "timestamp": 202.6
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "bench",
+    "sidewalk"
+   ],
+   "action": "parked",
+   "description": "A gray Hyundai Genesis coupe is parked in a parking lot, with a bench nearby.",
+   "confidence": 0.85,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can"
+   ],
+   "action": "parking",
+   "description": "A car is parked on the sidewalk, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 235.8
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "Three cars are parked on a driveway, with one car moving towards the camera.",
+   "confidence": 0.8,
+   "timestamp": 251.4
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "parked car"
+   ],
+   "action": "parking",
+   "description": "A car is parked in a parking lot, with a person standing next to it.",
+   "confidence": 0.85,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "red truck",
+    "black car",
+    "stop sign"
+   ],
+   "action": "none",
+   "description": "A red truck is parked next to a black car, with a stop sign nearby.",
+   "confidence": 0.85,
+   "timestamp": 284.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "t_issue": 10.6,
+   "latency_s": 2.20063721598126,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.6,
+   "t_issue": 52.2,
+   "latency_s": 1.546999168000184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 61.4,
+   "latency_s": 2.258725311985472,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.6,
+   "t_issue": 76.4,
+   "latency_s": 1.9520911680010613,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.4,
+   "t_issue": 86.0,
+   "latency_s": 1.7237779519928154,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.2,
+   "t_issue": 91.6,
+   "latency_s": 2.051972832006868,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.4,
+   "t_issue": 108.2,
+   "latency_s": 1.9940703680040315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 1.4975009280024096,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.6,
+   "t_issue": 139.2,
+   "latency_s": 1.6909731199848466,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 155.6,
+   "latency_s": 1.735348639980657,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.8,
+   "t_issue": 172.4,
+   "latency_s": 2.2458604800049216,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.8,
+   "t_issue": 189.0,
+   "latency_s": 1.9998440320196096,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.6,
+   "t_issue": 205.2,
+   "latency_s": 2.0808078400150407,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 221.6,
+   "latency_s": 2.1038227200042456,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.8,
+   "t_issue": 237.4,
+   "latency_s": 1.7889971520053223,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.4,
+   "t_issue": 253.2,
+   "latency_s": 1.6989041920169257,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 270.0,
+   "latency_s": 2.273773471999448,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 286.6,
+   "latency_s": 1.9567450239846949,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 798.7924,
+  "peak_ram_mb": 5075,
+  "mean_power_w": 13.225039735099337,
+  "samples": 302
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 67,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 342,
+   "detect": 316
+  },
+  "stage_s": {
+   "diff": 2.7156735680182464,
+   "ssim": 0.7847513283777516,
+   "detect": 7.866669792041648
+  }
+ }
+}

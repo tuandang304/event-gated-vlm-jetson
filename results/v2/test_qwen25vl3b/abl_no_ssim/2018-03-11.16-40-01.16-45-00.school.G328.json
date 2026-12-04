@@ -1,0 +1,27 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 14.216312544012908,
+ "records": [],
+ "calls": [],
+ "power": {
+  "energy_j": 120.1538,
+  "peak_ram_mb": 6572,
+  "mean_power_w": 8.834838235294118,
+  "samples": 68
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 0,
+  "stage_runs": {
+   "diff": 1500,
+   "detect": 4
+  },
+  "stage_s": {
+   "diff": 2.265249408039381,
+   "detect": 0.09693993600376416
+  }
+ }
+}

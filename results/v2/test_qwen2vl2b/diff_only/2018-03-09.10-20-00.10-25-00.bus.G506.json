@@ -1,0 +1,47 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 18.153385600016918,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "bench",
+    "table",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 240.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 240.6,
+   "t_issue": 243.8,
+   "latency_s": 2.460601888014935,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 179.49559999999997,
+  "peak_ram_mb": 5070,
+  "mean_power_w": 10.315839080459769,
+  "samples": 87
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 10,
+  "stage_runs": {
+   "diff": 1499
+  },
+  "stage_s": {
+   "diff": 2.172121056180913
+  }
+ }
+}

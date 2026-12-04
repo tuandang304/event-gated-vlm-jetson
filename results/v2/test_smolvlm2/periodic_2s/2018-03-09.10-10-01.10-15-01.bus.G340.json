@@ -1,0 +1,2822 @@
+{
+ "video": "2018-03-09.10-10-01.10-15-01.bus.G340.avi",
+ "method": "periodic:2",
+ "frames": 151,
+ "dropped": 0,
+ "wall_s": 412.3953935360187,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, some near",
+   "confidence": 0.99,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are no visible actions taking place. The people are,",
+   "confidence": 0.99,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a truck parked in the background. The cars are scattered across the lot, with some closer to the camera, ",
+   "confidence": 0.99,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are no visible actions taking place. The people are,",
+   "confidence": 0.99,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a truck parked in the background. The cars are scattered across the lot, with some closer to the camera, ",
+   "confidence": 0.99,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are no visible actions taking place. The people are,",
+   "confidence": 0.99,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A red car is parked on the side of the road.",
+   "confidence": 0.99,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, possibly,",
+   "confidence": 0.99,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, some near",
+   "confidence": 0.99,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, some near",
+   "confidence": 0.99,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "white car",
+    "red car",
+    "black car",
+    "gray car",
+    "blue car"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "white car",
+    "red car",
+    "black car",
+    "gray car",
+    "yellow car"
+   ],
+   "action": "none",
+   "description": "white car",
+   "confidence": 0.99,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are either walking or standing around.",
+   "confidence": 0.99,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.99,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, possibly,",
+   "confidence": 0.9,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no movement or people/vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bicycle",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a person visible. The cars are parked in rows, and the person is standing near the center of the image. A",
+   "confidence": 0.99,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bike",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "A person is walking in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "A person is walking in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "A person is walking in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bicycle",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "A car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a truck parked in the background. The cars are scattered across the lot, with some closer to the camera, ",
+   "confidence": 0.99,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "bicycle",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are standing around the parking lot. The image,",
+   "confidence": 0.99,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A white car is driving on the road.",
+   "confidence": 0.99,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are walking around the lot. The parking lot is\u5145",
+   "confidence": 0.99,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no action is taking place",
+   "confidence": 0.99,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a person visible. The cars are parked in rows, and the person is standing near the center of the image. A",
+   "confidence": 0.99,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and there are a few people walking around the lot. The parking",
+   "confidence": 0.99,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no movement or people/vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people present. The cars are parked in rows, and the people are scattered around the lot, some near",
+   "confidence": 0.9,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image captures a parking lot with several cars and a few people. The cars are parked in rows, and the people are scattered around the lot. The parking lot's",
+   "confidence": 0.99,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "parked cars",
+   "confidence": 0.99,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "A car is parked in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bicycle",
+    "person",
+    "motorcycle"
+   ],
+   "action": "none",
+   "description": "no moving objects or people are visible",
+   "confidence": 0.99,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.9516273599874694,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.786676991992863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.0079531839874107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 1.9444086080184206,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.9865998399909586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 1.9117873279901687,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 1.7373838080093265,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 1.828818815993145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 3.462302752013784,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 3.0903850559843704,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.2825148800038733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.228733344003558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 3.0588763839914463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.9422005120140966,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.9955203519784845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.880363967997255,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.8879838719731197,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 2.100207200011937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 3.185315039998386,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 3.2964499519730452,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.8734757119964343,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 3.1847345599962864,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.851791647990467,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.64974643199821,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 3.3117473919992335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.91522521598381,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 3.5181705279974267,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 3.2898222079966217,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 3.1006106240092777,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 3.367984863987658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.612887839990435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 3.1823082880000584,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.380171520024305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 2.2706097600166686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 2.589679647993762,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.5889227199950255,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.8074688320048153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.2622786560095847,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 3.512313568004174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 3.3747565440135077,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.6204548480163794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 1.7326919359911699,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 4.158697408012813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.59644467200269,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 3.74934287997894,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 1.7857394560123794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 4.4144552320067305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.052496640011668,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 4.114543039991986,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.35851830401225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 3.9882747840019874,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 3.0427168640017044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 4.104773472005036,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 4.188991264003562,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.8706087360042147,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 4.661275071994169,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 3.21154886399745,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 3.2628773120231926,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 3.0356326719920617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 3.503218112018658,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 4.706926432001637,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 2.008548864017939,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 4.079145183990477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 2.0550735679862555,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 3.9455043519847095,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 1.7225815360143315,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 4.6821732799871825,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.728332191996742,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 4.132377183996141,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 3.1689431999984663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.8823325439880136,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 2.1703352960175835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 3.451000160013791,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 3.0957277120032813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 4.028682943986496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 3.0069391039723996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 2.5120520000054967,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 3.0918587199994363,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 3.2885308800032362,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 3.2311571200261824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.415628768008901,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 2.800780288001988,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 3.1570121599943377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 1.974833504005801,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 3.8225544639863074,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 3.0788787199999206,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 3.04766943998402,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.397749887983082,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 1.7249368320044596,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.083086303988239,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 1.716312767995987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 2.560764895984903,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.3707552640116774,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 1.7660208640154451,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 1.6325545599975158,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.9933585599937942,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 1.645676704007201,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.3791813439747784,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 2.3652822400035802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 2.093120864010416,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.053280768013792,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 2.0495503680140246,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.0700258879805915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 1.7310614400194027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 2.0748435519926716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.5544297919841483,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 1.736603359982837,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.379612607997842,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.0756429439934436,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 2.3576210559986066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 1.9943119040108286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 1.9858128959895112,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.076505503995577,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 2.5859816320007667,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 2.5546674560173415,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 1.8920104319986422,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 1.997791360015981,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 2.0768028799793683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 1.7547802240005694,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 2.6110058240010403,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.616380127990851,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 1.9887150400027167,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 1.685369888000423,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 2.0868400000035763,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.0018560320022516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.3697175039851572,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 2.370992128009675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 1.7332598399952985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 2.386681984004099,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 2.00103023997508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.0740263359912205,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 1.8647648000041954,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 2.0008807679987513,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 2.0834887999808416,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 1.991392639989499,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.589244447997771,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 2.5820342719962355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 1.8634299199911766,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 1.8486529600049835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 1.7538989119930193,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.558659776026616,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 2.0812739839893766,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 1.8772138560016174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 2.6185122239985503,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 2.5957309439836536,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 1.9908080960158259,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 1.740199712017784,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 1.9994958720053546,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 1.7211249279789627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 2.097121792001417,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 2.0898068160167895,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 7513.1064,
+  "peak_ram_mb": 6276,
+  "mean_power_w": 18.764001998001998,
+  "samples": 2002
+ },
+ "gate": null
+}

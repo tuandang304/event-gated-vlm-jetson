@@ -1,0 +1,97 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 40.85258947199327,
+ "records": [
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A silver sedan is parked on the side of a road.",
+   "confidence": 0.9,
+   "timestamp": 113.2
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a silver car with the door open.",
+   "confidence": 0.9,
+   "timestamp": 129.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person in a red jacket is standing next to a silver car, holding a tool.",
+   "confidence": 0.9,
+   "timestamp": 135.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A black sedan is parked in a parking lot.",
+   "confidence": 0.95,
+   "timestamp": 186.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 113.2,
+   "t_issue": 121.4,
+   "latency_s": 2.7004847360076383,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.6,
+   "t_issue": 131.2,
+   "latency_s": 2.9649715199921047,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.4,
+   "t_issue": 137.0,
+   "latency_s": 3.2139630079909693,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 189.0,
+   "latency_s": 2.599820608011214,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 427.9742,
+  "peak_ram_mb": 6568,
+  "mean_power_w": 10.862289340101523,
+  "samples": 197
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 795,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 2.2554481919360114,
+   "ssim": 1.8128682239039335,
+   "detect": 11.539216479868628
+  }
+ }
+}

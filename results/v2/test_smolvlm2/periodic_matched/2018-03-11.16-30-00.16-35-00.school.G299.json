@@ -1,0 +1,98 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "periodic:75.058",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 20.317928735981695,
+ "records": [
+  {
+   "objects": [
+    "group of people",
+    "table",
+    "chair",
+    "person",
+    "ball"
+   ],
+   "action": "standing",
+   "description": "group of people",
+   "confidence": 0.99,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "group of people sitting on chairs",
+    "group of people standing",
+    "person walking",
+    "person standing",
+    "person walking"
+   ],
+   "action": "none",
+   "description": "group of people sitting on chairs",
+   "confidence": 0.99,
+   "timestamp": 75.06666666666666
+  },
+  {
+   "objects": [
+    "group of people sitting on chairs",
+    "group of people standing",
+    "group of people sitting on bleachers",
+    "group of people standing",
+    "group of people sitting on bleachers"
+   ],
+   "action": "none",
+   "description": "group of people sitting on chairs",
+   "confidence": 0.9,
+   "timestamp": 150.13333333333333
+  },
+  {
+   "objects": [
+    "group of people sitting on chairs",
+    "group of people standing",
+    "group of people sitting on chairs",
+    "group of people standing",
+    "group of people sitting on chairs"
+   ],
+   "action": "none",
+   "description": "group of people sitting on chairs",
+   "confidence": 0.9,
+   "timestamp": 225.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.9936352000222541,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.06666666666666,
+   "t_issue": 75.06666666666666,
+   "latency_s": 2.2526543679996394,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.13333333333333,
+   "t_issue": 150.13333333333333,
+   "latency_s": 2.488198815990472,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.2,
+   "t_issue": 225.2,
+   "latency_s": 2.4675691520096734,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 276.6154,
+  "peak_ram_mb": 4998,
+  "mean_power_w": 14.113030612244899,
+  "samples": 98
+ },
+ "gate": null
+}

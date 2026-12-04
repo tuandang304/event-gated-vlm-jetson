@@ -1,0 +1,203 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 44.93374371199752,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck"
+   ],
+   "action": "none",
+   "description": "The car is driving in the parking lot.",
+   "confidence": 0.99,
+   "timestamp": 3.8
+  },
+  {
+   "objects": [
+    "woman",
+    "bag"
+   ],
+   "action": "walking",
+   "description": "woman walking",
+   "confidence": 0.99,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "a person walking on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "two cars on the road",
+   "confidence": 0.5,
+   "timestamp": 79.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "The cars are stationary in the parking lot.",
+   "confidence": 1.0,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "car",
+    "truck"
+   ],
+   "action": "none",
+   "description": "A red car and a white truck are parked in a parking lot.",
+   "confidence": 0.99,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 175.6
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "a maroon SUV is driving in the parking lot",
+   "confidence": 0.99,
+   "timestamp": 258.2
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "a man standing on the sidewalk",
+   "confidence": 0.99,
+   "timestamp": 277.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.8,
+   "t_issue": 8.2,
+   "latency_s": 1.9251195840188302,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 12.6,
+   "latency_s": 1.6370927999960259,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 18.6,
+   "latency_s": 1.630144927999936,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.6,
+   "t_issue": 81.2,
+   "latency_s": 1.7068780160043389,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 88.2,
+   "latency_s": 1.9871025279862806,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 1.8007859519857448,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 170.6,
+   "latency_s": 1.889964511996368,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.6,
+   "t_issue": 178.0,
+   "latency_s": 1.7744066239974927,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.2,
+   "t_issue": 263.6,
+   "latency_s": 1.897079391987063,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.6,
+   "t_issue": 280.0,
+   "latency_s": 1.6750505280215293,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 537.6823999999999,
+  "peak_ram_mb": 5024,
+  "mean_power_w": 12.38899539170507,
+  "samples": 217
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 85,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 421,
+   "detect": 359
+  },
+  "stage_s": {
+   "diff": 2.094983584160218,
+   "ssim": 0.979800543980673,
+   "detect": 9.340255520190112
+  }
+ }
+}

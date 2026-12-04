@@ -1,0 +1,100 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 40.16971836799348,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A silver car is driving on the road, and another car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 113.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a driveway, with one car partially visible on the left side of the image.",
+   "confidence": 0.9,
+   "timestamp": 129.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a parked car in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 135.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A black car is driving on the road, passing a silver car parked on the side.",
+   "confidence": 0.9,
+   "timestamp": 186.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 113.2,
+   "t_issue": 121.4,
+   "latency_s": 3.218832863989519,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.6,
+   "t_issue": 131.2,
+   "latency_s": 3.1954771200107643,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.4,
+   "t_issue": 137.0,
+   "latency_s": 2.744269695991534,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 189.0,
+   "latency_s": 3.0353304000018397,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 440.843,
+  "peak_ram_mb": 6593,
+  "mean_power_w": 11.361932989690722,
+  "samples": 194
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 795,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 0.4255225598171819,
+   "ssim": 1.877913407923188,
+   "detect": 11.539124863862526
+  }
+ }
+}

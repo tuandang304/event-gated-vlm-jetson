@@ -1,0 +1,64 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G336.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 38.21315135998884,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk, one of them is wearing a black coat and the other is wearing a white coat.",
+   "confidence": 0.9,
+   "timestamp": 5.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A black SUV is driving on a road.",
+   "confidence": 0.9,
+   "timestamp": 56.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 5.8,
+   "t_issue": 7.4,
+   "latency_s": 2.905478464002954,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.8,
+   "t_issue": 58.4,
+   "latency_s": 2.229147712001577,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 9,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 698,
+   "detect": 616
+  },
+  "stage_s": {
+   "diff": 2.288080832295236,
+   "ssim": 1.5778009281639243,
+   "detect": 15.257611711800564
+  }
+ }
+}

@@ -1,0 +1,9 @@
+\begin{tabularx}{\textwidth}{lCCCCC}
+\toprule
+\textbf{VLM} & \textbf{P1 calls} & \textbf{P2 non-inferior} & \textbf{P3 beats matched (A+B)} & \textbf{P4 J/detected} & \textbf{P5 FA vs diff (A+B)}\\
+\midrule
+Qwen2.5-VL-3B & pass (97.5\%) & fail (-0.451; p=1.000) & fail (+0.159; p=0.234) & pass (209 vs 307 J) & fail (p=0.234)\\
+Qwen2-VL-2B & pass (97.5\%) & fail (-0.435; p=1.000) & fail (+0.303; p=0.141) & pass (232 vs 1282 J) & fail (p=0.250)\\
+SmolVLM2-2.2B & pass (97.5\%) & fail (-0.409; p=1.000) & fail (+0.162; p=0.375) & pass (353 vs 1496 J) & fail (p=1.000)\\
+\bottomrule
+\end{tabularx}

@@ -1,0 +1,218 @@
+{
+ "video": "2018-03-15.15-10-00.15-15-00.school.G424.avi",
+ "method": "periodic:30.023",
+ "frames": 10,
+ "dropped": 0,
+ "wall_s": 29.526449919998413,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 30.033333333333335
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 60.06666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 90.1
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 120.1
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 150.13333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 180.16666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked in the lot",
+   "confidence": 1.0,
+   "timestamp": 210.16666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 240.2
+  },
+  {
+   "objects": [
+    "person",
+    "blue suv",
+    "red suv",
+    "red car",
+    "white car"
+   ],
+   "action": "none",
+   "description": "a person walking",
+   "confidence": 0.9,
+   "timestamp": 270.23333333333335
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.904421151994029,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.033333333333335,
+   "t_issue": 30.033333333333335,
+   "latency_s": 1.8618975360004697,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.06666666666667,
+   "t_issue": 60.06666666666667,
+   "latency_s": 1.9311131519789342,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.1,
+   "t_issue": 90.1,
+   "latency_s": 1.9253210879978724,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.1,
+   "t_issue": 120.1,
+   "latency_s": 1.9399634879955556,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.13333333333333,
+   "t_issue": 150.13333333333333,
+   "latency_s": 1.9395470400049817,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.16666666666666,
+   "t_issue": 180.16666666666666,
+   "latency_s": 1.9382505279791076,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.16666666666666,
+   "t_issue": 210.16666666666666,
+   "latency_s": 1.9267240000190213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.2,
+   "t_issue": 240.2,
+   "latency_s": 1.8659797439759132,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.23333333333335,
+   "t_issue": 270.23333333333335,
+   "latency_s": 2.03801679998287,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 463.69440000000003,
+  "peak_ram_mb": 5000,
+  "mean_power_w": 16.327267605633804,
+  "samples": 142
+ },
+ "gate": null
+}

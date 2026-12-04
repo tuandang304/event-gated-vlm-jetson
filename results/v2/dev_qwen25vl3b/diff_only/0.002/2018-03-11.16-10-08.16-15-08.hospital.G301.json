@@ -1,0 +1,492 @@
+{
+ "video": "2018-03-11.16-10-08.16-15-08.hospital.G301.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 65.5912642559997,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the garage, and a white car is parked in front of the garage.",
+   "confidence": 0.8,
+   "timestamp": 1.4
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a garage.",
+   "confidence": 0.8,
+   "timestamp": 5.8
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the garage, and a car is parked outside.",
+   "confidence": 0.8,
+   "timestamp": 22.4
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a garage.",
+   "confidence": 0.8,
+   "timestamp": 28.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a garage.",
+   "confidence": 0.8,
+   "timestamp": 49.8
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards the garage, and a car is parked outside.",
+   "confidence": 0.8,
+   "timestamp": 56.2
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a driveway.",
+   "confidence": 0.8,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 61.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a white car parked in a garage.",
+   "confidence": 0.8,
+   "timestamp": 63.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in a garage.",
+   "confidence": 0.9,
+   "timestamp": 101.4
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage and a driveway.",
+   "confidence": 1.0,
+   "timestamp": 111.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a garage and driveway.",
+   "confidence": 1.0,
+   "timestamp": 119.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars are parked in a parking lot and garage, with no visible movement.",
+   "confidence": 0.9,
+   "timestamp": 126.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in a driveway next to a garage.",
+   "confidence": 0.9,
+   "timestamp": 137.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 145.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in a driveway next to a garage.",
+   "confidence": 0.9,
+   "timestamp": 150.2
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage and on the street.",
+   "confidence": 1.0,
+   "timestamp": 176.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a building with two garage doors.",
+   "confidence": 0.9,
+   "timestamp": 210.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in a driveway next to a garage.",
+   "confidence": 0.9,
+   "timestamp": 228.4
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a garage.",
+   "confidence": 0.9,
+   "timestamp": 233.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving into a garage.",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "none",
+   "description": "A white car is parked in a driveway.",
+   "confidence": 0.9,
+   "timestamp": 249.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in a driveway next to a garage.",
+   "confidence": 0.9,
+   "timestamp": 256.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "driving",
+   "description": "A white car is driving out of a garage.",
+   "confidence": 0.9,
+   "timestamp": 268.6
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage.",
+   "confidence": 0.9,
+   "timestamp": 278.6
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked in a garage and a driveway.",
+   "confidence": 0.9,
+   "timestamp": 283.2
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A white car is parked in front of a garage with a closed door.",
+   "confidence": 0.9,
+   "timestamp": 293.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 1.4,
+   "t_issue": 3.8,
+   "latency_s": 2.98317827199935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.8,
+   "t_issue": 7.4,
+   "latency_s": 2.74432767998951,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.4,
+   "t_issue": 24.2,
+   "latency_s": 2.8151625280006556,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.6,
+   "t_issue": 30.2,
+   "latency_s": 2.735887647999334,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 49.8,
+   "t_issue": 55.0,
+   "latency_s": 2.816200896006194,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.2,
+   "t_issue": 58.8,
+   "latency_s": 2.8156683839915786,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 61.6,
+   "latency_s": 2.742266336004832,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.6,
+   "t_issue": 63.4,
+   "latency_s": 2.5656673919875175,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 63.6,
+   "t_issue": 65.2,
+   "latency_s": 2.7217320640047546,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.0,
+   "t_issue": 98.2,
+   "latency_s": 2.312435647996608,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.4,
+   "t_issue": 109.8,
+   "latency_s": 2.471090560007724,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.4,
+   "t_issue": 116.0,
+   "latency_s": 2.5842858880059794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.2,
+   "t_issue": 126.6,
+   "latency_s": 2.722842720002518,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.6,
+   "t_issue": 136.8,
+   "latency_s": 3.471038015995873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.0,
+   "t_issue": 138.6,
+   "latency_s": 2.6336891200044192,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.4,
+   "t_issue": 149.2,
+   "latency_s": 2.566361439996399,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.2,
+   "t_issue": 152.2,
+   "latency_s": 2.640057759999763,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.8,
+   "t_issue": 183.4,
+   "latency_s": 2.63181254400115,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.8,
+   "t_issue": 220.0,
+   "latency_s": 2.7070359039935283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.4,
+   "t_issue": 231.4,
+   "latency_s": 2.6467568000080064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.0,
+   "t_issue": 238.2,
+   "latency_s": 2.431922815987491,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 249.0,
+   "latency_s": 2.469924351986265,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.8,
+   "t_issue": 254.0,
+   "latency_s": 2.446357248001732,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.6,
+   "t_issue": 265.4,
+   "latency_s": 2.6189301120029995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.6,
+   "t_issue": 274.0,
+   "latency_s": 2.5113390400074422,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.6,
+   "t_issue": 280.4,
+   "latency_s": 2.5416512960073305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.2,
+   "t_issue": 293.2,
+   "latency_s": 2.666857727992465,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 293.2,
+   "t_issue": 298.8,
+   "latency_s": 2.6993223360041156,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 525,
+  "stage_runs": {
+   "diff": 1499
+  },
+  "stage_s": {
+   "diff": 0.002438624040223658
+  }
+ }
+}

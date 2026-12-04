@@ -1,0 +1,108 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 43.084536992013454,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "jacket"
+   ],
+   "action": "walking",
+   "description": "An elderly woman in a maroon jacket is walking on a wooden gym floor.",
+   "confidence": 0.8,
+   "timestamp": 34.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a wooden basketball court.",
+   "confidence": 0.8,
+   "timestamp": 186.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People walking on a basketball court.",
+   "confidence": 0.8,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a room with chairs.",
+   "confidence": 0.8,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.8,
+   "t_issue": 42.2,
+   "latency_s": 2.0107041600276716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.2,
+   "t_issue": 190.6,
+   "latency_s": 2.173027904005721,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 2.2040934080141596,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 1.9238881599740125,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 389.7998,
+  "peak_ram_mb": 5078,
+  "mean_power_w": 9.3701875,
+  "samples": 208
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1214,
+   "detect": 705
+  },
+  "stage_s": {
+   "diff": 2.354471872211434,
+   "ssim": 2.7999466886685695,
+   "detect": 16.152189919841476
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 47.26327164800023,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 34.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 186.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.8,
+   "t_issue": 42.2,
+   "latency_s": 3.2354440319904825,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.2,
+   "t_issue": 190.6,
+   "latency_s": 3.26825235200522,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 3.155269759998191,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.6,
+   "t_issue": 283.2,
+   "latency_s": 3.242982080002548,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 494.7058,
+  "peak_ram_mb": 6498,
+  "mean_power_w": 10.84881140350877,
+  "samples": 228
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 1214,
+   "detect": 705
+  },
+  "stage_s": {
+   "diff": 2.323362783965422,
+   "ssim": 2.8220838084089337,
+   "detect": 15.902218335919315
+  }
+ }
+}

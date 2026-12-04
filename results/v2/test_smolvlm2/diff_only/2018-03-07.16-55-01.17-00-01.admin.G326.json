@@ -1,0 +1,198 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 34.39792614398175,
+ "records": [
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.99,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are standing at the entrance",
+   "confidence": 0.99,
+   "timestamp": 61.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking down the stairs",
+   "confidence": 0.99,
+   "timestamp": 71.4
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "window",
+    "staircase"
+   ],
+   "action": "none",
+   "description": "a person is walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "person",
+    "dog",
+    "person",
+    "dog"
+   ],
+   "action": "walking",
+   "description": "people walking down the stairs",
+   "confidence": 0.9,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "two people",
+    "door",
+    "window",
+    "wall",
+    "floor"
+   ],
+   "action": "walking",
+   "description": "two people walking",
+   "confidence": 0.99,
+   "timestamp": 173.2
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "fence",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a glass window on the top half, set in a white brick wall. The door is located at the center of the image, with a t",
+   "confidence": 0.99,
+   "timestamp": 222.4
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "floor",
+    "wall"
+   ],
+   "action": "none",
+   "description": "The image captures a closed wooden door with a window on it. The door is located in a room with white tiled walls and a staircase on the right side. The floor, ",
+   "confidence": 0.99,
+   "timestamp": 224.2
+  },
+  {
+   "objects": [
+    "door",
+    "window",
+    "staircase",
+    "person"
+   ],
+   "action": "none",
+   "description": "The door is closed and there is no visible movement or people inside the building.",
+   "confidence": 0.99,
+   "timestamp": 260.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 54.0,
+   "t_issue": 61.4,
+   "latency_s": 1.560004608007148,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.4,
+   "t_issue": 71.4,
+   "latency_s": 1.997566335980082,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.4,
+   "t_issue": 79.6,
+   "latency_s": 1.7675002239993773,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 163.0,
+   "latency_s": 1.954835231998004,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 173.2,
+   "latency_s": 1.8139174399839249,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.2,
+   "t_issue": 181.6,
+   "latency_s": 1.9707259840215556,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.4,
+   "t_issue": 224.0,
+   "latency_s": 2.717894752015127,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.2,
+   "t_issue": 230.6,
+   "latency_s": 2.7791672960156575,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 270.2,
+   "latency_s": 2.1216968319786247,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 493.53860000000003,
+  "peak_ram_mb": 5003,
+  "mean_power_w": 14.86562048192771,
+  "samples": 166
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 338,
+  "stage_runs": {
+   "diff": 1500
+  },
+  "stage_s": {
+   "diff": 2.4636432643746957
+  }
+ }
+}

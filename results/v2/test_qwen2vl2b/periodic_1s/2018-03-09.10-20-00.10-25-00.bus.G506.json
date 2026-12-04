@@ -1,0 +1,6012 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "periodic:1",
+ "frames": 300,
+ "dropped": 0,
+ "wall_s": 738.979597728001,
+ "records": [
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it. The building has a metal roof and a window.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a sidewalk with benches and a table.",
+   "confidence": 0.85,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench and a table in front of the building, and a parking lot with a fence.",
+   "confidence": 0.85,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "door",
+    "table",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a table, and benches on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a concrete sidewalk. There are benches and a table on the sidewalk, and the grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a sidewalk in front of it. The building is surrounded by grass and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curb",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a sidewalk in front of it, with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot in front of it.",
+   "confidence": 0.85,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches on the sidewalk, and a parking lot with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain, benches, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk with benches and tables, and grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on a sidewalk, with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete patio.",
+   "confidence": 0.85,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench and a table outside, and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches on the sidewalk, and a parking lot with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "table",
+    "chair",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a table, and a bench in front of it.",
+   "confidence": 0.85,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal awning, benches, tables, and a window.",
+   "confidence": 0.85,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a covered entrance. There are benches and tables on the sidewalk in front of the building.",
+   "confidence": 0.85,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench on the sidewalk, a parking lot with grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a few benches and tables outside.",
+   "confidence": 0.85,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "chair",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a covered area with benches, tables, and a door, possibly a sports facility or a school.",
+   "confidence": 0.85,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk in front of it, with benches and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "door",
+    "table",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a table, and benches outside.",
+   "confidence": 0.85,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench on the sidewalk, and a building with a roof.",
+   "confidence": 0.85,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a roof, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a park or a sports field.",
+   "confidence": 0.85,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with a person walking in the background.",
+   "confidence": 0.8,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a bench and table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, a table, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it. The building has a metal roof and a window.",
+   "confidence": 0.85,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk in front of it, with benches and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 49.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it. There is a person standing near the building, and a car is parked in the background.",
+   "confidence": 0.85,
+   "timestamp": 51.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered area and benches on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 53.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a metal door, surrounded by a sidewalk and benches.",
+   "confidence": 0.85,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 57.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 61.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground and a building with a roof.",
+   "confidence": 0.85,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "sidewalk",
+    "building",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a sports field.",
+   "confidence": 0.85,
+   "timestamp": 63.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 67.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 71.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered area, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a sports field or a park.",
+   "confidence": 0.85,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk with benches and tables, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 73.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk, with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "table",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 77.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 79.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal roof, two doors, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 81.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk, benches, and a table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 83.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, two benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 87.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 89.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk with benches and a table, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 91.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk, benches, and a table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 99.0
+  },
+  {
+   "objects": [
+    "bench",
+    "building",
+    "sidewalk",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it, with a parking lot and grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a bench in front of it. The building is surrounded by a parking lot with a sidewalk in front.",
+   "confidence": 0.85,
+   "timestamp": 101.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, a table, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 103.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, and a person standing near the building.",
+   "confidence": 0.8,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered area, benches, a table, and a parking lot with a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "bench",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a car parked in the background.",
+   "confidence": 0.5,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 107.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a bench on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it. There is a person standing near the building, and a car is parked in the background.",
+   "confidence": 0.8,
+   "timestamp": 109.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a bench in front of it. The sidewalk is visible in the foreground, and there is a parking lot in the background",
+   "confidence": 0.85,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "table",
+    "chair",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, two benches, a table, and a person sitting on a chair.",
+   "confidence": 0.85,
+   "timestamp": 111.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "table",
+    "chair",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a table, and chairs outside. There are also benches and a person in the scene.",
+   "confidence": 0.85,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 113.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "table",
+    "chair",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, two benches, a table, and a person sitting on a chair.",
+   "confidence": 0.85,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 117.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 119.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it. The building has a metal roof and a window.",
+   "confidence": 0.85,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 121.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a sidewalk with benches and a table.",
+   "confidence": 0.85,
+   "timestamp": 123.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk in the background.",
+   "confidence": 0.85,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "building",
+    "sidewalk",
+    "curtain"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain, benches, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 127.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "chair",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a covered area with benches, tables, and a door, possibly a bus stop or a waiting area.",
+   "confidence": 0.85,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 129.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk in the background.",
+   "confidence": 0.85,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal roof, two doors, a window, and two benches and a table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a few benches and tables outside.",
+   "confidence": 0.85,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "curtain",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal awning, two doors, a table, and benches on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 133.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk in the background.",
+   "confidence": 0.85,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 137.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk, with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 139.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 141.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench on the sidewalk, and a building with a roof.",
+   "confidence": 0.85,
+   "timestamp": 143.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered area, benches, tables, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "bicycle"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal awning, benches, a table, and a bicycle parked nearby.",
+   "confidence": 0.85,
+   "timestamp": 147.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 149.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain and a door, with benches on the sidewalk in front.",
+   "confidence": 0.85,
+   "timestamp": 151.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a covered area with benches and tables, possibly a waiting area or a sports facility.",
+   "confidence": 0.8,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk with benches and a table, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 157.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "table",
+    "chair",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a concrete walkway. There are benches, tables, and chairs placed on the walkway. A person is standing near the ",
+   "confidence": 0.5,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a door, a window, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 159.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 161.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a sidewalk, and a bench.",
+   "confidence": 0.85,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it, with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 167.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "soccer field"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches on the sidewalk, a parking lot with a soccer field in the background.",
+   "confidence": 0.85,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 173.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, and a table on a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on a sidewalk, with grass and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 177.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a sidewalk, and a bench.",
+   "confidence": 0.85,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "curtain",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a covered area with a bench, table, and a door. The area is enclosed by a curtain and has a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk in front of it, with benches and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "door",
+    "window",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, two benches, a chair, a door, a window, and a table.",
+   "confidence": 0.85,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 187.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it. The building has a metal roof and a window.",
+   "confidence": 0.85,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 189.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "door",
+    "window",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a covered area with benches, chairs, a door, a window, and a table.",
+   "confidence": 0.85,
+   "timestamp": 191.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot in the background, with a person sitting on a bench in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 193.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete patio.",
+   "confidence": 0.85,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it. There is a person standing near the building, and a car is parked in the background.",
+   "confidence": 0.85,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete patio.",
+   "confidence": 0.85,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 197.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk in front of it, and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 199.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 201.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk with benches and tables, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 203.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain and a door, with benches and a sidewalk in front.",
+   "confidence": 0.85,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 207.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches on the sidewalk, and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, a table, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 209.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 211.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 213.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal roof, two doors, a window, and two benches on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 217.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a sidewalk, benches, and a table on a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 219.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete patio.",
+   "confidence": 0.85,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 221.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 223.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "door",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a bench, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "bench",
+    "building",
+    "sidewalk",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "chair"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a metal roof, benches, tables, and a door. There are no moving objects or actions happening.",
+   "confidence": 0.9,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door and a window, a bench, and a table on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain and a door, with benches on the sidewalk in front.",
+   "confidence": 0.85,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 231.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, a table, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 233.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a sports field or parking lot.",
+   "confidence": 0.85,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 237.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk, with grass and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 239.0
+  },
+  {
+   "objects": [
+    "person",
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain, benches, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "person",
+    "bench",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a large awning, benches on the sidewalk, and a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 241.0
+  },
+  {
+   "objects": [
+    "person",
+    "bench",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches on the sidewalk, and grassy areas.",
+   "confidence": 0.85,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with a person walking in the background.",
+   "confidence": 0.8,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk, with grass and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a roof, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a sports field or playground.",
+   "confidence": 0.85,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "curtain",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain and benches on a sidewalk in a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "door",
+    "window",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, two benches, a chair, a door, a window, and a table.",
+   "confidence": 0.85,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "chair",
+    "table",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, a chair, a table, and benches on a concrete platform.",
+   "confidence": 0.85,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "bench",
+    "building",
+    "sidewalk",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a sidewalk in front of it, with a parking lot and grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 249.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a bench on the sidewalk in front of it. The building is surrounded by a parking lot with grass in the distance.",
+   "confidence": 0.85,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 251.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a concrete sidewalk with benches and tables.",
+   "confidence": 0.85,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a covered entrance. There are benches and tables outside the building, and the ground is paved with concrete.",
+   "confidence": 0.85,
+   "timestamp": 253.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "sidewalk",
+    "building",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a sidewalk. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 259.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 261.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a sidewalk with benches and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "chair",
+    "table"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a concrete walkway with benches and tables.",
+   "confidence": 0.85,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered area and benches on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "bench",
+    "chair",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "roof",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a roof, two doors, benches, and a table on a concrete surface.",
+   "confidence": 0.85,
+   "timestamp": 267.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 269.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof and a sidewalk with benches and a table.",
+   "confidence": 0.85,
+   "timestamp": 271.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it. There is a person sitting on the bench and a car parked in the background.",
+   "confidence": 0.8,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 273.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. The grass is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 277.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches, with grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 279.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "parking lot",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a parking lot and a sidewalk in front of it.",
+   "confidence": 0.85,
+   "timestamp": 281.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, a bench, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "person",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it. There is a person standing near the building, and a car is parked in the background.",
+   "confidence": 0.85,
+   "timestamp": 283.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk, with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table outside, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it.",
+   "confidence": 0.85,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 287.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "The image shows a concrete structure with a building, a bench, a table, and a door.",
+   "confidence": 0.85,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 289.0
+  },
+  {
+   "objects": [
+    "bench",
+    "door",
+    "sidewalk",
+    "building",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a door, benches, and a parking lot.",
+   "confidence": 0.85,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "curtain",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a curtain and a door, with benches and a table in front of it.",
+   "confidence": 0.85,
+   "timestamp": 291.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "window",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, two doors, a window, benches, and a table on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it. There is grass on the ground and a building with a roof.",
+   "confidence": 0.85,
+   "timestamp": 293.0
+  },
+  {
+   "objects": [
+    "bench",
+    "sidewalk",
+    "building",
+    "parking lot",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench on the sidewalk, a parking lot in the background, and grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a sidewalk and benches in front of it, with a parking lot in the background.",
+   "confidence": 0.85,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table in front of it, with grass and a sidewalk nearby.",
+   "confidence": 0.85,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, tables, and a sidewalk. The scene appears to be outdoors, possibly near a sports field.",
+   "confidence": 0.85,
+   "timestamp": 297.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "door",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a covered entrance, benches, and tables on a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a metal roof, benches, a table, and a sidewalk with grass in the background.",
+   "confidence": 0.85,
+   "timestamp": 299.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.559684767998988,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 1.0,
+   "t_issue": 1.0,
+   "latency_s": 2.3569799039978534,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.5614971199975116,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 3.0,
+   "t_issue": 3.0,
+   "latency_s": 2.3405509760050336,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.3144420799944783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.3360472000058508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 2.327605280006537,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 7.0,
+   "t_issue": 7.0,
+   "latency_s": 2.6573058560024947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.5670300479978323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 9.0,
+   "latency_s": 2.439153728002566,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.534839647996705,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 11.0,
+   "t_issue": 11.0,
+   "latency_s": 2.0395798399986234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 2.530515712001943,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 13.0,
+   "t_issue": 13.0,
+   "latency_s": 2.377908447990194,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 2.270825664003496,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.446576639995328,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 2.451954496005783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 17.0,
+   "latency_s": 2.3237937280064216,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 2.3800412800046615,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.0,
+   "t_issue": 19.0,
+   "latency_s": 2.429762847998063,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.390734527987661,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.0,
+   "t_issue": 21.0,
+   "latency_s": 2.3881366400019033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.4833886080014054,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 23.0,
+   "t_issue": 23.0,
+   "latency_s": 2.4380837439966854,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 2.5378109119919827,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.3646914239943726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.3204093120002653,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 27.0,
+   "t_issue": 27.0,
+   "latency_s": 2.4211244160105707,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.372183583996957,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.0,
+   "t_issue": 29.0,
+   "latency_s": 2.556908320009825,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.545256352008437,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.0,
+   "t_issue": 31.0,
+   "latency_s": 2.3030769280012464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.3521128639986273,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.0,
+   "t_issue": 33.0,
+   "latency_s": 2.4352915519993985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 2.4365935360110598,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.522767775997636,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 2.430347168003209,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 37.0,
+   "t_issue": 37.0,
+   "latency_s": 2.353551296007936,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 2.313900127992383,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 39.0,
+   "t_issue": 39.0,
+   "latency_s": 2.4005648640013533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.340719648011145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 41.0,
+   "t_issue": 41.0,
+   "latency_s": 2.2327593280060682,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 2.4946814400027506,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.0,
+   "t_issue": 43.0,
+   "latency_s": 2.681136672006687,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.3032050559995696,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.43231833599566,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.322733856010018,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 47.0,
+   "t_issue": 47.0,
+   "latency_s": 2.372514720002073,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 2.574069280002732,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 49.0,
+   "t_issue": 49.0,
+   "latency_s": 2.5307915520097595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.0469608639978105,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 51.0,
+   "t_issue": 51.0,
+   "latency_s": 2.571335551998345,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 2.4457427519955672,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 53.0,
+   "t_issue": 53.0,
+   "latency_s": 2.169211839995114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 2.327429184006178,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.313726079999469,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.38174527999945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 57.0,
+   "t_issue": 57.0,
+   "latency_s": 2.35739951999858,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 2.4157858559919987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.0,
+   "t_issue": 59.0,
+   "latency_s": 2.4148314240010222,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.4429619839938823,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.0,
+   "t_issue": 61.0,
+   "latency_s": 2.3596322880039224,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.5368752960057463,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 63.0,
+   "t_issue": 63.0,
+   "latency_s": 2.608350816008169,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.372414559999015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.440394784003729,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 2.3082543359923875,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.0,
+   "t_issue": 67.0,
+   "latency_s": 2.3539677759981714,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 2.306359167996561,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.0,
+   "t_issue": 69.0,
+   "latency_s": 2.319731231997139,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.3712335680029355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.0,
+   "t_issue": 71.0,
+   "latency_s": 2.4646318719896954,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.6802974400052335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.0,
+   "t_issue": 73.0,
+   "latency_s": 2.395043487995281,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.3231474880012684,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.3350471040030243,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 2.405543328000931,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.0,
+   "t_issue": 77.0,
+   "latency_s": 2.2551527680043364,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 2.3429373760009184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.0,
+   "t_issue": 79.0,
+   "latency_s": 2.3179929600009928,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.386903456004802,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 81.0,
+   "t_issue": 81.0,
+   "latency_s": 2.4341209279955365,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 2.439253791992087,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.0,
+   "t_issue": 83.0,
+   "latency_s": 2.4299562239903025,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 2.4853299840033287,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.3207998399884673,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.24925337600871,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.0,
+   "t_issue": 87.0,
+   "latency_s": 2.320305728004314,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 2.4399916480033426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.0,
+   "t_issue": 89.0,
+   "latency_s": 2.451820160000352,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.4416467520059086,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 91.0,
+   "t_issue": 91.0,
+   "latency_s": 2.368416800003615,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.3274350080027943,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.0,
+   "t_issue": 93.0,
+   "latency_s": 2.3489333120087394,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.3755981760041323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.4481797119951807,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 2.3703730560082477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 97.0,
+   "latency_s": 2.3497891199949663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.381286015996011,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.0,
+   "t_issue": 99.0,
+   "latency_s": 2.443230624005082,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.5271038399951067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.0,
+   "t_issue": 101.0,
+   "latency_s": 2.6661374079994857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 2.3841709760017693,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.0,
+   "t_issue": 103.0,
+   "latency_s": 2.353705439993064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 2.293309696004144,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.481874879988027,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 1.855995296005858,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 107.0,
+   "t_issue": 107.0,
+   "latency_s": 2.3454106879944447,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.246213855993119,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 109.0,
+   "t_issue": 109.0,
+   "latency_s": 2.5095987520035123,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.799143455995363,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.0,
+   "t_issue": 111.0,
+   "latency_s": 2.3149339520023204,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 2.392991296001128,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.0,
+   "t_issue": 113.0,
+   "latency_s": 2.32596585599822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 2.4068452159990557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.4291832000017166,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 2.42598783998983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 117.0,
+   "t_issue": 117.0,
+   "latency_s": 2.3615429119963665,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 2.3762064640031895,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.0,
+   "t_issue": 119.0,
+   "latency_s": 2.305632767995121,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.573064351992798,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 121.0,
+   "t_issue": 121.0,
+   "latency_s": 2.4261887360044057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 2.4227781439985847,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.0,
+   "t_issue": 123.0,
+   "latency_s": 2.31224972801283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 2.4177334400010295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.3428910079965135,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 2.2907990719977533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 127.0,
+   "t_issue": 127.0,
+   "latency_s": 2.411449855993851,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.458532799995737,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.0,
+   "t_issue": 129.0,
+   "latency_s": 2.3173403840046376,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.399760383996181,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 131.0,
+   "latency_s": 2.4941685119993053,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 2.313869728008285,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.0,
+   "t_issue": 133.0,
+   "latency_s": 2.4591208000056213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.4357073599967407,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.4312863039958756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 2.4026604159880662,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.0,
+   "t_issue": 137.0,
+   "latency_s": 2.3722520640003495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 2.480641824004124,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.0,
+   "t_issue": 139.0,
+   "latency_s": 2.4292087359935977,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.330465375998756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.0,
+   "t_issue": 141.0,
+   "latency_s": 2.3684471680026036,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 2.378170111987856,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 143.0,
+   "t_issue": 143.0,
+   "latency_s": 2.4645949760015355,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 2.43593638400489,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.3791988479933934,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 2.382452384001226,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 147.0,
+   "t_issue": 147.0,
+   "latency_s": 2.3162535360024776,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 2.3871285440109205,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.0,
+   "t_issue": 149.0,
+   "latency_s": 2.3722744319966296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.0184333120123483,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 151.0,
+   "t_issue": 151.0,
+   "latency_s": 2.3834166399901733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 2.362149792010314,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 153.0,
+   "latency_s": 2.346322687997599,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 2.4413768320082454,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.354141856005299,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 2.267038144011167,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 157.0,
+   "t_issue": 157.0,
+   "latency_s": 2.2624237760028336,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 3.062675423992914,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 159.0,
+   "t_issue": 159.0,
+   "latency_s": 2.5189406080025947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.4465318080037832,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.0,
+   "t_issue": 161.0,
+   "latency_s": 2.2138454079977237,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 2.4266918080102187,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 163.0,
+   "latency_s": 2.375710143998731,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.3377534720057156,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.4959815359907225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.471218784005032,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 167.0,
+   "t_issue": 167.0,
+   "latency_s": 2.238428639990161,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.459033663995797,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 169.0,
+   "latency_s": 2.2560827840061393,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.33340064001095,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.0,
+   "t_issue": 171.0,
+   "latency_s": 2.5009794240031624,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.3710690880106995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.0,
+   "t_issue": 173.0,
+   "latency_s": 2.3784830719960155,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.4601366720016813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.254544736002572,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.366010688012466,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.0,
+   "t_issue": 177.0,
+   "latency_s": 2.4828832000057446,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.3538278079940937,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 179.0,
+   "latency_s": 2.388165887998184,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.3738804799941136,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 181.0,
+   "latency_s": 2.353682368004229,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 2.589354848008952,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 183.0,
+   "latency_s": 2.35838086399599,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.4796985919965664,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.4535447360103717,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 2.252724992009462,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 187.0,
+   "t_issue": 187.0,
+   "latency_s": 2.2660959679924417,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 2.594671744009247,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 189.0,
+   "t_issue": 189.0,
+   "latency_s": 2.272249952002312,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.454375360000995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 191.0,
+   "t_issue": 191.0,
+   "latency_s": 2.345140352001181,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 2.4939416319975862,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 193.0,
+   "t_issue": 193.0,
+   "latency_s": 2.3445842240034835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 2.395244352010195,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.5566745919932146,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 2.3863221439969493,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 197.0,
+   "t_issue": 197.0,
+   "latency_s": 2.3126719360006973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 2.3807802560040727,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 199.0,
+   "t_issue": 199.0,
+   "latency_s": 2.4929561280005146,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.3105909439909738,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 201.0,
+   "t_issue": 201.0,
+   "latency_s": 2.388069535998511,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 2.393561471995781,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.0,
+   "t_issue": 203.0,
+   "latency_s": 2.4062342079996597,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.357926368000335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.387568031990668,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 2.3193783040042035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 207.0,
+   "t_issue": 207.0,
+   "latency_s": 2.4116743040067377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 2.5254391040070914,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.0,
+   "t_issue": 209.0,
+   "latency_s": 2.4129879679967416,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.3333600320038386,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 211.0,
+   "t_issue": 211.0,
+   "latency_s": 2.2487078400008613,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 2.4364454400056275,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.0,
+   "t_issue": 213.0,
+   "latency_s": 2.3252702720055822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 2.4697789439960616,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.329855520001729,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.330465279999771,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 217.0,
+   "t_issue": 217.0,
+   "latency_s": 2.3891953919955995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 2.475511168013327,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 219.0,
+   "t_issue": 219.0,
+   "latency_s": 2.4572924160020193,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.4031825919955736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.0,
+   "t_issue": 221.0,
+   "latency_s": 2.441147648001788,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.3868882880051387,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 223.0,
+   "t_issue": 223.0,
+   "latency_s": 2.26712137600407,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 2.3688950079958886,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.307234175998019,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 2.456206975999521,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 227.0,
+   "latency_s": 2.4864110079943202,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 2.396015903999796,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 229.0,
+   "latency_s": 2.442676703998586,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.3953676160017494,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 231.0,
+   "t_issue": 231.0,
+   "latency_s": 2.430736991998856,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 2.4670467200048734,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.0,
+   "t_issue": 233.0,
+   "latency_s": 2.3869400959956693,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 2.682858368003508,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.248344512001495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 2.425717887992505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 237.0,
+   "t_issue": 237.0,
+   "latency_s": 2.413393184004235,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 2.481742944000871,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 239.0,
+   "t_issue": 239.0,
+   "latency_s": 2.2505390720034484,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.2759454079932766,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 241.0,
+   "t_issue": 241.0,
+   "latency_s": 2.411281439999584,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 2.357016352005303,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 243.0,
+   "latency_s": 2.2931984640017617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 2.4584118719940307,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.6359604799945373,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 2.3855390079988865,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 247.0,
+   "latency_s": 2.4584169599984307,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.365379551993101,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.0,
+   "t_issue": 249.0,
+   "latency_s": 2.5334411840012763,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.827036255999701,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.0,
+   "t_issue": 251.0,
+   "latency_s": 2.425932351994561,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 2.3071135039936053,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 253.0,
+   "t_issue": 253.0,
+   "latency_s": 2.6188809919985943,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 2.419824319993495,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.4244732480001403,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 2.477284544002032,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.0,
+   "t_issue": 257.0,
+   "latency_s": 2.2525760640128283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 2.4875335679971613,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.0,
+   "t_issue": 259.0,
+   "latency_s": 2.354882143990835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.427028063990292,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 261.0,
+   "latency_s": 2.4273104000021704,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 2.4254649600043194,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 263.0,
+   "latency_s": 2.2899191999895265,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 2.4267528640048113,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.239459871998406,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 2.2517052160110325,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.0,
+   "t_issue": 267.0,
+   "latency_s": 2.3609857599949464,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 2.322534592007287,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 269.0,
+   "t_issue": 269.0,
+   "latency_s": 2.3091858879924985,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.4187186880008085,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 271.0,
+   "t_issue": 271.0,
+   "latency_s": 2.3245246080041397,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 2.4859068480000133,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.0,
+   "t_issue": 273.0,
+   "latency_s": 2.32382195199898,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 2.437218111997936,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.4353379200038034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 2.371286207999219,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.0,
+   "t_issue": 277.0,
+   "latency_s": 2.350709408012335,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 2.3170799359941157,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.0,
+   "t_issue": 279.0,
+   "latency_s": 2.3196991040022112,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.369697151996661,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.0,
+   "t_issue": 281.0,
+   "latency_s": 2.3465210239955923,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 2.4843200000032084,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.0,
+   "t_issue": 283.0,
+   "latency_s": 2.5574492159939837,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 2.3805710399901727,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.360240480003995,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 2.2570890880015213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 287.0,
+   "t_issue": 287.0,
+   "latency_s": 2.357339135996881,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 2.3154458880017046,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 289.0,
+   "t_issue": 289.0,
+   "latency_s": 2.428431615990121,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.316498592001153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 291.0,
+   "t_issue": 291.0,
+   "latency_s": 2.37873868799943,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 2.471066496000276,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 293.0,
+   "t_issue": 293.0,
+   "latency_s": 2.538169375999132,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 2.5181539519981015,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.475786880007945,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 2.427168159993016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 297.0,
+   "t_issue": 297.0,
+   "latency_s": 2.6118577599991113,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 2.312285919993883,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 299.0,
+   "t_issue": 299.0,
+   "latency_s": 2.448688863994903,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 12577.7512,
+  "peak_ram_mb": 3891,
+  "mean_power_w": 17.542191352859135,
+  "samples": 3585
+ },
+ "gate": null
+}

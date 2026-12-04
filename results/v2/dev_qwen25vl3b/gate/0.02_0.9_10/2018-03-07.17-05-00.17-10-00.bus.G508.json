@@ -1,0 +1,411 @@
+{
+ "video": "2018-03-07.17-05-00.17-10-00.bus.G508.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 2.749504032006371,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public area, possibly a waiting area or a lobby, with some of them sitting on benches.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a room, some of them are looking at a screen.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a room, some of them are looking at a poster on the wall.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people standing in a public area, possibly a train station or subway, with some individuals looking at a poster or sign on the wall.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people standing in a public area, possibly a subway or train station, with some individuals holding bags and others looking around.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a room, some of them are facing the camera and others are looking in different directions.",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people standing in a room with a large poster on the wall.",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people standing in a public area, possibly a subway or train station, with some individuals holding bags and others standing near a bench.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are standing in a subway station, some are looking at a poster on the wall.",
+   "confidence": 0.9,
+   "timestamp": 95.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a subway station.",
+   "confidence": 0.9,
+   "timestamp": 217.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking in a public space, passing by a bench and a trash can.",
+   "confidence": 0.9,
+   "timestamp": 227.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a public space, with one person carrying a bag and another person sitting on a bench.",
+   "confidence": 0.9,
+   "timestamp": 237.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a subway station, some are sitting on benches, and one person is holding a bag.",
+   "confidence": 0.9,
+   "timestamp": 247.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a subway or train station.",
+   "confidence": 0.9,
+   "timestamp": 250.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public area, possibly a subway or train station, with some individuals engaged in conversation or looking around.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public area, possibly a subway or train station, with one person sitting on a bench.",
+   "confidence": 0.9,
+   "timestamp": 268.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public space, possibly a subway or train station, with some of them sitting on benches.",
+   "confidence": 0.9,
+   "timestamp": 278.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a public space, possibly a train station or a subway, with a backpack and a bag beside them.",
+   "confidence": 0.9,
+   "timestamp": 288.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a public space, possibly a train station or a subway, with some of them sitting on benches.",
+   "confidence": 0.9,
+   "timestamp": 298.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 3.8245641920075286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 3.4233073920040624,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.6260889600089286,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 3.9167012800025987,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 3.8101003199990373,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.745928895994439,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.384128575999057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 3.8855543039971963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.6,
+   "t_issue": 97.2,
+   "latency_s": 3.38141014399298,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 217.4,
+   "t_issue": 217.4,
+   "latency_s": 3.1074612160009565,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.4,
+   "t_issue": 227.4,
+   "latency_s": 3.4751203519990668,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 237.4,
+   "t_issue": 237.4,
+   "latency_s": 3.7412414720020024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.4,
+   "t_issue": 247.4,
+   "latency_s": 3.662882175995037,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.8,
+   "t_issue": 252.4,
+   "latency_s": 3.2783929599972907,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 258.4,
+   "latency_s": 3.8241372159973253,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.4,
+   "t_issue": 268.4,
+   "latency_s": 3.786766399993212,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.4,
+   "t_issue": 278.4,
+   "latency_s": 3.708939999996801,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.4,
+   "t_issue": 288.4,
+   "latency_s": 3.93581187199743,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.4,
+   "t_issue": 298.4,
+   "latency_s": 3.826475871988805,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": NaN,
+  "peak_ram_mb": NaN,
+  "mean_power_w": NaN,
+  "samples": 0
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 13,
+  "stage_runs": {
+   "diff": 1501,
+   "ssim": 31,
+   "detect": 59
+  },
+  "stage_s": {
+   "diff": 0.0013818239094689488,
+   "ssim": 4.7904031816869974e-05,
+   "detect": 0.001350527978502214
+  }
+ }
+}

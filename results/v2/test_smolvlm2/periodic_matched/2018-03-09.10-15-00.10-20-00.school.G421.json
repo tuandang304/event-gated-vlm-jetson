@@ -1,0 +1,295 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "periodic:21.431",
+ "frames": 14,
+ "dropped": 0,
+ "wall_s": 38.80402809599764,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 1.0,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking in the background",
+   "confidence": 0.9,
+   "timestamp": 21.433333333333334
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 64.3
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "laptop",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "person sitting on the couch",
+   "confidence": 0.9,
+   "timestamp": 107.16666666666667
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "coffee",
+    "table",
+    "glass"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 0.9,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people walking",
+   "confidence": 1.0,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "people are walking",
+   "confidence": 0.9,
+   "timestamp": 171.46666666666667
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "couch",
+    "glass",
+    "door"
+   ],
+   "action": "none",
+   "description": "people sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 192.9
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "chair"
+   ],
+   "action": "none",
+   "description": "people sitting at tables",
+   "confidence": 1.0,
+   "timestamp": 214.33333333333334
+  },
+  {
+   "objects": [
+    "person",
+    "table",
+    "glass",
+    "door",
+    "window"
+   ],
+   "action": "none",
+   "description": "people sitting at tables",
+   "confidence": 0.9,
+   "timestamp": 235.76666666666668
+  },
+  {
+   "objects": [
+    "person",
+    "laptop",
+    "table",
+    "couch",
+    "glass"
+   ],
+   "action": "none",
+   "description": "a person sitting on couch",
+   "confidence": 0.9,
+   "timestamp": 257.2
+  },
+  {
+   "objects": [
+    "two people walking",
+    "two people walking",
+    "two people walking",
+    "two people walking",
+    "two people walking"
+   ],
+   "action": "walking",
+   "description": "two people walking",
+   "confidence": 1.0,
+   "timestamp": 278.6333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.9529544959950726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.433333333333334,
+   "t_issue": 21.433333333333334,
+   "latency_s": 2.028006591979647,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 1.9198443519999273,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.3,
+   "t_issue": 64.3,
+   "latency_s": 1.8981371520203538,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 1.9372821120196022,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 107.16666666666667,
+   "t_issue": 107.16666666666667,
+   "latency_s": 2.0659702720004134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 1.9701478719944134,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 1.880790655995952,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.46666666666667,
+   "t_issue": 171.46666666666667,
+   "latency_s": 1.9462439680064563,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.9,
+   "t_issue": 192.9,
+   "latency_s": 1.9762544959958177,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.33333333333334,
+   "t_issue": 214.33333333333334,
+   "latency_s": 1.7075231680064462,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.76666666666668,
+   "t_issue": 235.76666666666668,
+   "latency_s": 1.9422901119978633,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.2,
+   "t_issue": 257.2,
+   "latency_s": 2.0363634880050085,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.6333333333333,
+   "t_issue": 278.6333333333333,
+   "latency_s": 2.0850841919891536,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 629.854,
+  "peak_ram_mb": 4992,
+  "mean_power_w": 16.84101604278075,
+  "samples": 187
+ },
+ "gate": null
+}

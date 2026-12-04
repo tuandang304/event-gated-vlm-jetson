@@ -1,0 +1,5651 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "periodic:1",
+ "frames": 301,
+ "dropped": 0,
+ "wall_s": 719.0809376319958,
+ "records": [
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, grass on the sidewalk, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 1.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "snow"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the sidewalk, a trash can on the street, grass on the sidewalk, and snow on the ground.",
+   "confidence": 0.85,
+   "timestamp": 2.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 3.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and a patch of grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 4.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass in the foreground, and a tree in the background.",
+   "confidence": 0.85,
+   "timestamp": 6.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 7.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 8.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, a tree, and a sidewalk with grass.",
+   "confidence": 0.85,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a person walking on the sidewalk, and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the sidewalk, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 11.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 12.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 13.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and a patch of grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 14.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and a patch of grass near the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash can",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and grass in the yard.",
+   "confidence": 0.85,
+   "timestamp": 16.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash can",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 17.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "trash bag"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a trash bag on the ground.",
+   "confidence": 0.85,
+   "timestamp": 18.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 19.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 21.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 22.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 23.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 24.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can on the sidewalk, a car parked on the street, a tree in the foreground, and a sidewalk with a curb.",
+   "confidence": 0.85,
+   "timestamp": 26.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can on the sidewalk, a car parked on the street, a tree on the sidewalk, and a person standing on the sidewalk",
+   "confidence": 0.85,
+   "timestamp": 27.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 28.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 29.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass. The sidewalk is made of concrete, and the grass is\u67af",
+   "confidence": 0.85,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "sidewalk edge"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, a sidewalk, and a sidewalk edge.",
+   "confidence": 0.85,
+   "timestamp": 31.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 32.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "person",
+    "trash_can",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can on the left side, a car parked on the right side, and a person standing in the middle of the street.",
+   "confidence": 0.85,
+   "timestamp": 33.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, a tree, and some grass. The sidewalk is made of concrete, and there is a shadow of a st",
+   "confidence": 0.85,
+   "timestamp": 34.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "person",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "trash_can",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can on the sidewalk and a car parked on the street.",
+   "confidence": 0.85,
+   "timestamp": 36.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, a sidewalk, and some grass.",
+   "confidence": 0.85,
+   "timestamp": 37.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "trash can",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can on the right side and a car parked on the left side. There is also a person standing on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 39.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the sidewalk, a trash can on the side of the road, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and some grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 41.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and some grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 42.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "tree",
+    "trash can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the sidewalk, a tree, and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 43.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the sidewalk, a trash can on the curb, grass on the ground, and a tree in the background.",
+   "confidence": 0.85,
+   "timestamp": 44.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 46.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 47.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 48.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 49.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the sidewalk, a trash can on the street, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass. The sidewalk is visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 51.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 52.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 53.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, a tree, and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 54.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, grass, and a tree. The sidewalk is visible, and there is no indication of any movement or activity.",
+   "confidence": 0.0,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and grass. The sidewalk is visible, and there is no indication of any movement or activity",
+   "confidence": 0.85,
+   "timestamp": 56.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 57.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and grass. The sidewalk is visible, and there is no indication of any movement or activity",
+   "confidence": 0.85,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass. The sidewalk is visible, and there is no indication of any movement or activity.",
+   "confidence": 0.0,
+   "timestamp": 59.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 61.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, a tree, a sidewalk, and some grass.",
+   "confidence": 0.85,
+   "timestamp": 62.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, a tree, a sidewalk, and some grass. The car is parked on the right side of the image, and the tree is on.",
+   "confidence": 0.85,
+   "timestamp": 63.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, and a person walking on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 64.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, grass, and a tree. The sidewalk is visible, and there is no indication of any movement or activity.",
+   "confidence": 0.0,
+   "timestamp": 66.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and some grass. The sidewalk is visible on the right side.",
+   "confidence": 0.85,
+   "timestamp": 67.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 68.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 69.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, a tree, a sidewalk, and some grass. The car is parked on the street, and the tree is located on the side.",
+   "confidence": 0.85,
+   "timestamp": 71.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, sidewalk, car, tree, and grass. There are no moving objects or actions happening.",
+   "confidence": 0.85,
+   "timestamp": 72.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 73.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "trash can",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a person walking on the sidewalk, a trash can on the curb, and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 74.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, sidewalk, car, tree, and grass. There are no moving objects or actions happening.",
+   "confidence": 0.5,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the sidewalk, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 76.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 77.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 78.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 79.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, a tree, and some grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 81.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 82.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 83.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car, a tree, and grass. The sidewalk is visible on the left side of the image.",
+   "confidence": 0.85,
+   "timestamp": 84.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass. The sidewalk is made of concrete, and there is a po",
+   "confidence": 0.85,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can on the sidewalk, a car parked on the street, a tree in the foreground, and a sidewalk with cracks.",
+   "confidence": 0.85,
+   "timestamp": 86.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 87.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 88.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 89.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash can",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and some grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and some grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 91.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 92.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree with no leaves, and grass on the ground.",
+   "confidence": 0.85,
+   "timestamp": 93.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the sidewalk, a trash can on the sidewalk, a tree on the sidewalk, and a sidewalk with a curb.",
+   "confidence": 0.85,
+   "timestamp": 94.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, a tree, a sidewalk, and some grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 96.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can on the sidewalk, a car parked on the street, a tree with no leaves, and some grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 97.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 98.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "tree",
+    "sidewalk",
+    "sidewalk edge"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and a sidewalk with a curb.",
+   "confidence": 0.85,
+   "timestamp": 99.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "person",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 101.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a sidewalk, a trash can, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 102.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 103.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 104.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a sidewalk, a car, and a tree. The sidewalk is made of concrete, and the car is parked on the street.",
+   "confidence": 0.85,
+   "timestamp": 106.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the side, a tree, and grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 107.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 108.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 109.0
+  },
+  {
+   "objects": [
+    "trash_can",
+    "car",
+    "sidewalk",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a trash can, a car parked on the sidewalk, a tree, and some grass. The sidewalk is made of concrete, and there is a po",
+   "confidence": 0.85,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and a sidewalk with cracks.",
+   "confidence": 0.85,
+   "timestamp": 111.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "tree",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a trash can, a car, a tree, and grass on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 112.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with a car parked on the side, a trash can on the sidewalk, a tree in the foreground, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 113.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a trash can on the sidewalk, grass on the ground, and a tree in the background.",
+   "confidence": 0.85,
+   "timestamp": 114.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "building"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the street, with a sidewalk and a building visible in the background.",
+   "confidence": 0.85,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the street, with a sidewalk and a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 116.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the street, with a black trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 117.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "A silver car is parked on the street, with a black car parked next to it.",
+   "confidence": 0.85,
+   "timestamp": 118.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 119.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 121.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 123.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 124.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 126.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 127.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 128.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 129.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "trash_can",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a person walking on the sidewalk, a trash can on the right side, and some grass in the.",
+   "confidence": 0.85,
+   "timestamp": 131.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 132.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with parked cars, a person walking on the sidewalk, and a trash can on the side of the road.",
+   "confidence": 0.8,
+   "timestamp": 133.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "trash_can",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "walking",
+   "description": "A car is parked on the street, with a person walking nearby. There is a trash can on the sidewalk, and some grass in the foreground.",
+   "confidence": 0.8,
+   "timestamp": 134.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a car.",
+   "confidence": 0.8,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and a car is parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 136.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and a car is parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 137.0
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and a car is parked on the street.",
+   "confidence": 0.8,
+   "timestamp": 138.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a car.",
+   "confidence": 0.8,
+   "timestamp": 139.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk, and another person is standing on the street.",
+   "confidence": 0.8,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "garbage_can",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can, and some grass in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 141.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a car parked on the left side, a trash can on the right side, a tree in the foreground, and grass on the right side.",
+   "confidence": 0.85,
+   "timestamp": 142.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trashcan",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trashcan on the right side, grass and trees in the foreground, and a sidewalk in the ",
+   "confidence": 0.85,
+   "timestamp": 143.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a trash can on the sidewalk, grass on the ground, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 144.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 146.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "garbage_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 147.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 148.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 149.0
+  },
+  {
+   "objects": [
+    "car",
+    "garbage can"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the street, with one car parked on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 151.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, some grass, and a tree on the\u5de6",
+   "confidence": 0.85,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 153.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 156.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 157.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 158.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 159.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and trees on a\u659c",
+   "confidence": 0.85,
+   "timestamp": 161.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 162.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 163.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 164.0
+  },
+  {
+   "objects": [
+    "car",
+    "garbage_can",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a garbage can on the right side, a sidewalk in the middle, some grass, and a building.",
+   "confidence": 0.85,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 166.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 167.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, grass and a tree on the sidewalk, and a driveway with a ",
+   "confidence": 0.85,
+   "timestamp": 168.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 169.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "garbage_can",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the sidewalk, a garbage can on the curb, a tree in the grass, and a parked car on the street.",
+   "confidence": 0.85,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the sidewalk near a car.",
+   "confidence": 0.8,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "person",
+    "garbage_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can on the right side, and a person standing near the trash can.",
+   "confidence": 0.85,
+   "timestamp": 172.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "tree",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, a tree on the left side, and a",
+   "confidence": 0.85,
+   "timestamp": 173.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a tree in the foreground, and a sidewalk in the middle.",
+   "confidence": 0.85,
+   "timestamp": 174.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "garbage_container"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a sidewalk, a trash can, and a garbage container on the right side.",
+   "confidence": 0.85,
+   "timestamp": 176.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 177.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk, grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 178.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 179.0
+  },
+  {
+   "objects": [
+    "car",
+    "dog house"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a dog house on the right side.",
+   "confidence": 0.85,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 181.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "garbage_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 182.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "building"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on the street, with one car driving away from the building.",
+   "confidence": 0.8,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "grass",
+    "trash_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street view with cars parked on the side, a sidewalk, grass, a trash can, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 184.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the side, a trash can on the sidewalk, grass in the foreground, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a tree on a",
+   "confidence": 0.85,
+   "timestamp": 186.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with cars parked on the side, a trash can on the sidewalk, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 187.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 188.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 189.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 191.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 192.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 193.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 194.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, and a trash can on the side of the road.",
+   "confidence": 0.85,
+   "timestamp": 196.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 197.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 198.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trashcan",
+    "garbage"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trashcan, and a garbage in the background.",
+   "confidence": 0.85,
+   "timestamp": 199.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 201.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 202.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 203.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "snow"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, some grass, and some snow on the ground.",
+   "confidence": 0.85,
+   "timestamp": 204.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "building",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a building, and a trash can on the right side of the image.",
+   "confidence": 0.85,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a trash can on the sidewalk, a patch of grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 206.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 207.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 208.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 209.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "car",
+    "dog house"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a dog house on the right side.",
+   "confidence": 0.85,
+   "timestamp": 211.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of a street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 212.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a trash can on the sidewalk, a patch of grass in the foreground, and a tree in the background.",
+   "confidence": 0.85,
+   "timestamp": 213.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 214.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of a street, with a sidewalk, a trash can, grass, and a tree nearby.",
+   "confidence": 0.85,
+   "timestamp": 216.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 217.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 218.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "grass",
+    "trash can",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of a street, with a sidewalk, grass, trash can, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 219.0
+  },
+  {
+   "objects": [
+    "car",
+    "garbage_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a garbage can on the right side.",
+   "confidence": 0.8,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of a street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 221.0
+  },
+  {
+   "objects": [
+    "car",
+    "dog house"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a dog house on the right side.",
+   "confidence": 0.85,
+   "timestamp": 222.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "garbage_container"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, and a garbage container in the background.",
+   "confidence": 0.85,
+   "timestamp": 223.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 224.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 227.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 228.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 229.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 231.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 233.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 234.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 236.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 237.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 238.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 239.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 241.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, and a tree in the background.",
+   "confidence": 0.85,
+   "timestamp": 242.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 243.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 246.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 247.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a trash can on the sidewalk, some grass, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 248.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 249.0
+  },
+  {
+   "objects": [
+    "car",
+    "trashcan"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the left side of the street, with a trashcan on the right side.",
+   "confidence": 0.8,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 251.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 252.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 253.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 254.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 256.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of the road, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 257.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 258.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 259.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 261.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 262.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 263.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 264.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of a street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 266.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 267.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of the road, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 269.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 271.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 272.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 273.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 276.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 277.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, some grass, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 278.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 279.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 281.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 282.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 283.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side and a trash can on the right side.",
+   "confidence": 0.85,
+   "timestamp": 284.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the side of the road, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 286.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 287.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 288.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.85,
+   "timestamp": 289.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 291.0
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "trash_can",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, a sidewalk, a trash can, some grass, and a tree.",
+   "confidence": 0.85,
+   "timestamp": 292.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street, with a trash can nearby.",
+   "confidence": 0.8,
+   "timestamp": 293.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 294.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 296.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 297.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 298.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 299.0
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.5812299519893713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 1.0,
+   "t_issue": 1.0,
+   "latency_s": 2.6761774719925597,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 2.0,
+   "t_issue": 2.0,
+   "latency_s": 2.6682504319906,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 3.0,
+   "t_issue": 3.0,
+   "latency_s": 2.70166851200338,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 4.0,
+   "t_issue": 4.0,
+   "latency_s": 2.776195391998044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.7104046719905455,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 6.0,
+   "t_issue": 6.0,
+   "latency_s": 2.6718382079998264,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 7.0,
+   "t_issue": 7.0,
+   "latency_s": 2.67300099201384,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 8.0,
+   "t_issue": 8.0,
+   "latency_s": 2.5507549439935246,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 9.0,
+   "t_issue": 9.0,
+   "latency_s": 2.533344223993481,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.624751359995571,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 11.0,
+   "t_issue": 11.0,
+   "latency_s": 2.5856407359970035,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 12.0,
+   "t_issue": 12.0,
+   "latency_s": 2.5413208639947698,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 13.0,
+   "t_issue": 13.0,
+   "latency_s": 2.5851928000047337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 14.0,
+   "t_issue": 14.0,
+   "latency_s": 2.7764571519946912,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.7771149439940928,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.0,
+   "t_issue": 16.0,
+   "latency_s": 2.701556255997275,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 17.0,
+   "t_issue": 17.0,
+   "latency_s": 2.697206464014016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 18.0,
+   "t_issue": 18.0,
+   "latency_s": 2.6027671360061504,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 19.0,
+   "t_issue": 19.0,
+   "latency_s": 2.639699648003443,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.5372327039949596,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 21.0,
+   "t_issue": 21.0,
+   "latency_s": 2.5609470079944003,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 22.0,
+   "t_issue": 22.0,
+   "latency_s": 2.5512678079976467,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 23.0,
+   "t_issue": 23.0,
+   "latency_s": 2.5363864000100875,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 24.0,
+   "t_issue": 24.0,
+   "latency_s": 2.6951912000076845,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.531781375990249,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 26.0,
+   "t_issue": 26.0,
+   "latency_s": 2.767110752000008,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 27.0,
+   "t_issue": 27.0,
+   "latency_s": 2.681015872003627,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 28.0,
+   "t_issue": 28.0,
+   "latency_s": 2.4320784640003694,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 29.0,
+   "t_issue": 29.0,
+   "latency_s": 2.396622304004268,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.990497888007667,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 31.0,
+   "t_issue": 31.0,
+   "latency_s": 2.633448832013528,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 32.0,
+   "t_issue": 32.0,
+   "latency_s": 2.4624282239965396,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.0,
+   "t_issue": 33.0,
+   "latency_s": 2.68152620800538,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.0,
+   "t_issue": 34.0,
+   "latency_s": 3.057507808000082,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.4178068799956236,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 36.0,
+   "t_issue": 36.0,
+   "latency_s": 2.4629469440114917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 37.0,
+   "t_issue": 37.0,
+   "latency_s": 2.4698718400031794,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 38.0,
+   "t_issue": 38.0,
+   "latency_s": 2.6522427519958,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 39.0,
+   "t_issue": 39.0,
+   "latency_s": 2.552002144002472,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.662956479995046,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 41.0,
+   "t_issue": 41.0,
+   "latency_s": 2.6961311680061044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.0,
+   "t_issue": 42.0,
+   "latency_s": 2.7167303359892685,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 43.0,
+   "t_issue": 43.0,
+   "latency_s": 2.342922144001932,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 44.0,
+   "t_issue": 44.0,
+   "latency_s": 2.618088000002899,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.5554632959974697,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 46.0,
+   "t_issue": 46.0,
+   "latency_s": 2.52411475199915,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 47.0,
+   "t_issue": 47.0,
+   "latency_s": 2.5015442239964614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 48.0,
+   "t_issue": 48.0,
+   "latency_s": 2.558607391998521,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 49.0,
+   "t_issue": 49.0,
+   "latency_s": 2.499273887995514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.6011821439897176,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 51.0,
+   "t_issue": 51.0,
+   "latency_s": 2.5513318720040843,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 52.0,
+   "t_issue": 52.0,
+   "latency_s": 2.5891905600001337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 53.0,
+   "t_issue": 53.0,
+   "latency_s": 2.5807129919994622,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 54.0,
+   "t_issue": 54.0,
+   "latency_s": 2.5142568960000062,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.623774208012037,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 56.0,
+   "t_issue": 56.0,
+   "latency_s": 2.803335392003646,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 57.0,
+   "t_issue": 57.0,
+   "latency_s": 2.562777248007478,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 58.0,
+   "latency_s": 2.8010652480006684,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 59.0,
+   "t_issue": 59.0,
+   "latency_s": 2.694837535993429,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.3565646719944198,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 61.0,
+   "t_issue": 61.0,
+   "latency_s": 2.4335109120002016,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 62.0,
+   "t_issue": 62.0,
+   "latency_s": 2.4786323199950857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 63.0,
+   "t_issue": 63.0,
+   "latency_s": 3.029932959994767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 64.0,
+   "t_issue": 64.0,
+   "latency_s": 2.460356256007799,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.549561312000151,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.0,
+   "t_issue": 66.0,
+   "latency_s": 2.7080007680051494,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 67.0,
+   "t_issue": 67.0,
+   "latency_s": 2.623089311993681,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 68.0,
+   "t_issue": 68.0,
+   "latency_s": 2.5530708160076756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 69.0,
+   "t_issue": 69.0,
+   "latency_s": 2.422504703994491,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.587274752004305,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 71.0,
+   "t_issue": 71.0,
+   "latency_s": 3.0975646400038386,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 72.0,
+   "t_issue": 72.0,
+   "latency_s": 2.4661866560054477,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 73.0,
+   "t_issue": 73.0,
+   "latency_s": 2.4373053760064067,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.0,
+   "t_issue": 74.0,
+   "latency_s": 2.7097662080050213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.4617789760086453,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 76.0,
+   "t_issue": 76.0,
+   "latency_s": 2.444187936009257,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 77.0,
+   "t_issue": 77.0,
+   "latency_s": 2.444660704000853,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 78.0,
+   "t_issue": 78.0,
+   "latency_s": 2.5414490240073064,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 79.0,
+   "t_issue": 79.0,
+   "latency_s": 2.4455880320019787,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.55300521600293,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 81.0,
+   "t_issue": 81.0,
+   "latency_s": 2.5964319040067494,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 82.0,
+   "t_issue": 82.0,
+   "latency_s": 2.506998527998803,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.0,
+   "t_issue": 83.0,
+   "latency_s": 2.60257475200342,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.0,
+   "t_issue": 84.0,
+   "latency_s": 2.6609786239860114,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 3.021190176004893,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 86.0,
+   "t_issue": 86.0,
+   "latency_s": 2.7608468159887707,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 87.0,
+   "t_issue": 87.0,
+   "latency_s": 2.540322720000404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 88.0,
+   "t_issue": 88.0,
+   "latency_s": 2.518571583990706,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.0,
+   "t_issue": 89.0,
+   "latency_s": 2.51902582400362,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.698565664002672,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 91.0,
+   "t_issue": 91.0,
+   "latency_s": 2.7017355199932354,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 92.0,
+   "t_issue": 92.0,
+   "latency_s": 2.535801983991405,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 93.0,
+   "t_issue": 93.0,
+   "latency_s": 2.6742340159980813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 94.0,
+   "t_issue": 94.0,
+   "latency_s": 2.7490519999992102,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.6126135360100307,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 96.0,
+   "t_issue": 96.0,
+   "latency_s": 2.5417823040043004,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 97.0,
+   "t_issue": 97.0,
+   "latency_s": 2.7007501759944716,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 98.0,
+   "t_issue": 98.0,
+   "latency_s": 2.539440095992177,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 99.0,
+   "t_issue": 99.0,
+   "latency_s": 2.7951213759952225,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.5004118719953112,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 101.0,
+   "t_issue": 101.0,
+   "latency_s": 2.541433472011704,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 102.0,
+   "t_issue": 102.0,
+   "latency_s": 2.3803510400030063,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.0,
+   "t_issue": 103.0,
+   "latency_s": 2.541523359992425,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 104.0,
+   "t_issue": 104.0,
+   "latency_s": 2.569755071992404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.562384959994233,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 106.0,
+   "t_issue": 106.0,
+   "latency_s": 2.823331360006705,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 107.0,
+   "t_issue": 107.0,
+   "latency_s": 2.562232159994892,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 108.0,
+   "t_issue": 108.0,
+   "latency_s": 2.595034496000153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 109.0,
+   "t_issue": 109.0,
+   "latency_s": 2.4521332799922675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.9897624000004726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 111.0,
+   "t_issue": 111.0,
+   "latency_s": 2.730721824002103,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 112.0,
+   "t_issue": 112.0,
+   "latency_s": 2.4563922559900675,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 113.0,
+   "t_issue": 113.0,
+   "latency_s": 2.619872256007511,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 114.0,
+   "t_issue": 114.0,
+   "latency_s": 2.497009024009458,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.202212992007844,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.0,
+   "t_issue": 116.0,
+   "latency_s": 2.0689769279997563,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 117.0,
+   "t_issue": 117.0,
+   "latency_s": 1.853496512005222,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 118.0,
+   "t_issue": 118.0,
+   "latency_s": 1.9302039360045455,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 119.0,
+   "t_issue": 119.0,
+   "latency_s": 1.863015679991804,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 1.9083553920063423,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 121.0,
+   "t_issue": 121.0,
+   "latency_s": 2.4817675839876756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 122.0,
+   "latency_s": 2.034839104002458,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 123.0,
+   "t_issue": 123.0,
+   "latency_s": 2.0485020159976557,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 124.0,
+   "t_issue": 124.0,
+   "latency_s": 2.4761497600120492,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.6408045120042516,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 126.0,
+   "t_issue": 126.0,
+   "latency_s": 2.024633344000904,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 127.0,
+   "t_issue": 127.0,
+   "latency_s": 2.051601120008854,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.0,
+   "t_issue": 128.0,
+   "latency_s": 2.0244828479917487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 129.0,
+   "t_issue": 129.0,
+   "latency_s": 2.850885088002542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.8563511359971017,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 131.0,
+   "t_issue": 131.0,
+   "latency_s": 2.886068192005041,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 132.0,
+   "t_issue": 132.0,
+   "latency_s": 1.6530779839958996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.0,
+   "t_issue": 133.0,
+   "latency_s": 2.238878880001721,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 134.0,
+   "t_issue": 134.0,
+   "latency_s": 2.6047655360016506,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 1.716445087993634,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 136.0,
+   "t_issue": 136.0,
+   "latency_s": 1.8518636799999513,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.0,
+   "t_issue": 137.0,
+   "latency_s": 1.8525599999993574,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 138.0,
+   "t_issue": 138.0,
+   "latency_s": 1.853345855997759,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 139.0,
+   "t_issue": 139.0,
+   "latency_s": 1.7126969280070625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.2962351360038156,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 141.0,
+   "t_issue": 141.0,
+   "latency_s": 2.634074784000404,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 142.0,
+   "t_issue": 142.0,
+   "latency_s": 2.726413088006666,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 143.0,
+   "t_issue": 143.0,
+   "latency_s": 2.800722911997582,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 144.0,
+   "t_issue": 144.0,
+   "latency_s": 2.537851551998756,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.884123007999733,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 146.0,
+   "t_issue": 146.0,
+   "latency_s": 2.8775160959921777,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 147.0,
+   "t_issue": 147.0,
+   "latency_s": 2.6294083840039093,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 148.0,
+   "t_issue": 148.0,
+   "latency_s": 2.6411461440002313,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 149.0,
+   "t_issue": 149.0,
+   "latency_s": 2.8721629440115066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 1.8983480320021044,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 151.0,
+   "t_issue": 151.0,
+   "latency_s": 2.0559081920073368,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 152.0,
+   "latency_s": 2.8401307520107366,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.0,
+   "t_issue": 153.0,
+   "latency_s": 2.044717376003973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 154.0,
+   "latency_s": 2.0460571519943187,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.653374975998304,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 156.0,
+   "t_issue": 156.0,
+   "latency_s": 2.655932319990825,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 157.0,
+   "t_issue": 157.0,
+   "latency_s": 2.6563075200101594,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 158.0,
+   "t_issue": 158.0,
+   "latency_s": 2.652956128004007,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 159.0,
+   "t_issue": 159.0,
+   "latency_s": 2.670898751995992,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.866239584007417,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 161.0,
+   "t_issue": 161.0,
+   "latency_s": 2.956620864002616,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 162.0,
+   "t_issue": 162.0,
+   "latency_s": 2.0605421439977363,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 163.0,
+   "t_issue": 163.0,
+   "latency_s": 2.867179296008544,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 164.0,
+   "t_issue": 164.0,
+   "latency_s": 2.862907296002959,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.7585732479928993,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.0,
+   "t_issue": 166.0,
+   "latency_s": 2.652973023999948,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 167.0,
+   "t_issue": 167.0,
+   "latency_s": 2.04912163199333,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 168.0,
+   "t_issue": 168.0,
+   "latency_s": 2.7680283520021476,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 169.0,
+   "t_issue": 169.0,
+   "latency_s": 2.626033856009599,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.739864736009622,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.0,
+   "t_issue": 171.0,
+   "latency_s": 1.7176880960032577,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 172.0,
+   "t_issue": 172.0,
+   "latency_s": 2.6840508159948513,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 173.0,
+   "t_issue": 173.0,
+   "latency_s": 2.872745856002439,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 174.0,
+   "t_issue": 174.0,
+   "latency_s": 2.8967550399975153,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.8661760639952263,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 176.0,
+   "t_issue": 176.0,
+   "latency_s": 2.5113740479864646,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 177.0,
+   "t_issue": 177.0,
+   "latency_s": 2.4328539519920014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 178.0,
+   "t_issue": 178.0,
+   "latency_s": 2.6379188479913864,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 179.0,
+   "t_issue": 179.0,
+   "latency_s": 2.0221738559921505,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.040516512002796,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 181.0,
+   "t_issue": 181.0,
+   "latency_s": 2.016524480000953,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 182.0,
+   "t_issue": 182.0,
+   "latency_s": 2.653978111993638,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 183.0,
+   "latency_s": 2.1000520319939824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 184.0,
+   "t_issue": 184.0,
+   "latency_s": 2.432454656009213,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.601959519990487,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.0,
+   "t_issue": 186.0,
+   "latency_s": 2.8784825920010917,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 187.0,
+   "t_issue": 187.0,
+   "latency_s": 2.470600832006312,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.0,
+   "t_issue": 188.0,
+   "latency_s": 1.908532768007717,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 189.0,
+   "t_issue": 189.0,
+   "latency_s": 1.920276479999302,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.8947777920111548,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 191.0,
+   "t_issue": 191.0,
+   "latency_s": 1.906088224000996,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 192.0,
+   "t_issue": 192.0,
+   "latency_s": 2.039923712000018,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 193.0,
+   "t_issue": 193.0,
+   "latency_s": 1.8991904959984822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 194.0,
+   "t_issue": 194.0,
+   "latency_s": 1.9015626879991032,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.0125320959923556,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 196.0,
+   "t_issue": 196.0,
+   "latency_s": 2.199912640004186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 197.0,
+   "t_issue": 197.0,
+   "latency_s": 1.8992455679981504,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 198.0,
+   "t_issue": 198.0,
+   "latency_s": 1.9029573440056993,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 199.0,
+   "t_issue": 199.0,
+   "latency_s": 2.3100129600061337,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.015446528006578,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 201.0,
+   "t_issue": 201.0,
+   "latency_s": 1.8543724480114179,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.0,
+   "t_issue": 202.0,
+   "latency_s": 1.8763842879998265,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 203.0,
+   "t_issue": 203.0,
+   "latency_s": 1.8810932799970033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 204.0,
+   "t_issue": 204.0,
+   "latency_s": 2.481246720009949,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.392783136005164,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 206.0,
+   "t_issue": 206.0,
+   "latency_s": 2.507449216005625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 207.0,
+   "t_issue": 207.0,
+   "latency_s": 1.8691434559877962,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 208.0,
+   "t_issue": 208.0,
+   "latency_s": 1.8809359359875089,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 209.0,
+   "t_issue": 209.0,
+   "latency_s": 2.022518048004713,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 1.9037045440054499,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 211.0,
+   "t_issue": 211.0,
+   "latency_s": 2.0485745600017253,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 212.0,
+   "t_issue": 212.0,
+   "latency_s": 1.9395751679985551,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 213.0,
+   "t_issue": 213.0,
+   "latency_s": 2.5886916480085347,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.0,
+   "t_issue": 214.0,
+   "latency_s": 1.8912614400032908,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 1.8885210560110863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.0,
+   "t_issue": 216.0,
+   "latency_s": 2.4734764480090234,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 217.0,
+   "t_issue": 217.0,
+   "latency_s": 1.875889343995368,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 218.0,
+   "t_issue": 218.0,
+   "latency_s": 1.8567978560022311,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 219.0,
+   "t_issue": 219.0,
+   "latency_s": 2.524893088004319,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.034591775998706,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 221.0,
+   "t_issue": 221.0,
+   "latency_s": 1.9461311040067812,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 222.0,
+   "t_issue": 222.0,
+   "latency_s": 2.059174751993851,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 223.0,
+   "t_issue": 223.0,
+   "latency_s": 2.3797025919920998,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 224.0,
+   "t_issue": 224.0,
+   "latency_s": 1.898270463992958,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 1.8919158079952467,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 226.0,
+   "latency_s": 1.9064822399959667,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 227.0,
+   "t_issue": 227.0,
+   "latency_s": 1.9153999039990595,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 228.0,
+   "t_issue": 228.0,
+   "latency_s": 1.8703011840116233,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 229.0,
+   "t_issue": 229.0,
+   "latency_s": 2.0617348800005857,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 1.871987328006071,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 231.0,
+   "t_issue": 231.0,
+   "latency_s": 1.9148206719983136,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 232.0,
+   "latency_s": 1.9096208319970174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.0,
+   "t_issue": 233.0,
+   "latency_s": 2.0482316160050686,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 234.0,
+   "t_issue": 234.0,
+   "latency_s": 1.8594330880005145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 1.9067968000017572,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 236.0,
+   "t_issue": 236.0,
+   "latency_s": 1.9100731520011323,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 237.0,
+   "t_issue": 237.0,
+   "latency_s": 1.9112741759890923,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 238.0,
+   "t_issue": 238.0,
+   "latency_s": 2.0597516160050873,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 239.0,
+   "t_issue": 239.0,
+   "latency_s": 1.9145593599969288,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 1.9095712319976883,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 241.0,
+   "t_issue": 241.0,
+   "latency_s": 1.9143325120094232,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 242.0,
+   "t_issue": 242.0,
+   "latency_s": 2.3103662400098983,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 243.0,
+   "t_issue": 243.0,
+   "latency_s": 1.8884590079978807,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 244.0,
+   "latency_s": 1.9110664000036195,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 1.911751968000317,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 246.0,
+   "t_issue": 246.0,
+   "latency_s": 1.9172759040084202,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 247.0,
+   "t_issue": 247.0,
+   "latency_s": 1.9159095999930287,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 248.0,
+   "t_issue": 248.0,
+   "latency_s": 2.472261183997034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 249.0,
+   "t_issue": 249.0,
+   "latency_s": 2.3020716159953736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.0360391680005705,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.0,
+   "t_issue": 251.0,
+   "latency_s": 1.8948073920037132,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 252.0,
+   "t_issue": 252.0,
+   "latency_s": 1.910560128002544,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 253.0,
+   "t_issue": 253.0,
+   "latency_s": 1.9167524479998974,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 254.0,
+   "t_issue": 254.0,
+   "latency_s": 1.8837319040030707,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 1.9081395199900726,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 256.0,
+   "t_issue": 256.0,
+   "latency_s": 1.860008639996522,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.0,
+   "t_issue": 257.0,
+   "latency_s": 1.929320960000041,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 258.0,
+   "t_issue": 258.0,
+   "latency_s": 1.887415807999787,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 259.0,
+   "t_issue": 259.0,
+   "latency_s": 1.9061031360033667,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 1.9066625920095248,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 261.0,
+   "t_issue": 261.0,
+   "latency_s": 1.908668256000965,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 262.0,
+   "t_issue": 262.0,
+   "latency_s": 1.889152543997625,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 263.0,
+   "t_issue": 263.0,
+   "latency_s": 1.9115817599958973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 264.0,
+   "t_issue": 264.0,
+   "latency_s": 1.9123845439899014,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 1.8737710720015457,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.0,
+   "t_issue": 266.0,
+   "latency_s": 1.9457536319969222,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 267.0,
+   "t_issue": 267.0,
+   "latency_s": 1.9037711679993663,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 268.0,
+   "latency_s": 1.9318094720074441,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 269.0,
+   "t_issue": 269.0,
+   "latency_s": 1.899807616006001,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 1.859418079999159,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 271.0,
+   "t_issue": 271.0,
+   "latency_s": 1.9063425600033952,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 272.0,
+   "t_issue": 272.0,
+   "latency_s": 1.875560319997021,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.0,
+   "t_issue": 273.0,
+   "latency_s": 1.9108904960012296,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 274.0,
+   "t_issue": 274.0,
+   "latency_s": 1.895776767996722,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 1.901687296005548,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 276.0,
+   "t_issue": 276.0,
+   "latency_s": 1.8573138880019542,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.0,
+   "t_issue": 277.0,
+   "latency_s": 1.866620447995956,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 278.0,
+   "t_issue": 278.0,
+   "latency_s": 2.4581443200004287,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.0,
+   "t_issue": 279.0,
+   "latency_s": 1.8800898879999295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 1.87923583999509,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 281.0,
+   "t_issue": 281.0,
+   "latency_s": 1.8913842239999212,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 282.0,
+   "t_issue": 282.0,
+   "latency_s": 1.8651178240106674,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.0,
+   "t_issue": 283.0,
+   "latency_s": 1.9031189439992886,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.0,
+   "t_issue": 284.0,
+   "latency_s": 2.0368424319894984,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 1.9170192960009445,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 286.0,
+   "t_issue": 286.0,
+   "latency_s": 1.9391043840005295,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 287.0,
+   "t_issue": 287.0,
+   "latency_s": 2.3019478720088955,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 288.0,
+   "t_issue": 288.0,
+   "latency_s": 1.881171679997351,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 289.0,
+   "t_issue": 289.0,
+   "latency_s": 1.8783310720027657,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 1.909246688010171,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 291.0,
+   "t_issue": 291.0,
+   "latency_s": 1.8914242239989107,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 292.0,
+   "t_issue": 292.0,
+   "latency_s": 2.3856197120039724,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 293.0,
+   "t_issue": 293.0,
+   "latency_s": 1.86237350400188,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 294.0,
+   "t_issue": 294.0,
+   "latency_s": 1.9035080000030575,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 1.91356099199038,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 296.0,
+   "t_issue": 296.0,
+   "latency_s": 1.9059334399935324,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 297.0,
+   "t_issue": 297.0,
+   "latency_s": 1.9115576960030012,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 298.0,
+   "t_issue": 298.0,
+   "latency_s": 1.9221321920049377,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 299.0,
+   "t_issue": 299.0,
+   "latency_s": 1.9059296960040228,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 1.9180458880000515,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 12345.8656,
+  "peak_ram_mb": 3877,
+  "mean_power_w": 17.68748653295129,
+  "samples": 3490
+ },
+ "gate": null
+}

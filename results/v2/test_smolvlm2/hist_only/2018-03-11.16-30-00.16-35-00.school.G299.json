@@ -1,0 +1,285 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1502,
+ "dropped": 0,
+ "wall_s": 41.32971494397498,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "window"
+   ],
+   "action": "standing",
+   "description": "standing",
+   "confidence": 0.99,
+   "timestamp": 38.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "table",
+    "chairs",
+    "ball",
+    "basketball hoop"
+   ],
+   "action": "standing",
+   "description": "group of people",
+   "confidence": 0.99,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "person",
+    "table",
+    "chair",
+    "ball"
+   ],
+   "action": "standing",
+   "description": "group of people",
+   "confidence": 0.99,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "group of people sitting on chairs",
+    "group of people standing",
+    "group of people sitting on bleachers",
+    "group of people standing",
+    "group of people sitting on bleachers"
+   ],
+   "action": "none",
+   "description": "group of people sitting on chairs",
+   "confidence": 0.9,
+   "timestamp": 152.0
+  },
+  {
+   "objects": [
+    "group of people",
+    "table",
+    "chair",
+    "person",
+    "ball"
+   ],
+   "action": "standing",
+   "description": "group of people",
+   "confidence": 0.99,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 183.0
+  },
+  {
+   "objects": [
+    "person",
+    "group of people",
+    "table",
+    "chair",
+    "door"
+   ],
+   "action": "standing",
+   "description": "group of people",
+   "confidence": 0.99,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "group of people sitting on chairs",
+    "group of people standing",
+    "group of people sitting on bleachers",
+    "group of people standing",
+    "group of people sitting on bleachers"
+   ],
+   "action": "none",
+   "description": "group of people sitting on chairs",
+   "confidence": 0.9,
+   "timestamp": 232.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "ball",
+    "screen"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 244.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 273.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "people walking on the court",
+   "confidence": 0.99,
+   "timestamp": 275.4
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "walking",
+   "confidence": 0.99,
+   "timestamp": 277.4
+  },
+  {
+   "objects": [
+    "two people walking",
+    "group of people sitting",
+    "group of people standing",
+    "group of people standing",
+    "group of people standing"
+   ],
+   "action": "walking",
+   "description": "people walking",
+   "confidence": 0.9,
+   "timestamp": 279.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 38.0,
+   "t_issue": 39.6,
+   "latency_s": 1.9106895999866538,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 2.1165297600091435,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 131.6,
+   "latency_s": 1.9907627840002533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 152.0,
+   "t_issue": 153.6,
+   "latency_s": 2.462752735998947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 161.6,
+   "latency_s": 1.9981296320038382,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.0,
+   "t_issue": 184.6,
+   "latency_s": 1.9019758079957683,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 191.6,
+   "latency_s": 2.0035949439916294,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.0,
+   "t_issue": 233.6,
+   "latency_s": 2.4880799999809824,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 244.0,
+   "t_issue": 245.6,
+   "latency_s": 1.998226783995051,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 273.4,
+   "t_issue": 275.0,
+   "latency_s": 1.9156932159967255,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.4,
+   "t_issue": 277.0,
+   "latency_s": 1.7482201280072331,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 277.4,
+   "t_issue": 279.0,
+   "latency_s": 1.8801286719972268,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.4,
+   "t_issue": 281.0,
+   "latency_s": 2.1957483519800007,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 633.8926000000001,
+  "peak_ram_mb": 5021,
+  "mean_power_w": 15.847315,
+  "samples": 200
+ },
+ "gate": {
+  "frames": 1501,
+  "fired": 18,
+  "stage_runs": {
+   "hist": 1501
+  },
+  "stage_s": {
+   "hist": 0.7276613115973305
+  }
+ }
+}

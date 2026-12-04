@@ -1,0 +1,377 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "gate",
+ "frames": 1500,
+ "dropped": 0,
+ "wall_s": 62.44838479999453,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 1.0,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "red car",
+    "gray car",
+    "gray car 2"
+   ],
+   "action": "none",
+   "description": "no people or vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 50.6
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no cars are moving",
+   "confidence": 1.0,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 1.0,
+   "timestamp": 74.6
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "suv",
+    "truck",
+    "person"
+   ],
+   "action": "none",
+   "description": "no movement or people/vehicles are visible",
+   "confidence": 0.99,
+   "timestamp": 84.4
+  },
+  {
+   "objects": [
+    "person",
+    "red truck",
+    "black car",
+    "gray car",
+    "person"
+   ],
+   "action": "none",
+   "description": "person",
+   "confidence": 1.0,
+   "timestamp": 89.2
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "boat",
+    "person"
+   ],
+   "action": "none",
+   "description": "no movement or people/vehicles are visible",
+   "confidence": 0.9,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "gray car",
+    "white car",
+    "red truck"
+   ],
+   "action": "none",
+   "description": "cars",
+   "confidence": 0.9,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "white truck",
+    "gray car",
+    "gray car"
+   ],
+   "action": "none",
+   "description": "no cars moving",
+   "confidence": 0.99,
+   "timestamp": 137.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "no action",
+   "confidence": 1.0,
+   "timestamp": 154.0
+  },
+  {
+   "objects": [
+    "silver suv",
+    "black car",
+    "red car",
+    "white car",
+    "orange truck"
+   ],
+   "action": "none",
+   "description": "a car is driving away",
+   "confidence": 0.9,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 1.0,
+   "timestamp": 185.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "cars are parked",
+   "confidence": 1.0,
+   "timestamp": 202.6
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "bike",
+    "pedestrian"
+   ],
+   "action": "none",
+   "description": "The image captures a scene of a parking lot with a few cars and a truck parked in the foreground. The parking lot is surrounded by a few buildings and a grassy,",
+   "confidence": 0.99,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "red car",
+    "white car",
+    "gray car",
+    "person"
+   ],
+   "action": "none",
+   "description": "no cars or people are visible",
+   "confidence": 0.99,
+   "timestamp": 235.8
+  },
+  {
+   "objects": [
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 251.4
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "suv"
+   ],
+   "action": "none",
+   "description": "parked",
+   "confidence": 0.9,
+   "timestamp": 268.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "stop sign"
+   ],
+   "action": "none",
+   "description": "there are no people or vehicles moving",
+   "confidence": 0.9,
+   "timestamp": 284.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "t_issue": 10.6,
+   "latency_s": 1.9385202559933532,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.6,
+   "t_issue": 52.2,
+   "latency_s": 2.2119681279873475,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 58.0,
+   "t_issue": 61.4,
+   "latency_s": 1.6062604479957372,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 74.6,
+   "t_issue": 76.4,
+   "latency_s": 1.8470166719926056,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 84.4,
+   "t_issue": 86.0,
+   "latency_s": 2.1170167039963417,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 89.2,
+   "t_issue": 91.6,
+   "latency_s": 1.9060763840097934,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.4,
+   "t_issue": 108.2,
+   "latency_s": 1.9619659199961461,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 1.9791386240103748,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 137.6,
+   "t_issue": 139.2,
+   "latency_s": 2.003735551988939,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 154.0,
+   "t_issue": 155.6,
+   "latency_s": 1.6380475840123836,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.8,
+   "t_issue": 172.4,
+   "latency_s": 2.1098844800144434,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.8,
+   "t_issue": 189.0,
+   "latency_s": 1.8786673919821624,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 202.6,
+   "t_issue": 205.2,
+   "latency_s": 1.8745351679972373,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 221.6,
+   "latency_s": 2.601672832010081,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.8,
+   "t_issue": 237.4,
+   "latency_s": 2.07429868800682,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 251.4,
+   "t_issue": 253.2,
+   "latency_s": 1.608705183985876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 268.0,
+   "t_issue": 270.0,
+   "latency_s": 1.7389691520074848,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 284.2,
+   "t_issue": 286.6,
+   "latency_s": 1.8045891840010881,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 857.702,
+  "peak_ram_mb": 5072,
+  "mean_power_w": 14.200364238410595,
+  "samples": 302
+ },
+ "gate": {
+  "frames": 1499,
+  "fired": 67,
+  "stage_runs": {
+   "diff": 1499,
+   "ssim": 342,
+   "detect": 316
+  },
+  "stage_s": {
+   "diff": 2.748366816143971,
+   "ssim": 0.7850659519899637,
+   "detect": 7.840999712061603
+  }
+ }
+}
