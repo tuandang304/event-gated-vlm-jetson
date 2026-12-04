@@ -175,3 +175,14 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    phase (three clips) is extended to all twelve test clips for the gate and periodic 5 s (`realtime --all-clips`, output
    `realtimeall_qwen25vl3b`); the three-clip result is kept and reported as pre-registered, the twelve-clip result as exploratory.
    Method code on the board was byte-identical to the test run (only `scripts/` differed).
+9. (operational, found after the cross-review) The board was shared with another project's TensorRT jobs (OpenResearch runs that
+   build engines with `trtexec` and run `python3 -m bench.main`), on board-day 3 at 07:13-07:34, 07:40-08:25 and from 09:56. Their
+   process list and start/exit times are on the board under `~/.orx/engine/runs/`. Effects: (a) the SmolVLM2 idle re-measurement
+   (about 07:41) and its 45-minute stability test (07:43-08:28) overlapped the second job; both were moved to
+   `quarantine_overlap/` and are re-measured; (b) the first E3 attempt (entry 8) lost its server to two out-of-memory kills
+   triggered while the third job was running (10:03 and 10:13); three Qwen2-VL-2B periodic 5 s cost clips finished after
+   09:56:15 and were quarantined; the 12-clip real-time run produced no clip. All of these are redone by `e4.sh`, which waits until no
+   foreign job has run for 5 minutes and logs foreign processes every 5 s (`results_v2/logs/foreign_e4.log`). The main test
+   (board-days 2-3, before 07:13) has no recorded foreign job, and its per-clip mean power is tight for every periodic schedule
+   (spread at most 1.2 W over 12 clips), which a concurrent engine build would not leave; the unidentified 0.7 GB `python3` at the
+   first Qwen2-VL-2B kill (entry 5) remains unexplained.
