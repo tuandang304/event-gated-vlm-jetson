@@ -160,9 +160,11 @@ def main():
         report(out, test, dev, ec, pr)
 
 
-def idle_w(out, model):
+def idle_w(out, model, original=False):
     import re
     f = out / f"idle_{model}.log"
+    if not original and (out / f"idle_{model}_remeasure.log").exists():  # post-hoc re-measurement (PROTOCOL_v2 deviation 7) replaces the original
+        f = out / f"idle_{model}_remeasure.log"
     vals = [int(m[1]) for l in f.read_text().splitlines() if (m := re.search(r"VDD_IN (\d+)mW", l))] if f.exists() else []
     return float(np.mean(vals)) / 1000 if vals else float("nan")
 
@@ -264,10 +266,14 @@ def report(out, test, dev, ec, pr):
     for f in sorted(out.glob("stability_cache*.jsonl")):
         L = [json.loads(x) for x in f.read_text().splitlines() if x.strip()]
         rss = [x["rss_kib"] for x in L if x["rss_kib"]]
+        sysm = [x["mem_used_mib"] for x in L if x.get("mem_used_mib")]
         st[f.stem] = {"requests": len(L), "minutes": L[-1]["t"] / 60 if L else 0, "rss_first_mib": rss[0] / 1024 if rss else None,
                       "rss_max_mib": max(rss) / 1024 if rss else None, "rss_last_mib": rss[-1] / 1024 if rss else None,
+                      "sys_min_mib": min(sysm) if sysm else None, "sys_max_mib": max(sysm) if sysm else None,
                       "died": any(x["err"] for x in L) or (L and not L[-1]["rss_kib"])}
     rep["stability"] = st
+    rep["idle_w"] = {k: idle_w(out, m) for k, m in VLMS.items()}  # used value (re-measured where a re-measurement exists)
+    rep["idle_w_original"] = {k: idle_w(out, m, original=True) for k, m in VLMS.items()}
     for f in ("selected.json", "dev_live.json", "dev_sweep.json"):
         if (out / f).exists():
             rep[f[:-5]] = json.loads((out / f).read_text())

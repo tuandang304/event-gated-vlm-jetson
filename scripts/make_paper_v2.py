@@ -99,9 +99,11 @@ def main():
     for k, v in rep["realtime"].items():
         mdef(f"rt@{k.split('/')[1]}@meas", f(v["measured_p50"], 1)); mdef(f"rt@{k.split('/')[1]}@mod", f(v["modelled_p50"], 1))
         mdef(f"rt@{k.split('/')[1]}@drop", v["dropped_frames"])
+    for k, v in rep["idle_w"].items():
+        mdef(f"idle@{k}", f(v)); mdef(f"idle@{k}@orig", f(rep["idle_w_original"][k]))
     for k, v in rep["stability"].items():
-        for kk in ("requests", "minutes", "rss_first_mib", "rss_max_mib", "rss_last_mib"):
-            mdef(f"st@{k}@{kk}", f(v[kk], 0) if v[kk] is not None else "n/a")
+        for kk in ("requests", "minutes", "rss_first_mib", "rss_max_mib", "rss_last_mib", "sys_min_mib", "sys_max_mib"):
+            mdef(f"st@{k}@{kk}", f(v[kk], 0) if v.get(kk) is not None else "n/a")
         mdef(f"st@{k}@died", "yes" if v["died"] else "no")
     # ---- tables
     rows = []
@@ -226,7 +228,7 @@ def main():
         for p_ in st:
             L = [json.loads(x) for x in p_.read_text().splitlines() if x.strip()]
             ax.plot([x["k"] for x in L if x["rss_kib"]], [x["rss_kib"] / 1048576 for x in L if x["rss_kib"]],
-                    label=f"--cache-ram {p_.stem.replace('stability_cache', '')}" + (" (killed)" if any(x["err"] for x in L) else ""))
+                    label=f"{VLMN[(p_.stem.split('_') + ['qwen25vl3b'])[2]]}, cache {p_.stem.split('_')[1][5:]}" + (" (killed)" if any(x["err"] for x in L) else ""))
         ax.set_xlabel("Requests")
         ax.set_ylabel("Server resident memory (GiB)")
         ax.legend(fontsize=6, frameon=False)

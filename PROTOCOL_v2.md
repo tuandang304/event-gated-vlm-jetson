@@ -164,5 +164,6 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    the numbers do not support; they were corrected in the paper. All funnel, per-regime, ablation-interval and action-accuracy
    counts in Section 5 marked "post-hoc" were computed after the test and are exploratory.
 7. (post-hoc measurement corrections) The SmolVLM2-2.2B idle-power log was taken while the board was still busy after the Qwen2 crash
-   (CPU 55-100 %, 6.26 W against 4.6 W for the other two). It is re-measured (`idle_SmolVLM2-2.2B-Instruct_remeasure.log`), and cache-disabled
+   (CPU 55-100 %, 6.26 W against 4.6 W for the other two). It is re-measured (`idle_SmolVLM2-2.2B-Instruct_remeasure.log`: 4.62 W, CPU idle); Qwen2-VL-2B was re-measured in the same session (4.69 -> 4.63 W) and
+   the report uses the re-measurement wherever one exists (`reproduce_v2.idle_w`). Cache-disabled
    45-minute stability tests are added for Qwen2-VL-2B and SmolVLM2-2.2B. These are measurement corrections; no method, metric, split or rule changes.
