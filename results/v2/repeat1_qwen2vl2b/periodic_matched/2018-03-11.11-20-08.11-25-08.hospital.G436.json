@@ -1,0 +1,155 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "periodic:42.857",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 28.71915129601257,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a street with cars, a parking meter, a sidewalk, and buildings in the background.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "grass",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a sidewalk and grass areas, with a car parked on the road and trees nearby.",
+   "confidence": 0.85,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the right side, a sidewalk with a parking meter, and grassy areas in the background.",
+   "confidence": 0.85,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "walking",
+   "description": "The image shows a park with a curved path and a person walking on it. There are also cars parked on the side of the road.",
+   "confidence": 0.8,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "parking lot",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked on the left side and a person walking on the right side. There is also a sidewalk and grass in the background.",
+   "confidence": 0.8,
+   "timestamp": 171.43333333333334
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "building",
+    "sidewalk",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a road with a building in the background, surrounded by trees and a sidewalk.",
+   "confidence": 0.8,
+   "timestamp": 214.3
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "person",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked near a building, a person walking on the sidewalk, a parking meter, and a building in the background.",
+   "confidence": 0.85,
+   "timestamp": 257.1666666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.496649503998924,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 2.5301176640205085,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 2.6811444479972124,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 2.1424185280047823,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.43333333333334,
+   "t_issue": 171.43333333333334,
+   "latency_s": 2.750726112019038,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.3,
+   "t_issue": 214.3,
+   "latency_s": 2.3560233600146603,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.1666666666667,
+   "t_issue": 257.1666666666667,
+   "latency_s": 2.7167202880082186,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 404.117,
+  "peak_ram_mb": 3850,
+  "mean_power_w": 14.53658273381295,
+  "samples": 139
+ },
+ "gate": null
+}

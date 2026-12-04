@@ -1,0 +1,1238 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 303.6134747840115,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are seated on bleachers, and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.8,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers and others are standing near the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are gathered in a gymnasium, some standing and some sitting on bleachers.",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A group of people are gathered in a gymnasium, possibly for a meeting or event.",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are sitting on bleachers.",
+   "confidence": 0.9,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are facing the camera and others are looking around.",
+   "confidence": 0.9,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are seated on bleachers, and others are standing near the bleachers.",
+   "confidence": 0.9,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "none",
+   "description": "A group of people are sitting in bleachers in a gymnasium, with some standing and others seated.",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for an event to begin.",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are seated on bleachers.",
+   "confidence": 0.9,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, some of them are walking towards the stage.",
+   "confidence": 0.9,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down the stairs in the foreground of the image.",
+   "confidence": 0.9,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking in a gymnasium with bleachers and a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a gymnasium, possibly waiting for a game or event to begin.",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 3.8259394240158144,
+   "n_images": 1,
+   "t_done": 3.8936201600008644
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 3.6386310720117763,
+   "n_images": 1,
+   "t_done": 8.64462080001249
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 3.828670848015463,
+   "n_images": 1,
+   "t_done": 13.834712031995878
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 3.681406624004012,
+   "n_images": 1,
+   "t_done": 18.68743603202165
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 3.754343071981566,
+   "n_images": 1,
+   "t_done": 23.76035964800394
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 3.2281699840095825,
+   "n_images": 1,
+   "t_done": 28.23423353600083
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 3.7178856319806073,
+   "n_images": 1,
+   "t_done": 33.72391603200231
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 3.163221216003876,
+   "n_images": 1,
+   "t_done": 38.16925859201001
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 3.794950751995202,
+   "n_images": 1,
+   "t_done": 43.80117897602031
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 3.680426848004572,
+   "n_images": 1,
+   "t_done": 48.685773280012654
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 3.497291296022013,
+   "n_images": 1,
+   "t_done": 53.50350425601937
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 3.2946525439911056,
+   "n_images": 1,
+   "t_done": 58.30072956799995
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 3.3215189760085195,
+   "n_images": 1,
+   "t_done": 63.32773609602009
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 3.8582573440216947,
+   "n_images": 1,
+   "t_done": 68.86430310399737
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.4905741440015845,
+   "n_images": 1,
+   "t_done": 73.49659094400704
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 3.847562847979134,
+   "n_images": 1,
+   "t_done": 78.8536000320164
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 3.8991507520258892,
+   "n_images": 1,
+   "t_done": 83.90512940799817
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 3.6122395520214923,
+   "n_images": 1,
+   "t_done": 88.61829139202018
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 3.656484992010519,
+   "n_images": 1,
+   "t_done": 93.6625530240126
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 3.4900621120177675,
+   "n_images": 1,
+   "t_done": 98.49631744000362
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 3.586133663979126,
+   "n_images": 1,
+   "t_done": 103.59213497600285
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 3.5660751039977185,
+   "n_images": 1,
+   "t_done": 108.5721943039971
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 3.600316992000444,
+   "n_images": 1,
+   "t_done": 113.6065357119951
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 3.856592800002545,
+   "n_images": 1,
+   "t_done": 118.86269891200936
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 3.572842719993787,
+   "n_images": 1,
+   "t_done": 123.57885680001345
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 3.67283020800096,
+   "n_images": 1,
+   "t_done": 128.67885811201995
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 3.653853824012913,
+   "n_images": 1,
+   "t_done": 133.6600706879981
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 3.5014232319954317,
+   "n_images": 1,
+   "t_done": 138.50750816002255
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 3.587223455979256,
+   "n_images": 1,
+   "t_done": 143.59325023999554
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 3.602907199994661,
+   "n_images": 1,
+   "t_done": 148.608952864015
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 3.4611052479885984,
+   "n_images": 1,
+   "t_done": 153.46710252799676
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 3.588632703991607,
+   "n_images": 1,
+   "t_done": 158.5948710720113
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 3.530086015991401,
+   "n_images": 1,
+   "t_done": 163.5360979840043
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 3.494208896008786,
+   "n_images": 1,
+   "t_done": 168.49768627202138
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 3.5962026240013074,
+   "n_images": 1,
+   "t_done": 173.60221251202165
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 3.587340224010404,
+   "n_images": 1,
+   "t_done": 178.59342217599624
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 3.3014808319858275,
+   "n_images": 1,
+   "t_done": 183.3074921920197
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 3.1494989119819365,
+   "n_images": 1,
+   "t_done": 188.155570464005
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 3.5592523840023205,
+   "n_images": 1,
+   "t_done": 193.5652697920159
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 3.709412736003287,
+   "n_images": 1,
+   "t_done": 198.71548236801755
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 3.8749400319939014,
+   "n_images": 1,
+   "t_done": 203.88092902401695
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 3.5519680640136357,
+   "n_images": 1,
+   "t_done": 208.55798700801097
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 3.5878071039915085,
+   "n_images": 1,
+   "t_done": 213.59381583999493
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 3.5866031360055786,
+   "n_images": 1,
+   "t_done": 218.5926291840151
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 3.6673159360070713,
+   "n_images": 1,
+   "t_done": 223.67332198400982
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 3.4995250240026508,
+   "n_images": 1,
+   "t_done": 228.5055520000169
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 3.5616671039897483,
+   "n_images": 1,
+   "t_done": 233.56764857601956
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 3.6327837759745307,
+   "n_images": 1,
+   "t_done": 238.63917459201184
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 3.602288639987819,
+   "n_images": 1,
+   "t_done": 243.6084912000224
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 3.6742985599848907,
+   "n_images": 1,
+   "t_done": 248.6805303680012
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 3.6667326399765443,
+   "n_images": 1,
+   "t_done": 253.6727158720023
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 3.582655712001724,
+   "n_images": 1,
+   "t_done": 258.58892521599773
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 3.5706323199847247,
+   "n_images": 1,
+   "t_done": 263.57659507199423
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 3.5782933439768385,
+   "n_images": 1,
+   "t_done": 268.58436995200464
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 3.384257951984182,
+   "n_images": 1,
+   "t_done": 273.3902947840106
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 3.304615104018012,
+   "n_images": 1,
+   "t_done": 278.31071910401806
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 3.39333257600083,
+   "n_images": 1,
+   "t_done": 283.39936003199546
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 3.5949714879970998,
+   "n_images": 1,
+   "t_done": 288.60104495999985
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 3.679155552003067,
+   "n_images": 1,
+   "t_done": 293.68539081601193
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 3.5805897919926792,
+   "n_images": 1,
+   "t_done": 298.5866841280076
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 3.592212383984588,
+   "n_images": 1,
+   "t_done": 303.5981860799948
+  }
+ ],
+ "power": {
+  "energy_j": 4539.334,
+  "peak_ram_mb": 6486,
+  "mean_power_w": 15.418933423913044,
+  "samples": 1472
+ },
+ "gate": null
+}

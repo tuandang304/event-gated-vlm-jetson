@@ -1,0 +1,367 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "periodic:16.667",
+ "frames": 18,
+ "dropped": 0,
+ "wall_s": 54.340032543987036,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "truck",
+    "building",
+    "sidewalk",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars and a truck, a building in the background, and some trees in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "sidewalk",
+    "parking lot"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked on the grassy area and a person standing near a truck.",
+   "confidence": 0.85,
+   "timestamp": 16.7
+  },
+  {
+   "objects": [
+    "car",
+    "trash can",
+    "sidewalk",
+    "building",
+    "street sign"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked near a building, a trash can on the sidewalk, and a street sign in the background.",
+   "confidence": 0.85,
+   "timestamp": 33.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "parking meter",
+    "building",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various objects such as cars, parking meters, buildings, trees, and sidewalks.",
+   "confidence": 0.85,
+   "timestamp": 50.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "grass"
+   ],
+   "action": "none",
+   "description": "A car is parked on the side of a road with grassy areas nearby.",
+   "confidence": 0.85,
+   "timestamp": 66.7
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "fire truck"
+   ],
+   "action": "none",
+   "description": "A group of people and a fire truck are gathered in a parking lot.",
+   "confidence": 0.8,
+   "timestamp": 83.36666666666666
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "person",
+    "building",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a red truck and a black car parked, a building in the background, and a tree on the left side.",
+   "confidence": 0.85,
+   "timestamp": 100.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "parking lot",
+    "snow"
+   ],
+   "action": "parking",
+   "description": "The image shows a parking lot with several cars parked in various positions. There is a person standing near a car, and a truck is parked in the background. The",
+   "confidence": 0.85,
+   "timestamp": 116.7
+  },
+  {
+   "objects": [
+    "car",
+    "trashcan",
+    "sidewalk",
+    "building",
+    "sign"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a car parked near a building, a trashcan on the sidewalk, and a sign in the background.",
+   "confidence": 0.85,
+   "timestamp": 133.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "truck",
+    "building",
+    "tree",
+    "sidewalk"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with various vehicles, including a car and a truck. There is also a building and a tree in the background. The scene appears to be",
+   "confidence": 0.85,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "sidewalk",
+    "grass",
+    "curved road"
+   ],
+   "action": "none",
+   "description": "A car is parked on a grassy area with a curved road nearby.",
+   "confidence": 0.85,
+   "timestamp": 166.7
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "person",
+    "car",
+    "person"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions.",
+   "confidence": 0.85,
+   "timestamp": 183.36666666666667
+  },
+  {
+   "objects": [
+    "truck",
+    "car",
+    "person",
+    "building",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with a red truck and a car, a building with a tree, and a person walking on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 200.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "person",
+    "truck",
+    "parking lot",
+    "snow"
+   ],
+   "action": "parking",
+   "description": "The image shows a parking lot with several cars parked in various positions. There is a person standing near a car, and a truck is parked in the background. The",
+   "confidence": 0.85,
+   "timestamp": 216.7
+  },
+  {
+   "objects": [
+    "car",
+    "trashcan",
+    "building",
+    "sign"
+   ],
+   "action": "parking",
+   "description": "A car is parked in a parking lot near a building with a sign.",
+   "confidence": 0.8,
+   "timestamp": 233.36666666666667
+  },
+  {
+   "objects": [
+    "car",
+    "parking lot",
+    "sidewalk",
+    "building",
+    "trees"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with cars, a building, trees, and a sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 250.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "grass"
+   ],
+   "action": "none",
+   "description": "A car is parked on the grassy side of a road.",
+   "confidence": 0.8,
+   "timestamp": 266.7
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "truck",
+    "parked car"
+   ],
+   "action": "parking",
+   "description": "A person is parking a car in a parking lot with other parked cars.",
+   "confidence": 0.85,
+   "timestamp": 283.3666666666667
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.579308255983051,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 16.7,
+   "t_issue": 16.7,
+   "latency_s": 2.501743296015775,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 33.36666666666667,
+   "t_issue": 33.36666666666667,
+   "latency_s": 2.5278674559958745,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.03333333333333,
+   "t_issue": 50.03333333333333,
+   "latency_s": 2.530169183999533,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 66.7,
+   "t_issue": 66.7,
+   "latency_s": 1.8609357759996783,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 83.36666666666666,
+   "t_issue": 83.36666666666666,
+   "latency_s": 1.9237121919868514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.03333333333333,
+   "t_issue": 100.03333333333333,
+   "latency_s": 2.604387711995514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 116.7,
+   "t_issue": 116.7,
+   "latency_s": 2.848569919995498,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 133.36666666666667,
+   "t_issue": 133.36666666666667,
+   "latency_s": 2.5212097280018497,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 2.8471783680142835,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 166.7,
+   "t_issue": 166.7,
+   "latency_s": 2.1201806720055174,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 183.36666666666667,
+   "t_issue": 183.36666666666667,
+   "latency_s": 2.1908334079780616,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.03333333333333,
+   "t_issue": 200.03333333333333,
+   "latency_s": 2.5186097599798813,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 216.7,
+   "t_issue": 216.7,
+   "latency_s": 2.846382047981024,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 233.36666666666667,
+   "t_issue": 233.36666666666667,
+   "latency_s": 2.0464780159818474,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.03333333333333,
+   "t_issue": 250.03333333333333,
+   "latency_s": 2.379685280000558,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 266.7,
+   "t_issue": 266.7,
+   "latency_s": 1.7728589120088145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 283.3666666666667,
+   "t_issue": 283.3666666666667,
+   "latency_s": 2.10739673601347,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 837.2858,
+  "peak_ram_mb": 3830,
+  "mean_power_w": 15.917980988593156,
+  "samples": 263
+ },
+ "gate": null
+}

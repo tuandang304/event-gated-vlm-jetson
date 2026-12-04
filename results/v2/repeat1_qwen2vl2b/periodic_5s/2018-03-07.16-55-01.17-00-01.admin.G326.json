@@ -1,0 +1,1083 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 133.87657494400628,
+ "records": [
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it.",
+   "confidence": 0.8,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the walls are made of white bricks.",
+   "confidence": 0.8,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading up to a higher level.",
+   "confidence": 0.8,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the wall is made of white bricks.",
+   "confidence": 0.8,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the door is open.",
+   "confidence": 0.8,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "A person is standing in front of a door, with a light above them.",
+   "confidence": 0.8,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "man",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "People are gathered around a window in a room.",
+   "confidence": 0.8,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "light"
+   ],
+   "action": "walking",
+   "description": "A person is walking towards a door with a light above it.",
+   "confidence": 0.8,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.8,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to a higher level.",
+   "confidence": 0.85,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "light"
+   ],
+   "action": "entering",
+   "description": "A person is entering a door with a light above it.",
+   "confidence": 0.8,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "person",
+    "air conditioner",
+    "stairs",
+    "floor mat",
+    "light fixture"
+   ],
+   "action": "none",
+   "description": "The image shows a surveillance camera view of a doorway with an air conditioner, stairs, a floor mat, and a light fixture in an indoor setting.",
+   "confidence": 0.85,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "man in black jacket",
+    "man in blue jacket",
+    "man in white jacket",
+    "man in blue jeans",
+    "man in gray hat"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "man",
+    "door",
+    "light"
+   ],
+   "action": "entering",
+   "description": "A man is entering a building through a door.",
+   "confidence": 0.8,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the walls are made of white bricks.",
+   "confidence": 0.8,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, leading to an unknown area.",
+   "confidence": 0.8,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the walls are made of white bricks.",
+   "confidence": 0.8,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to a higher level.",
+   "confidence": 0.85,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to a higher level.",
+   "confidence": 0.85,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.8,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "floor",
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a window, a chair on the floor, a light on the wall, and a person standing in the doorway.",
+   "confidence": 0.85,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "person",
+    "door",
+    "floor",
+    "stairs",
+    "light"
+   ],
+   "action": "entering",
+   "description": "A person is entering a building through a door.",
+   "confidence": 0.8,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, leading to an unknown area.",
+   "confidence": 0.85,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and the walls are made of white bricks.",
+   "confidence": 0.85,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a stairway leading down.",
+   "confidence": 0.85,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading down.",
+   "confidence": 0.85,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.7860093759954907,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 1.929581696022069,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 1.9431542399979662,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 1.9158867200021632,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 1.9416109440207947,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 1.9795444160117768,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 1.9385501439974178,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 1.9584166720160283,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 1.8721834559983108,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 1.9345996479969472,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 1.9404231040098239,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 1.936291328020161,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 2.058601824013749,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 2.006573535996722,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 2.1502946880063973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 1.871393151988741,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 1.9129760959767736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 1.938589088007575,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 1.9373432960128412,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 1.8705415680014994,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 1.9248085439903662,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 1.927230880013667,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 1.8917247359931935,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 1.9303771519917063,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 1.9124379839922767,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 1.912372608028818,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 1.9557571519981138,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 1.9261207679810468,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 1.9786173120082822,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 1.956077759998152,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 1.9347652480064426,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 1.878414527978748,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.5324882559943944,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 2.4286166400124785,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 2.067244863981614,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 1.8196591039886698,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 1.9377556480176281,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 1.885378656006651,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 1.9019467839971185,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 1.9413035520119593,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 1.8794011200079694,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 1.9049784959934186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 1.9308822400053032,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 1.9441193919919897,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 1.9081747200107202,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 1.8704032959940378,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 1.9502235199906863,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 1.937169952027034,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 1.9317888320074417,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 1.9807990079862066,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 1.989132160000736,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 1.9147299519972876,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.4327005759987514,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.0017458560178056,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 1.8878044479934033,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 1.963941344001796,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 1.8907987520215102,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 1.937331519991858,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 1.9548577600216959,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 1.918781984015368,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 1.9027252479863819,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 2178.2144,
+  "peak_ram_mb": 5038,
+  "mean_power_w": 16.78131278890601,
+  "samples": 649
+ },
+ "gate": null
+}

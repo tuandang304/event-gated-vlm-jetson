@@ -1,0 +1,360 @@
+{
+ "video": "2018-03-11.16-25-01.16-30-01.school.G339.avi",
+ "method": "gate",
+ "frames": 1226,
+ "dropped": 274,
+ "wall_s": 299.8708290880022,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a person walking near the cars.",
+   "confidence": 0.9,
+   "timestamp": 9.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, and a few people walking around.",
+   "confidence": 0.9,
+   "timestamp": 50.6
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Two cars are parked on a paved road next to a grassy area.",
+   "confidence": 1.0,
+   "timestamp": 58.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 74.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Multiple cars are parked in a lot with one car driving away.",
+   "confidence": 0.9,
+   "timestamp": 105.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, with one car driving away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 122.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot.",
+   "confidence": 0.9,
+   "timestamp": 138.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 1.0,
+   "timestamp": 170.8
+  },
+  {
+   "objects": [
+    "person",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars parked in a lot, with one car moving slightly.",
+   "confidence": 0.8,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A school parking lot with several cars parked and a red truck in the foreground.",
+   "confidence": 0.9,
+   "timestamp": 186.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 0.9,
+   "timestamp": 202.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "parking",
+   "description": "A car is parked in front of a building with a solar panel on the roof.",
+   "confidence": 0.9,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a lot, with one car driving away from the camera.",
+   "confidence": 0.9,
+   "timestamp": 235.8
+  },
+  {
+   "objects": [
+    "car"
+   ],
+   "action": "standing",
+   "description": "A car is parked on the side of a road next to a grassy area.",
+   "confidence": 0.9,
+   "timestamp": 251.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it.",
+   "confidence": 1.0,
+   "timestamp": 268.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A parking lot with several cars parked in it, including a red truck and a black SUV.",
+   "confidence": 0.9,
+   "timestamp": 284.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 9.0,
+   "t_issue": 10.6,
+   "latency_s": 3.63163248001365,
+   "n_images": 1,
+   "t_done": 14.242024448001757
+  },
+  {
+   "t": 50.6,
+   "t_issue": 52.2,
+   "latency_s": 3.565296671993565,
+   "n_images": 1,
+   "t_done": 55.776384416007204
+  },
+  {
+   "t": 58.0,
+   "t_issue": 61.4,
+   "latency_s": 2.8087996160029434,
+   "n_images": 1,
+   "t_done": 64.21959340799367
+  },
+  {
+   "t": 74.6,
+   "t_issue": 76.4,
+   "latency_s": 3.260679295985028,
+   "n_images": 1,
+   "t_done": 79.67135673601297
+  },
+  {
+   "t": 85.0,
+   "t_issue": 86.6,
+   "latency_s": 3.315157376026036,
+   "n_images": 1,
+   "t_done": 89.97948409599485
+  },
+  {
+   "t": 105.4,
+   "t_issue": 108.2,
+   "latency_s": 3.362005375995068,
+   "n_images": 1,
+   "t_done": 111.57278179199784
+  },
+  {
+   "t": 122.0,
+   "t_issue": 123.6,
+   "latency_s": 3.6133674239972606,
+   "n_images": 1,
+   "t_done": 127.22400566400029
+  },
+  {
+   "t": 138.4,
+   "t_issue": 140.0,
+   "latency_s": 3.2998052799957804,
+   "n_images": 1,
+   "t_done": 143.35336252799607
+  },
+  {
+   "t": 170.8,
+   "t_issue": 172.4,
+   "latency_s": 3.296135520009557,
+   "n_images": 1,
+   "t_done": 175.70684319999418
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 3.423768704000395,
+   "n_images": 1,
+   "t_done": 180.83443603198975
+  },
+  {
+   "t": 186.8,
+   "t_issue": 189.0,
+   "latency_s": 3.576880063978024,
+   "n_images": 1,
+   "t_done": 192.588438175997
+  },
+  {
+   "t": 202.8,
+   "t_issue": 204.6,
+   "latency_s": 3.352463040006114,
+   "n_images": 1,
+   "t_done": 207.9631644480105
+  },
+  {
+   "t": 220.0,
+   "t_issue": 221.6,
+   "latency_s": 2.9524432320031337,
+   "n_images": 1,
+   "t_done": 224.56328723201295
+  },
+  {
+   "t": 235.8,
+   "t_issue": 237.4,
+   "latency_s": 3.6655940800264943,
+   "n_images": 1,
+   "t_done": 241.07626931200502
+  },
+  {
+   "t": 251.8,
+   "t_issue": 253.4,
+   "latency_s": 2.9249608640093356,
+   "n_images": 1,
+   "t_done": 256.3360870720062
+  },
+  {
+   "t": 268.4,
+   "t_issue": 270.0,
+   "latency_s": 3.173781791992951,
+   "n_images": 1,
+   "t_done": 273.1853917760018
+  },
+  {
+   "t": 284.2,
+   "t_issue": 286.6,
+   "latency_s": 3.6302573760040104,
+   "n_images": 1,
+   "t_done": 290.2413196800044
+  }
+ ],
+ "power": {
+  "energy_j": 2137.6697999999997,
+  "peak_ram_mb": 6421,
+  "mean_power_w": 7.361121900826446,
+  "samples": 1452
+ },
+ "gate": {
+  "frames": 1225,
+  "fired": 60,
+  "stage_runs": {
+   "diff": 1225,
+   "ssim": 312,
+   "detect": 287
+  },
+  "stage_s": {
+   "diff": 3.6644769915146753,
+   "ssim": 1.355806016101269,
+   "detect": 12.82856713590445
+  }
+ }
+}

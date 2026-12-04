@@ -1,0 +1,140 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "periodic:42.862",
+ "frames": 7,
+ "dropped": 0,
+ "wall_s": 24.67175494399271,
+ "records": [
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it.",
+   "confidence": 0.8,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 42.86666666666667
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 85.73333333333333
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 128.6
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "entering",
+   "description": "People are entering a building.",
+   "confidence": 0.8,
+   "timestamp": 171.46666666666667
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, leading to an unknown area.",
+   "confidence": 0.8,
+   "timestamp": 214.33333333333334
+  },
+  {
+   "objects": [
+    "door",
+    "light"
+   ],
+   "action": "none",
+   "description": "The image shows a door with a light above it, and a staircase leading up to it.",
+   "confidence": 0.85,
+   "timestamp": 257.2
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 1.7387414080149028,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 42.86666666666667,
+   "t_issue": 42.86666666666667,
+   "latency_s": 1.9744022399827372,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 85.73333333333333,
+   "t_issue": 85.73333333333333,
+   "latency_s": 1.9641241600038484,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 128.6,
+   "t_issue": 128.6,
+   "latency_s": 1.975940480013378,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 171.46666666666667,
+   "t_issue": 171.46666666666667,
+   "latency_s": 2.1197783679817803,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 214.33333333333334,
+   "t_issue": 214.33333333333334,
+   "latency_s": 1.8855868479877245,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 257.2,
+   "t_issue": 257.2,
+   "latency_s": 1.9653920000127982,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 350.016,
+  "peak_ram_mb": 3782,
+  "mean_power_w": 14.70655462184874,
+  "samples": 119
+ },
+ "gate": null
+}

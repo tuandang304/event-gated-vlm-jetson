@@ -1,0 +1,311 @@
+{
+ "video": "2018-03-09.10-15-00.10-20-00.school.G421.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 67.54820601601386,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with chairs and tables arranged in a circular pattern. There are two people visible, one walking towards the door and the other",
+   "confidence": 0.85,
+   "timestamp": 3.4
+  },
+  {
+   "objects": [
+    "man",
+    "chair",
+    "table",
+    "door",
+    "person"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious room with tiled flooring, multiple tables and chairs, and a man walking towards the exit.",
+   "confidence": 0.8,
+   "timestamp": 5.4
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "cabinet"
+   ],
+   "action": "walking",
+   "description": "People are moving around a lobby area with chairs, tables, and a door.",
+   "confidence": 0.8,
+   "timestamp": 34.4
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "man",
+    "woman",
+    "man"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 40.6
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a couch, and a door leading to another area.",
+   "confidence": 0.85,
+   "timestamp": 50.2
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "The image shows a spacious lobby with multiple tables and chairs, a man and a woman walking towards the doors, and a person sitting on a chair.",
+   "confidence": 0.8,
+   "timestamp": 103.4
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "person",
+    "chair",
+    "table"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 135.8
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire hydrant"
+   ],
+   "action": "walking",
+   "description": "People are walking around the room, some sitting at tables.",
+   "confidence": 0.8,
+   "timestamp": 153.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking around a large room with tables and chairs.",
+   "confidence": 0.8,
+   "timestamp": 165.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are moving around a room, with some sitting at tables.",
+   "confidence": 0.8,
+   "timestamp": 175.8
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "fire alarm"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with tiled floors, multiple tables and chairs, and a few people standing and walking around.",
+   "confidence": 0.85,
+   "timestamp": 186.6
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "door",
+    "sign"
+   ],
+   "action": "walking",
+   "description": "People are walking in and out of the building.",
+   "confidence": 0.8,
+   "timestamp": 188.6
+  },
+  {
+   "objects": [
+    "person",
+    "chair",
+    "table",
+    "couch",
+    "door"
+   ],
+   "action": "none",
+   "description": "The image shows a spacious room with a tiled floor, multiple tables and chairs, a couch, and several doors.",
+   "confidence": 0.85,
+   "timestamp": 250.4
+  },
+  {
+   "objects": [
+    "man",
+    "woman",
+    "table",
+    "chair",
+    "couch"
+   ],
+   "action": "walking",
+   "description": "People are walking in a lobby area.",
+   "confidence": 0.8,
+   "timestamp": 279.8
+  }
+ ],
+ "calls": [
+  {
+   "t": 3.4,
+   "t_issue": 5.0,
+   "latency_s": 2.7490294399904087,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 5.4,
+   "t_issue": 7.0,
+   "latency_s": 2.368518016010057,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 34.4,
+   "t_issue": 39.0,
+   "latency_s": 2.4249235200113617,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 40.6,
+   "t_issue": 49.4,
+   "latency_s": 2.266733727999963,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 50.2,
+   "t_issue": 51.8,
+   "latency_s": 2.4389934719947632,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 103.4,
+   "t_issue": 105.0,
+   "latency_s": 2.6356145599856973,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 135.8,
+   "t_issue": 140.2,
+   "latency_s": 2.2444767040142324,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 153.6,
+   "t_issue": 155.2,
+   "latency_s": 2.3149759359948803,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 165.6,
+   "t_issue": 174.2,
+   "latency_s": 2.2593363519990817,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 175.8,
+   "t_issue": 177.4,
+   "latency_s": 2.238831968017621,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 186.6,
+   "t_issue": 188.2,
+   "latency_s": 2.525056415994186,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 188.6,
+   "t_issue": 191.0,
+   "latency_s": 2.157664895989001,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 250.4,
+   "t_issue": 252.0,
+   "latency_s": 2.5207807359984145,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 279.8,
+   "t_issue": 283.8,
+   "latency_s": 2.1959531199827325,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 809.7656,
+  "peak_ram_mb": 4965,
+  "mean_power_w": 12.381737003058104,
+  "samples": 327
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 155,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 716,
+   "detect": 690
+  },
+  "stage_s": {
+   "diff": 2.4593711679044645,
+   "ssim": 1.597499967814656,
+   "detect": 15.959565183817176
+  }
+ }
+}

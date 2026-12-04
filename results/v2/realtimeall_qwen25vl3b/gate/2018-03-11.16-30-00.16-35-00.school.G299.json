@@ -1,0 +1,111 @@
+{
+ "video": "2018-03-11.16-30-00.16-35-00.school.G299.avi",
+ "method": "gate",
+ "frames": 1437,
+ "dropped": 65,
+ "wall_s": 300.2236266559921,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 34.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking on a basketball court.",
+   "confidence": 0.9,
+   "timestamp": 186.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "People are walking on the basketball court.",
+   "confidence": 0.9,
+   "timestamp": 274.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking in a gymnasium.",
+   "confidence": 0.9,
+   "timestamp": 281.6
+  }
+ ],
+ "calls": [
+  {
+   "t": 34.8,
+   "t_issue": 42.2,
+   "latency_s": 3.294840735994512,
+   "n_images": 1,
+   "t_done": 45.55161868801224
+  },
+  {
+   "t": 186.2,
+   "t_issue": 190.6,
+   "latency_s": 3.383694623975316,
+   "n_images": 1,
+   "t_done": 194.04100060800556
+  },
+  {
+   "t": 274.0,
+   "t_issue": 281.6,
+   "latency_s": 3.269055999990087,
+   "n_images": 1,
+   "t_done": 284.9293936320173
+  },
+  {
+   "t": 281.6,
+   "t_issue": 285.0,
+   "latency_s": 3.243989727983717,
+   "n_images": 1,
+   "t_done": 288.4285366080003
+  }
+ ],
+ "power": {
+  "energy_j": 1577.8838,
+  "peak_ram_mb": 6443,
+  "mean_power_w": 5.426010316368638,
+  "samples": 1454
+ },
+ "gate": {
+  "frames": 1436,
+  "fired": 81,
+  "stage_runs": {
+   "diff": 1436,
+   "ssim": 1158,
+   "detect": 666
+  },
+  "stage_s": {
+   "diff": 4.037838239572011,
+   "ssim": 5.071357280045049,
+   "detect": 27.82318972767098
+  }
+ }
+}

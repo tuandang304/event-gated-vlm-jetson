@@ -1,0 +1,100 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "gate",
+ "frames": 1439,
+ "dropped": 62,
+ "wall_s": 300.02149523200933,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A silver car is driving on the road, and another car is parked on the side of the road.",
+   "confidence": 0.9,
+   "timestamp": 113.2
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "Three cars are parked in a driveway, with one car partially visible on the left side of the image.",
+   "confidence": 0.9,
+   "timestamp": 129.6
+  },
+  {
+   "objects": [
+    "person",
+    "car"
+   ],
+   "action": "standing",
+   "description": "A person is standing next to a parked car, possibly talking on a phone.",
+   "confidence": 0.9,
+   "timestamp": 134.8
+  },
+  {
+   "objects": [
+    "car",
+    "car"
+   ],
+   "action": "driving",
+   "description": "A black car is driving on the road, passing a silver car parked on the side.",
+   "confidence": 0.9,
+   "timestamp": 186.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 113.2,
+   "t_issue": 121.4,
+   "latency_s": 3.28506051201839,
+   "n_images": 1,
+   "t_done": 124.69557449599961
+  },
+  {
+   "t": 129.6,
+   "t_issue": 131.2,
+   "latency_s": 3.3620928000018466,
+   "n_images": 1,
+   "t_done": 134.6229273279896
+  },
+  {
+   "t": 134.8,
+   "t_issue": 137.4,
+   "latency_s": 2.9163589119852986,
+   "n_images": 1,
+   "t_done": 140.37618358401232
+  },
+  {
+   "t": 186.0,
+   "t_issue": 189.0,
+   "latency_s": 3.1184987839951646,
+   "n_images": 1,
+   "t_done": 192.128255935997
+  }
+ ],
+ "power": {
+  "energy_j": 1556.9567999999997,
+  "peak_ram_mb": 6409,
+  "mean_power_w": 5.365116471399035,
+  "samples": 1451
+ },
+ "gate": {
+  "frames": 1438,
+  "fired": 48,
+  "stage_runs": {
+   "diff": 1438,
+   "ssim": 766,
+   "detect": 459
+  },
+  "stage_s": {
+   "diff": 3.915538591798395,
+   "ssim": 3.3559676483855583,
+   "detect": 19.787482592073502
+  }
+ }
+}

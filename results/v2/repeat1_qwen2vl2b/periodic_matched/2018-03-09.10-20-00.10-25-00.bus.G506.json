@@ -1,0 +1,38 @@
+{
+ "video": "2018-03-09.10-20-00.10-25-00.bus.G506.avi",
+ "method": "periodic:300.000",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 12.800390591990435,
+ "records": [
+  {
+   "objects": [
+    "bench",
+    "table",
+    "building",
+    "sidewalk",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a building with a bench and a table on the sidewalk in front of it. The building has a metal roof and a window.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.572849023999879,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 145.048,
+  "peak_ram_mb": 3834,
+  "mean_power_w": 11.889180327868853,
+  "samples": 61
+ },
+ "gate": null
+}

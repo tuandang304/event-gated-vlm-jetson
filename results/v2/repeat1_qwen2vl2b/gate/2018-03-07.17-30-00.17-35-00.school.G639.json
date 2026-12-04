@@ -1,0 +1,91 @@
+{
+ "video": "2018-03-07.17-30-00.17-35-00.school.G639.avi",
+ "method": "gate",
+ "frames": 1501,
+ "dropped": 0,
+ "wall_s": 49.91984659200534,
+ "records": [
+  {
+   "objects": [
+    "brick wall",
+    "sidewalk",
+    "grass",
+    "parking lot",
+    "car"
+   ],
+   "action": "none",
+   "description": "The image shows a brick wall with a sidewalk and grass in the background, with a parking lot and a car visible in the distance.",
+   "confidence": 0.85,
+   "timestamp": 97.2
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building.",
+   "confidence": 0.8,
+   "timestamp": 226.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking on a sidewalk near a building.",
+   "confidence": 0.8,
+   "timestamp": 232.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 97.2,
+   "t_issue": 98.8,
+   "latency_s": 3.529806656006258,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 226.0,
+   "t_issue": 228.6,
+   "latency_s": 3.0510249919898342,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 232.4,
+   "t_issue": 235.0,
+   "latency_s": 2.8937651839805767,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 443.0442,
+  "peak_ram_mb": 5025,
+  "mean_power_w": 9.153805785123966,
+  "samples": 242
+ },
+ "gate": {
+  "frames": 1500,
+  "fired": 21,
+  "stage_runs": {
+   "diff": 1500,
+   "ssim": 864,
+   "detect": 487
+  },
+  "stage_s": {
+   "diff": 5.434603648784105,
+   "ssim": 6.884304192033596,
+   "detect": 9.891952895908616
+  }
+ }
+}

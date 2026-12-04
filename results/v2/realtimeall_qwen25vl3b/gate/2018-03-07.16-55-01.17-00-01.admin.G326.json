@@ -1,0 +1,176 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "gate",
+ "frames": 1371,
+ "dropped": 130,
+ "wall_s": 300.02652211199165,
+ "records": [
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a stairwell, with one person holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 68.4
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "Two people are standing in front of a door, one is taking a photo or recording a video.",
+   "confidence": 0.9,
+   "timestamp": 72.4
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in front of a door, holding a door handle.",
+   "confidence": 0.9,
+   "timestamp": 153.8
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking out of a building.",
+   "confidence": 0.9,
+   "timestamp": 170.6
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking down a hallway, with one person carrying a bag and another holding a cup.",
+   "confidence": 0.9,
+   "timestamp": 171.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a hallway towards a door.",
+   "confidence": 0.9,
+   "timestamp": 227.6
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "sitting",
+   "description": "A person is sitting on a bench in a room with tiled walls and a door with a window.",
+   "confidence": 0.9,
+   "timestamp": 261.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 60.0,
+   "t_issue": 68.4,
+   "latency_s": 3.88935734401457,
+   "n_images": 1,
+   "t_done": 72.3542041920009
+  },
+  {
+   "t": 68.4,
+   "t_issue": 72.4,
+   "latency_s": 3.4930632959876675,
+   "n_images": 1,
+   "t_done": 76.11321324799792
+  },
+  {
+   "t": 72.4,
+   "t_issue": 76.2,
+   "latency_s": 3.015178816014668,
+   "n_images": 1,
+   "t_done": 79.37257235197467
+  },
+  {
+   "t": 153.8,
+   "t_issue": 157.2,
+   "latency_s": 2.7782952319830656,
+   "n_images": 1,
+   "t_done": 160.03123839999898
+  },
+  {
+   "t": 170.6,
+   "t_issue": 171.0,
+   "latency_s": 3.414089664001949,
+   "n_images": 1,
+   "t_done": 174.4746667839936
+  },
+  {
+   "t": 171.0,
+   "t_issue": 174.6,
+   "latency_s": 3.617706463992363,
+   "n_images": 1,
+   "t_done": 178.31035654398147
+  },
+  {
+   "t": 227.6,
+   "t_issue": 229.4,
+   "latency_s": 2.640527904004557,
+   "n_images": 1,
+   "t_done": 232.0509374399844
+  },
+  {
+   "t": 261.0,
+   "t_issue": 266.6,
+   "latency_s": 3.0695675520109944,
+   "n_images": 1,
+   "t_done": 269.72170019199257
+  }
+ ],
+ "power": {
+  "energy_j": 1757.796,
+  "peak_ram_mb": 6263,
+  "mean_power_w": 6.048850653819684,
+  "samples": 1453
+ },
+ "gate": {
+  "frames": 1370,
+  "fired": 109,
+  "stage_runs": {
+   "diff": 1370,
+   "ssim": 239,
+   "detect": 238
+  },
+  "stage_s": {
+   "diff": 4.177337695698952,
+   "ssim": 1.0248741759569384,
+   "detect": 11.051709791994654
+  }
+ }
+}

@@ -1,0 +1,917 @@
+{
+ "video": "2018-03-07.16-55-01.17-00-01.admin.G326.avi",
+ "method": "periodic:5",
+ "frames": 61,
+ "dropped": 0,
+ "wall_s": 302.3887047999888,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 5.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 10.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a doorknob, a staircase with a handrail, and a wall with a light fixture.",
+   "confidence": 1.0,
+   "timestamp": 15.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a light fixture above it.",
+   "confidence": 1.0,
+   "timestamp": 20.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door and a staircase in a building.",
+   "confidence": 1.0,
+   "timestamp": 25.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading up to it.",
+   "confidence": 0.9,
+   "timestamp": 30.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading up to it.",
+   "confidence": 1.0,
+   "timestamp": 35.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 40.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a doorknob, a light fixture above the door, and a staircase with a handrail.",
+   "confidence": 1.0,
+   "timestamp": 45.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase to the right.",
+   "confidence": 0.9,
+   "timestamp": 50.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a doorway.",
+   "confidence": 0.9,
+   "timestamp": 55.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A group of people are walking through a doorway into a building.",
+   "confidence": 0.9,
+   "timestamp": 60.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a doorway, with one person stepping out and another person stepping in.",
+   "confidence": 0.9,
+   "timestamp": 65.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a hallway, with one person holding a phone.",
+   "confidence": 0.9,
+   "timestamp": 70.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down a staircase in a building.",
+   "confidence": 0.9,
+   "timestamp": 75.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading down.",
+   "confidence": 1.0,
+   "timestamp": 80.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a doorknob, a light fixture above the door, and a staircase with a handrail.",
+   "confidence": 1.0,
+   "timestamp": 85.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 90.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the right.",
+   "confidence": 0.9,
+   "timestamp": 95.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a hallway with a light on the ceiling.",
+   "confidence": 1.0,
+   "timestamp": 100.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading down.",
+   "confidence": 0.9,
+   "timestamp": 105.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 110.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a doorknob, a light fixture above the door, and a staircase with a handrail.",
+   "confidence": 1.0,
+   "timestamp": 115.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 120.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading up to it.",
+   "confidence": 1.0,
+   "timestamp": 125.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door in a bathroom.",
+   "confidence": 0.9,
+   "timestamp": 130.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase in a room with tiled walls.",
+   "confidence": 1.0,
+   "timestamp": 135.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading up to it.",
+   "confidence": 1.0,
+   "timestamp": 140.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading down.",
+   "confidence": 0.9,
+   "timestamp": 145.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 150.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "standing",
+   "description": "A person is standing in a doorway, partially obscured by a door frame.",
+   "confidence": 0.9,
+   "timestamp": 155.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking down the stairs in a hallway with a door and a window in the background.",
+   "confidence": 0.9,
+   "timestamp": 160.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking out of a door, followed by another person who is also walking out of the door. The third person is standing inside the door, and the fourth,",
+   "confidence": 0.9,
+   "timestamp": 165.0
+  },
+  {
+   "objects": [
+    "person",
+    "person",
+    "person",
+    "person",
+    "person"
+   ],
+   "action": "standing",
+   "description": "A group of people are standing in a doorway, with one person holding a cup.",
+   "confidence": 0.9,
+   "timestamp": 170.0
+  },
+  {
+   "objects": [
+    "person",
+    "person"
+   ],
+   "action": "walking",
+   "description": "Two people are walking through a doorway.",
+   "confidence": 0.9,
+   "timestamp": 175.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with a staircase and a window.",
+   "confidence": 1.0,
+   "timestamp": 180.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a tiled wall, with a staircase leading up to it.",
+   "confidence": 1.0,
+   "timestamp": 185.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 190.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 195.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 200.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with a window and a staircase.",
+   "confidence": 0.9,
+   "timestamp": 205.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with tiled walls and a staircase.",
+   "confidence": 0.9,
+   "timestamp": 210.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is standing in front of a door with a window, and there is a staircase leading up to the door.",
+   "confidence": 0.9,
+   "timestamp": 215.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with tiled walls and a staircase.",
+   "confidence": 1.0,
+   "timestamp": 220.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A person is entering a room through a door.",
+   "confidence": 0.9,
+   "timestamp": 225.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a light fixture above it.",
+   "confidence": 1.0,
+   "timestamp": 230.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a staircase in a room with tiled walls.",
+   "confidence": 1.0,
+   "timestamp": 235.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading down.",
+   "confidence": 1.0,
+   "timestamp": 240.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with tiled walls and a staircase.",
+   "confidence": 1.0,
+   "timestamp": 245.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a bathroom with a tiled wall and a light fixture above.",
+   "confidence": 1.0,
+   "timestamp": 250.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door and a staircase in a building.",
+   "confidence": 1.0,
+   "timestamp": 255.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a hallway with a door in the background.",
+   "confidence": 0.9,
+   "timestamp": 260.0
+  },
+  {
+   "objects": [
+    "person"
+   ],
+   "action": "walking",
+   "description": "A person is walking through a doorway.",
+   "confidence": 0.9,
+   "timestamp": 265.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door and a staircase in a building.",
+   "confidence": 1.0,
+   "timestamp": 270.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading down.",
+   "confidence": 1.0,
+   "timestamp": 275.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with tiled walls and a staircase leading down.",
+   "confidence": 1.0,
+   "timestamp": 280.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with a light on the ceiling.",
+   "confidence": 1.0,
+   "timestamp": 285.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door in a room with a light fixture above it.",
+   "confidence": 0.9,
+   "timestamp": 290.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A view of a door with a window and a staircase leading down.",
+   "confidence": 1.0,
+   "timestamp": 295.0
+  },
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A door with a window and a light fixture above it.",
+   "confidence": 0.9,
+   "timestamp": 300.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.798723168001743,
+   "n_images": 1,
+   "t_done": 2.8515502399823163
+  },
+  {
+   "t": 5.0,
+   "t_issue": 5.0,
+   "latency_s": 2.7797114880231675,
+   "n_images": 1,
+   "t_done": 7.785366751981201
+  },
+  {
+   "t": 10.0,
+   "t_issue": 10.0,
+   "latency_s": 2.4803520319983363,
+   "n_images": 1,
+   "t_done": 12.48623471998144
+  },
+  {
+   "t": 15.0,
+   "t_issue": 15.0,
+   "latency_s": 2.823846464016242,
+   "n_images": 1,
+   "t_done": 17.829555839998648
+  },
+  {
+   "t": 20.0,
+   "t_issue": 20.0,
+   "latency_s": 2.257976767985383,
+   "n_images": 1,
+   "t_done": 22.263675167982
+  },
+  {
+   "t": 25.0,
+   "t_issue": 25.0,
+   "latency_s": 2.281716447992949,
+   "n_images": 1,
+   "t_done": 27.28740956800175
+  },
+  {
+   "t": 30.0,
+   "t_issue": 30.0,
+   "latency_s": 2.4654896320134867,
+   "n_images": 1,
+   "t_done": 32.46920214398415
+  },
+  {
+   "t": 35.0,
+   "t_issue": 35.0,
+   "latency_s": 2.392667200008873,
+   "n_images": 1,
+   "t_done": 37.3985471999913
+  },
+  {
+   "t": 40.0,
+   "t_issue": 40.0,
+   "latency_s": 2.7639711039955728,
+   "n_images": 1,
+   "t_done": 42.76967382399016
+  },
+  {
+   "t": 45.0,
+   "t_issue": 45.0,
+   "latency_s": 2.785224063991336,
+   "n_images": 1,
+   "t_done": 47.791181312000845
+  },
+  {
+   "t": 50.0,
+   "t_issue": 50.0,
+   "latency_s": 2.7060721600137185,
+   "n_images": 1,
+   "t_done": 52.71175267198123
+  },
+  {
+   "t": 55.0,
+   "t_issue": 55.0,
+   "latency_s": 2.4854487040138338,
+   "n_images": 1,
+   "t_done": 57.49111913598608
+  },
+  {
+   "t": 60.0,
+   "t_issue": 60.0,
+   "latency_s": 3.3737103040039074,
+   "n_images": 1,
+   "t_done": 63.37986489600735
+  },
+  {
+   "t": 65.0,
+   "t_issue": 65.0,
+   "latency_s": 3.6450550720037427,
+   "n_images": 1,
+   "t_done": 68.65074582400848
+  },
+  {
+   "t": 70.0,
+   "t_issue": 70.0,
+   "latency_s": 3.4656485760060605,
+   "n_images": 1,
+   "t_done": 73.47140166399186
+  },
+  {
+   "t": 75.0,
+   "t_issue": 75.0,
+   "latency_s": 2.5586734719981905,
+   "n_images": 1,
+   "t_done": 77.56436492799548
+  },
+  {
+   "t": 80.0,
+   "t_issue": 80.0,
+   "latency_s": 2.3139479359961115,
+   "n_images": 1,
+   "t_done": 82.31985132800764
+  },
+  {
+   "t": 85.0,
+   "t_issue": 85.0,
+   "latency_s": 2.83065455997712,
+   "n_images": 1,
+   "t_done": 87.83632912000758
+  },
+  {
+   "t": 90.0,
+   "t_issue": 90.0,
+   "latency_s": 2.778336704010144,
+   "n_images": 1,
+   "t_done": 92.78398771199863
+  },
+  {
+   "t": 95.0,
+   "t_issue": 95.0,
+   "latency_s": 2.779484704020433,
+   "n_images": 1,
+   "t_done": 97.78518223998253
+  },
+  {
+   "t": 100.0,
+   "t_issue": 100.0,
+   "latency_s": 2.369798975996673,
+   "n_images": 1,
+   "t_done": 102.37570585598587
+  },
+  {
+   "t": 105.0,
+   "t_issue": 105.0,
+   "latency_s": 2.6785474559874274,
+   "n_images": 1,
+   "t_done": 107.68443753599422
+  },
+  {
+   "t": 110.0,
+   "t_issue": 110.0,
+   "latency_s": 2.798033632017905,
+   "n_images": 1,
+   "t_done": 112.8039448960044
+  },
+  {
+   "t": 115.0,
+   "t_issue": 115.0,
+   "latency_s": 2.7743563200056087,
+   "n_images": 1,
+   "t_done": 117.78020576000563
+  },
+  {
+   "t": 120.0,
+   "t_issue": 120.0,
+   "latency_s": 2.7856211840116885,
+   "n_images": 1,
+   "t_done": 122.79152691198396
+  },
+  {
+   "t": 125.0,
+   "t_issue": 125.0,
+   "latency_s": 2.406578271999024,
+   "n_images": 1,
+   "t_done": 127.41246927998145
+  },
+  {
+   "t": 130.0,
+   "t_issue": 130.0,
+   "latency_s": 2.3623866559937596,
+   "n_images": 1,
+   "t_done": 132.36805177599308
+  },
+  {
+   "t": 135.0,
+   "t_issue": 135.0,
+   "latency_s": 2.5034540799970273,
+   "n_images": 1,
+   "t_done": 137.50934057598352
+  },
+  {
+   "t": 140.0,
+   "t_issue": 140.0,
+   "latency_s": 2.428520768007729,
+   "n_images": 1,
+   "t_done": 142.43440963199828
+  },
+  {
+   "t": 145.0,
+   "t_issue": 145.0,
+   "latency_s": 2.6538755520014092,
+   "n_images": 1,
+   "t_done": 147.65977020800347
+  },
+  {
+   "t": 150.0,
+   "t_issue": 150.0,
+   "latency_s": 2.766554720001295,
+   "n_images": 1,
+   "t_done": 152.7722335679864
+  },
+  {
+   "t": 155.0,
+   "t_issue": 155.0,
+   "latency_s": 2.7429700479842722,
+   "n_images": 1,
+   "t_done": 157.7487163199985
+  },
+  {
+   "t": 160.0,
+   "t_issue": 160.0,
+   "latency_s": 2.929435583995655,
+   "n_images": 1,
+   "t_done": 162.93504784000106
+  },
+  {
+   "t": 165.0,
+   "t_issue": 165.0,
+   "latency_s": 4.337385088001611,
+   "n_images": 1,
+   "t_done": 169.34316054399824
+  },
+  {
+   "t": 170.0,
+   "t_issue": 170.0,
+   "latency_s": 3.448859967989847,
+   "n_images": 1,
+   "t_done": 173.45457177600474
+  },
+  {
+   "t": 175.0,
+   "t_issue": 175.0,
+   "latency_s": 2.6084695359750185,
+   "n_images": 1,
+   "t_done": 177.61446342398995
+  },
+  {
+   "t": 180.0,
+   "t_issue": 180.0,
+   "latency_s": 2.387638751999475,
+   "n_images": 1,
+   "t_done": 182.39332291198662
+  },
+  {
+   "t": 185.0,
+   "t_issue": 185.0,
+   "latency_s": 2.5865686400211416,
+   "n_images": 1,
+   "t_done": 187.59222841600422
+  },
+  {
+   "t": 190.0,
+   "t_issue": 190.0,
+   "latency_s": 2.7965698879852425,
+   "n_images": 1,
+   "t_done": 192.80225606399472
+  },
+  {
+   "t": 195.0,
+   "t_issue": 195.0,
+   "latency_s": 2.7844249599729665,
+   "n_images": 1,
+   "t_done": 197.79007011197973
+  },
+  {
+   "t": 200.0,
+   "t_issue": 200.0,
+   "latency_s": 2.7732606079953257,
+   "n_images": 1,
+   "t_done": 202.7789296959818
+  },
+  {
+   "t": 205.0,
+   "t_issue": 205.0,
+   "latency_s": 2.4438967680034693,
+   "n_images": 1,
+   "t_done": 207.44956694400753
+  },
+  {
+   "t": 210.0,
+   "t_issue": 210.0,
+   "latency_s": 2.4505369280232117,
+   "n_images": 1,
+   "t_done": 212.45640511999954
+  },
+  {
+   "t": 215.0,
+   "t_issue": 215.0,
+   "latency_s": 2.7860322880151216,
+   "n_images": 1,
+   "t_done": 217.79168374399887
+  },
+  {
+   "t": 220.0,
+   "t_issue": 220.0,
+   "latency_s": 2.366343711997615,
+   "n_images": 1,
+   "t_done": 222.37201667198678
+  },
+  {
+   "t": 225.0,
+   "t_issue": 225.0,
+   "latency_s": 2.3090765759989154,
+   "n_images": 1,
+   "t_done": 227.31480508798268
+  },
+  {
+   "t": 230.0,
+   "t_issue": 230.0,
+   "latency_s": 2.320753567997599,
+   "n_images": 1,
+   "t_done": 232.32641324799624
+  },
+  {
+   "t": 235.0,
+   "t_issue": 235.0,
+   "latency_s": 2.3840125120186713,
+   "n_images": 1,
+   "t_done": 237.38987392000854
+  },
+  {
+   "t": 240.0,
+   "t_issue": 240.0,
+   "latency_s": 2.3496357120166067,
+   "n_images": 1,
+   "t_done": 242.35530595199089
+  },
+  {
+   "t": 245.0,
+   "t_issue": 245.0,
+   "latency_s": 2.3478746239852626,
+   "n_images": 1,
+   "t_done": 247.3535639680049
+  },
+  {
+   "t": 250.0,
+   "t_issue": 250.0,
+   "latency_s": 2.532196223997744,
+   "n_images": 1,
+   "t_done": 252.53788902398082
+  },
+  {
+   "t": 255.0,
+   "t_issue": 255.0,
+   "latency_s": 2.2585203199996613,
+   "n_images": 1,
+   "t_done": 257.2641957119922
+  },
+  {
+   "t": 260.0,
+   "t_issue": 260.0,
+   "latency_s": 2.711868320009671,
+   "n_images": 1,
+   "t_done": 262.7175717759819
+  },
+  {
+   "t": 265.0,
+   "t_issue": 265.0,
+   "latency_s": 2.5179023999953642,
+   "n_images": 1,
+   "t_done": 267.52365932799876
+  },
+  {
+   "t": 270.0,
+   "t_issue": 270.0,
+   "latency_s": 2.2517289279785473,
+   "n_images": 1,
+   "t_done": 272.2573776959907
+  },
+  {
+   "t": 275.0,
+   "t_issue": 275.0,
+   "latency_s": 2.3397594879788812,
+   "n_images": 1,
+   "t_done": 277.3454105279816
+  },
+  {
+   "t": 280.0,
+   "t_issue": 280.0,
+   "latency_s": 2.4940843519871123,
+   "n_images": 1,
+   "t_done": 282.4999142079905
+  },
+  {
+   "t": 285.0,
+   "t_issue": 285.0,
+   "latency_s": 2.4225704639975447,
+   "n_images": 1,
+   "t_done": 287.42842646400095
+  },
+  {
+   "t": 290.0,
+   "t_issue": 290.0,
+   "latency_s": 2.5017368640110362,
+   "n_images": 1,
+   "t_done": 292.50758326399955
+  },
+  {
+   "t": 295.0,
+   "t_issue": 295.0,
+   "latency_s": 2.326846688025398,
+   "n_images": 1,
+   "t_done": 297.33243564798613
+  },
+  {
+   "t": 300.0,
+   "t_issue": 300.0,
+   "latency_s": 2.3698744959838223,
+   "n_images": 1,
+   "t_done": 302.3755089280021
+  }
+ ],
+ "power": {
+  "energy_j": 3615.0232,
+  "peak_ram_mb": 6449,
+  "mean_power_w": 12.321142467620996,
+  "samples": 1467
+ },
+ "gate": null
+}

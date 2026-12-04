@@ -169,20 +169,20 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    (CPU 55-100 %, 6.26 W against 4.6 W for the other two). It is re-measured (`idle_SmolVLM2-2.2B-Instruct_remeasure.log`: 4.62 W, CPU idle); Qwen2-VL-2B was re-measured in the same session (4.69 -> 4.63 W) and
    the report uses the re-measurement wherever one exists (`reproduce_v2.idle_w`). Cache-disabled
    45-minute stability tests are added for Qwen2-VL-2B and SmolVLM2-2.2B. These are measurement corrections; no method, metric, split or rule changes.
-8. (post-hoc extensions, reviewer E6 and E4; started after the cross-review, results added when they finish) Qwen2-VL-2B is re-run once for cost only (`repeats` phase with
+8. (post-hoc extensions, reviewer E6 and E4; completed by `e4.sh`, see entry 9) Qwen2-VL-2B was re-run once for cost only (`repeats` phase with
    `protocol.cost_repeats=2`, output `repeat1_qwen2vl2b`: gate, periodic 5 s, periodic-matched), because its periodic cost rows
    came from the degraded first pass (entry 5). The detection numbers stay those of the test run. The pre-registered real-time
-   phase (three clips) is extended to all twelve test clips for the gate and periodic 5 s (`realtime --all-clips`, output
+   phase (three clips) was extended to all twelve test clips for the gate and periodic 5 s (`realtime --all-clips`, output
    `realtimeall_qwen25vl3b`); the three-clip result is kept and reported as pre-registered, the twelve-clip result as exploratory.
    Method code on the board was byte-identical to the test run (only `scripts/` differed).
 9. (operational, found after the cross-review) The board was shared with another project's TensorRT jobs (OpenResearch runs that
    build engines with `trtexec` and run `python3 -m bench.main`), on board-day 3 at 07:13-07:34, 07:40-08:25 and from 09:56. Their
    process list and start/exit times are on the board under `~/.orx/engine/runs/`. Effects: (a) the SmolVLM2 idle re-measurement
    (about 07:41) and its 45-minute stability test (07:43-08:28) overlapped the second job; both were moved to
-   `quarantine_overlap/` and are re-measured; (b) the first E3 attempt (entry 8) lost its server to two out-of-memory kills
+   `quarantine_overlap/` and re-measured (idle 4.61 W against 4.62 W; system memory flat at 3.8-4.0 GB instead of 3.9-6.4 GB); (b) the first E3 attempt (entry 8) lost its server to two out-of-memory kills
    triggered while the third job was running (10:03 and 10:13); three Qwen2-VL-2B periodic 5 s cost clips finished after
-   09:56:15 and were quarantined; the 12-clip real-time run produced no clip. All of these are redone by `e4.sh`, which waits until no
-   foreign job has run for 5 minutes and logs foreign processes every 5 s (`results_v2/logs/foreign_e4.log`). The main test
+   09:56:15 and were quarantined; the 12-clip real-time run produced no clip. All of these were redone by `e4.sh` (board-day 3, 10:30-13:35), which waits until no
+   foreign job has run for 5 minutes and logs foreign processes every 5 s (`results_v2/logs/foreign_e4.log`: 2206 checks, none found a foreign process; no out-of-memory kill). The main test
    (board-days 2-3, before 07:13) has no recorded foreign job, and its per-clip mean power is tight for every periodic schedule
    (spread at most about 1.2 W over 12 clips), which a concurrent engine build would not leave; the unidentified 0.7 GB `python3` at the
    first Qwen2-VL-2B kill (entry 5) remains unexplained.

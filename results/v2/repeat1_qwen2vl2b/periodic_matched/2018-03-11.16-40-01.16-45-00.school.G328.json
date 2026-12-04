@@ -1,0 +1,38 @@
+{
+ "video": "2018-03-11.16-40-01.16-45-00.school.G328.avi",
+ "method": "periodic:300.033",
+ "frames": 1,
+ "dropped": 0,
+ "wall_s": 10.481751935993088,
+ "records": [
+  {
+   "objects": [
+    "car",
+    "parked car",
+    "parked car",
+    "parked car",
+    "parked car"
+   ],
+   "action": "none",
+   "description": "The image shows a parking lot with several cars parked in various positions, including a red car parked near the center of the lot.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.7603472320188303,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 122.908,
+  "peak_ram_mb": 3820,
+  "mean_power_w": 12.290799999999999,
+  "samples": 50
+ },
+ "gate": null
+}

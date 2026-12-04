@@ -1,0 +1,145 @@
+{
+ "video": "2018-03-11.11-20-08.11-25-08.hospital.G436.avi",
+ "method": "gate",
+ "frames": 1402,
+ "dropped": 98,
+ "wall_s": 299.8191259840096,
+ "records": [
+  {
+   "objects": [],
+   "action": "none",
+   "description": "A paved pathway in a park with a few benches and a stop sign, with no visible moving things or people.",
+   "confidence": 0.9,
+   "timestamp": 0.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a residential area, with one car driving on the road.",
+   "confidence": 0.9,
+   "timestamp": 196.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 209.6
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 240.8
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A group of cars are parked in a parking lot.",
+   "confidence": 0.9,
+   "timestamp": 246.4
+  },
+  {
+   "objects": [
+    "car",
+    "car",
+    "car",
+    "car",
+    "car"
+   ],
+   "action": "none",
+   "description": "A series of cars are parked in a lot, and a person is walking on a path.",
+   "confidence": 0.9,
+   "timestamp": 253.4
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.4,
+   "t_issue": 2.0,
+   "latency_s": 2.8282482880167663,
+   "n_images": 1,
+   "t_done": 4.88945286400849
+  },
+  {
+   "t": 196.4,
+   "t_issue": 198.8,
+   "latency_s": 3.6755843840073794,
+   "n_images": 1,
+   "t_done": 202.535018975992
+  },
+  {
+   "t": 209.6,
+   "t_issue": 211.2,
+   "latency_s": 3.405089408013737,
+   "n_images": 1,
+   "t_done": 214.66480083198985
+  },
+  {
+   "t": 240.8,
+   "t_issue": 242.4,
+   "latency_s": 3.3967439999978524,
+   "n_images": 1,
+   "t_done": 245.8554817920085
+  },
+  {
+   "t": 246.4,
+   "t_issue": 248.0,
+   "latency_s": 3.2814105600118637,
+   "n_images": 1,
+   "t_done": 251.3417288000055
+  },
+  {
+   "t": 253.4,
+   "t_issue": 255.0,
+   "latency_s": 3.665493664011592,
+   "n_images": 1,
+   "t_done": 258.72445564801455
+  }
+ ],
+ "power": {
+  "energy_j": 1671.657,
+  "peak_ram_mb": 6423,
+  "mean_power_w": 5.7603618194348725,
+  "samples": 1451
+ },
+ "gate": {
+  "frames": 1401,
+  "fired": 10,
+  "stage_runs": {
+   "diff": 1401,
+   "ssim": 1192,
+   "detect": 801
+  },
+  "stage_s": {
+   "diff": 3.6848928640247323,
+   "ssim": 5.214025184424827,
+   "detect": 35.76932847950957
+  }
+ }
+}

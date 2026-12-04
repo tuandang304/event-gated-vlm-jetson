@@ -1,0 +1,95 @@
+{
+ "video": "2018-03-11.11-35-04.11-40-04.school.G300.avi",
+ "method": "periodic:75.008",
+ "frames": 4,
+ "dropped": 0,
+ "wall_s": 20.002589536015876,
+ "records": [
+  {
+   "objects": [
+    "trash can",
+    "car",
+    "sidewalk",
+    "grass",
+    "tree"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, a car parked on the side, grass on the sidewalk, and a tree in the foreground.",
+   "confidence": 0.85,
+   "timestamp": 0.0
+  },
+  {
+   "objects": [
+    "trash can",
+    "sidewalk",
+    "car",
+    "tree",
+    "grass"
+   ],
+   "action": "none",
+   "description": "The image shows a street with a trash can, sidewalk, car, tree, and grass.",
+   "confidence": 0.85,
+   "timestamp": 75.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can",
+    "sidewalk",
+    "grass",
+    "building"
+   ],
+   "action": "none",
+   "description": "The image shows a residential street with a car parked on the left side, a trash can on the right side, a sidewalk in the middle, and some grass and a building.",
+   "confidence": 0.85,
+   "timestamp": 150.03333333333333
+  },
+  {
+   "objects": [
+    "car",
+    "trash_can"
+   ],
+   "action": "none",
+   "description": "The image shows a car parked on the street and a trash can on the sidewalk.",
+   "confidence": 0.85,
+   "timestamp": 225.03333333333333
+  }
+ ],
+ "calls": [
+  {
+   "t": 0.0,
+   "t_issue": 0.0,
+   "latency_s": 2.6286343039828353,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 75.03333333333333,
+   "t_issue": 75.03333333333333,
+   "latency_s": 2.4399268479901366,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 150.03333333333333,
+   "t_issue": 150.03333333333333,
+   "latency_s": 2.865006239997456,
+   "n_images": 1,
+   "t_done": null
+  },
+  {
+   "t": 225.03333333333333,
+   "t_issue": 225.03333333333333,
+   "latency_s": 1.9668343999946956,
+   "n_images": 1,
+   "t_done": null
+  }
+ ],
+ "power": {
+  "energy_j": 259.2474,
+  "peak_ram_mb": 3850,
+  "mean_power_w": 13.50246875,
+  "samples": 96
+ },
+ "gate": null
+}
