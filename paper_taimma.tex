@@ -20,16 +20,13 @@
 \begin{document}
 \title{Event-Gated Invocation of Small Vision-Language Models on a Jetson Orin Nano: A Pre-Registered Evaluation on Multi-Regime Surveillance Video}
 \titlerunning{Event-Gated Small VLMs on a Jetson Orin Nano}
-\author{Thanh Tuan Dang\inst{1}\orcidID{0009-0000-9761-628X} \and
-Thanh Tri Pham\inst{2}\orcidID{0009-0008-8858-347X} \and
-Phu-Nguyen Le\inst{3}\textsuperscript{(\Letter)}\orcidID{0000-0001-6773-6336}}
-\authorrunning{T. T. Dang et al.}
+\author{Thanh Tuan Dang\inst{1}\textsuperscript{(\Letter)}\orcidID{0009-0000-9761-628X} \and
+Thanh Tri Pham\inst{2}\orcidID{0009-0008-8858-347X}}
+\authorrunning{T. T. Dang and T. T. Pham}
 \institute{Department of Information Technology, FPT University, Ho Chi Minh City, Vietnam\\
 \email{tuandtse196418@fpt.edu.vn} \and
 Department of Software Engineering, FPT University, Ho Chi Minh City, Vietnam\\
-\email{tript9@fe.edu.vn} \and
-Faculty of Electrical and Electronics Engineering, Vietnam Aerospace University, Ho Chi Minh City, Vietnam\\
-\email{nguyenlp@vaa.edu.vn}}
+\email{tript9@fe.edu.vn}}
 \maketitle
 
 \begin{abstract}
@@ -44,7 +41,7 @@ Video analytics answers this with cheap filters in front of the expensive model~
 
 We measure that trade-off on the target hardware under a protocol fixed before the test data were processed. We compare periodic invocation of a local VLM (every 1, 2 or 5~s) with an event gate (adaptive frame difference, grid-pooled SSIM, then YOLOv8-nano with ByteTrack) that sends one key-frame per event to the VLM. We evaluate on twelve five-minute clips from twelve MEVA cameras~\cite{corona2021meva} covering sparse, distractor and dense regimes, scoring both when the system alerts and whether its description names the right kind of activity. We ask (Q1) how many calls, joules and seconds the gate saves; (Q2) what this costs in detected instances, false alarms and description quality against periodic, call-matched periodic and single-cue triggers; and (Q3) which components matter and whether the result holds for three VLMs.
 
-\textbf{Contributions.} (i) An offline, configuration-driven pipeline for the Jetson Orin Nano with pluggable local VLM back-ends and JSON-schema-constrained output; (ii) an evaluation protocol with an instance-level detection metric, a fixed semantic rubric, an event-to-alert latency model checked against real-time runs, and pass rules with multiple-comparison correction written before the test run; (iii) measurements on 60~minutes of held-out video with three VLMs, two custom baselines, three simpler triggers and a component ablation; (iv) long-duration memory tests of the serving stack. The cascade is built from standard components and is not claimed as a new algorithm; what is new is a measured answer, reported against rules the results could fail, and it is largely negative.
+\textbf{Contributions.}\footnote{Code, the frozen protocol, the deviation log and all run outputs: \url{https://github.com/tuandang304/event-gated-vlm-jetson}.} (i) An offline, configuration-driven pipeline for the Jetson Orin Nano with pluggable local VLM back-ends and JSON-schema-constrained output; (ii) an evaluation protocol with an instance-level detection metric, a fixed semantic rubric, an event-to-alert latency model checked against real-time runs, and pass rules with multiple-comparison correction written before the test run; (iii) measurements on 60~minutes of held-out video with three VLMs, two custom baselines, three simpler triggers and a component ablation; (iv) long-duration memory tests of the serving stack. The cascade is built from standard components and is not claimed as a new algorithm; what is new is a measured answer, reported against rules the results could fail, and it is largely negative.
 
 \section{Related Work}\label{sec:related}
 \textbf{Filtering and cascades.} Spending an expensive model only where cheap evidence calls for it goes back to the attentional cascade of Viola and Jones~\cite{viola2001cascade}. NoScope~\cite{kang2017noscope} places difference detectors and specialised models before a reference network; Focus~\cite{hsieh2018focus} indexes video with cheap CNNs at ingest; FilterForward~\cite{canel2019filterforward} runs microclassifiers on edge nodes; Reducto~\cite{li2020reducto} filters frames on the camera by low-level differencing; Glimpse~\cite{chen2015glimpse} sends trigger frames to a server and tracks locally in between. VideoStorm~\cite{zhang2017videostorm}, Chameleon~\cite{jiang2018chameleon}, AWStream~\cite{zhang2018awstream} and DDS~\cite{du2020dds} adapt configuration, bitrate or quality instead; Xu et al.~\cite{xu2023evasurvey} survey the area. In all of them the expensive stage is a discriminative network.
@@ -180,11 +177,7 @@ All numbers are generated from the raw outputs by scripts; analyses added after 
 Under a pre-registered protocol, event-gated invocation of three small VLMs on a Jetson Orin Nano reduces VLM calls by \N{qwen25vl3b@gate@call_reduction_pct}\% and, against the densest real-time periodic schedule, loop energy by \N{ph@loopratio} times and window energy by \N{ph@winratio} times. It does not match the detection quality of periodic triggering at the operating point selected on development data, it trails diff-only triggering on the primary VLM and SmolVLM2-2.2B (level on Qwen2-VL-2B), and three of the five pre-registered rules fail for every VLM. The cost advantage is real but modest, the action-accuracy advantage is not statistically supported, and the recall loss lies in the detector stage, the target for future work together with a finer development grid and a larger multi-site test set. The llama.cpp prompt cache must be disabled for long runs on this board; with it disabled, server memory stayed flat for all three VLMs, though the rest of the system can still exhaust the 8~GB.
 
 \begin{credits}
-\subsubsection{\ackname} The authors thank the Vietnam Aerospace University for supporting this research during the 2026--2027 academic year. Experiments were run and tracked with OpenResearch~\cite{openresearch}. This study received no specific funding. AI coding and writing assistants were used to develop the pipeline and draft the text; the authors reviewed the content and are responsible for it, and every number and figure is generated by a script from the recorded run outputs.
-
-\subsubsection{Author contributions.} T.~T. Dang: conceptualization, methodology, software, validation, formal analysis, investigation, data curation, visualization, writing (original draft). T.~T. Pham: validation, project administration, writing (review \& editing). P.-N. Le: conceptualization, supervision, writing (review \& editing).
-
-\subsubsection{Data availability.} MEVA videos and annotations are public (CC BY 4.0). Code, the frozen protocol, the deviation log and raw run outputs are at \url{https://github.com/tuandang304/event-gated-vlm-jetson}; every table and figure is regenerated by script.
+\subsubsection{\ackname} This study received no specific funding. AI coding and writing assistants were used to develop the pipeline and draft the text; the authors reviewed the content and are responsible for it.
 
 \subsubsection{\discintname} The authors have no competing interests to declare that are relevant to the content of this article.
 \end{credits}
