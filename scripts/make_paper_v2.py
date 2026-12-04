@@ -70,7 +70,10 @@ def main():
         for kk, vv in v.items():
             mdef(f"sel@{k}@{kk.split('.')[-1]}", vv)
     for k, v in rep.get("dev_live", {}).items():
-        mdef(f"devlive@{k}", f(v["onset_f1"]))
+        mdef(f"devlive@{k}", f(v["onset_f1"])); mdef(f"devlive@{k}@calls", v["calls"])
+    for k, v in sel.items():  # replay (feature-cache) dev score of each selected point
+        r = next(x for x in rep["dev_sweep"] if x["method"] == k and all(x[kk] == vv for kk, vv in v.items()))
+        mdef(f"devreplay@{k}", f(r["onset_f1"])); mdef(f"devreplay@{k}@calls", r["calls"])
     # ---- per method macros
     for (v, m), r in M.items():
         for k in ("onset_f1", "onset_f1_macro", "recall", "timely_recall", "fa_per_h", "coverage", "action_acc", "object_f1",
