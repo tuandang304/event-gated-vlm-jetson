@@ -156,7 +156,9 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
 5. (operational, Qwen2-VL-2B test phase) The first pass of the Qwen2-VL-2B test phase wrote periodic 1 s, 2 s and 5 s and was
    then killed: the kernel out-of-memory handler terminated the llama-server process (pid 87444; `dmesg`: anon-rss 2.7 GB,
    file-rss 0.2 GB, so the pressure came from the rest of the unified-memory system, not from the server heap; the prompt cache was
-   already disabled). The phase was re-run with the identical command after SmolVLM2 and the two stability tests had finished
+   already disabled). The kill was triggered by an allocation in the evaluator process (`python`, about 1.1 GB resident); a second,
+   unidentified `python3` process of about 0.7 GB was also resident, which the run script does not start (kernel log archived in
+   `results/v2/logs/oom_qwen2vl2b_pass1.txt`; all kills on the board in `oom_all_kills.txt`, the two on board-day 1 predate the v2 runs). The phase was re-run with the identical command after SmolVLM2 and the two stability tests had finished
    (`rerun_2b.sh`; resume is per clip and atomic). Pass 1 wrote no gate-family clip; pass 2 wrote gate, gate_roi, diff_only,
    hist_only and periodic_matched. No result directory mixes the two passes. The Qwen2-VL-2B periodic cost rows come from pass 1,
    a degraded state (median call latency 2.70 s for 5 s against 2.42 s for 1 s/2 s; system RAM rising to 6.5 GB), and are flagged in the paper.
@@ -167,9 +169,9 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    (CPU 55-100 %, 6.26 W against 4.6 W for the other two). It is re-measured (`idle_SmolVLM2-2.2B-Instruct_remeasure.log`: 4.62 W, CPU idle); Qwen2-VL-2B was re-measured in the same session (4.69 -> 4.63 W) and
    the report uses the re-measurement wherever one exists (`reproduce_v2.idle_w`). Cache-disabled
    45-minute stability tests are added for Qwen2-VL-2B and SmolVLM2-2.2B. These are measurement corrections; no method, metric, split or rule changes.
-8. (post-hoc extensions, reviewer E6 and E4) Qwen2-VL-2B was re-run once for cost only (`repeats` phase with
+8. (post-hoc extensions, reviewer E6 and E4; started after the cross-review, results added when they finish) Qwen2-VL-2B is re-run once for cost only (`repeats` phase with
    `protocol.cost_repeats=2`, output `repeat1_qwen2vl2b`: gate, periodic 5 s, periodic-matched), because its periodic cost rows
    came from the degraded first pass (entry 5). The detection numbers stay those of the test run. The pre-registered real-time
-   phase (three clips) was extended to all twelve test clips for the gate and periodic 5 s (`realtime --all-clips`, output
+   phase (three clips) is extended to all twelve test clips for the gate and periodic 5 s (`realtime --all-clips`, output
    `realtimeall_qwen25vl3b`); the three-clip result is kept and reported as pre-registered, the twelve-clip result as exploratory.
    Method code on the board was byte-identical to the test run (only `scripts/` differed).

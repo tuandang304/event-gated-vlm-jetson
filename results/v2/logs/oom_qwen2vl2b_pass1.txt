@@ -1,0 +1,165 @@
+Jan 02 21:44:31 tuan kernel: python invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_COMP|__GFP_ZERO), order=0, oom_score_adj=0
+Jan 02 21:44:31 tuan kernel: CPU: 1 PID: 87476 Comm: python Tainted: G           O       6.8.12-1021-tegra #1
+Jan 02 21:44:31 tuan kernel: Hardware name: NVIDIA NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super/Jetson, BIOS 39.2.1-gcid-46758480 08/07/2026
+Jan 02 21:44:31 tuan kernel: Call trace:
+Jan 02 21:44:31 tuan kernel:  dump_backtrace+0x90/0xf0
+Jan 02 21:44:31 tuan kernel:  show_stack+0x18/0x2c
+Jan 02 21:44:31 tuan kernel:  dump_stack_lvl+0x7c/0x9c
+Jan 02 21:44:31 tuan kernel:  dump_stack+0x18/0x2c
+Jan 02 21:44:31 tuan kernel:  dump_header+0x3c/0x1b4
+Jan 02 21:44:31 tuan kernel:  oom_kill_process+0x13c/0x374
+Jan 02 21:44:31 tuan kernel:  out_of_memory+0xe4/0x5a8
+Jan 02 21:44:31 tuan kernel:  __alloc_pages+0xd90/0xf40
+Jan 02 21:44:31 tuan kernel:  alloc_pages_mpol+0x88/0x230
+Jan 02 21:44:31 tuan kernel:  vma_alloc_folio+0x70/0xd4
+Jan 02 21:44:31 tuan kernel:  vma_alloc_zeroed_movable_folio+0x38/0x4c
+Jan 02 21:44:31 tuan kernel:  __handle_mm_fault+0xa14/0x158c
+Jan 02 21:44:31 tuan kernel:  handle_mm_fault+0x68/0x288
+Jan 02 21:44:31 tuan kernel:  do_page_fault+0xe8/0x4a4
+Jan 02 21:44:31 tuan kernel:  do_translation_fault+0xa4/0xb8
+Jan 02 21:44:31 tuan kernel:  do_mem_abort+0x44/0xac
+Jan 02 21:44:31 tuan kernel:  el0_da+0x2c/0x88
+Jan 02 21:44:31 tuan kernel:  el0t_64_sync_handler+0xc4/0x13c
+Jan 02 21:44:31 tuan kernel:  el0t_64_sync+0x194/0x198
+Jan 02 21:44:31 tuan kernel: Mem-Info:
+Jan 02 21:44:31 tuan kernel: active_anon:696 inactive_anon:1043189 isolated_anon:0
+                              active_file:2084 inactive_file:4478 isolated_file:0
+                              unevictable:7005 dirty:23 writeback:0
+                              slab_reclaimable:22017 slab_unreclaimable:26283
+                              mapped:5637 shmem:3621 pagetables:8031
+                              sec_pagetables:0 bounce:0
+                              kernel_misc_reclaimable:0
+                              free:25467 free_pcp:58 free_cma:0
+Jan 02 21:44:31 tuan kernel: Node 0 active_anon:2784kB inactive_anon:4172756kB active_file:8336kB inactive_file:17732kB unevictable:28020kB isolated(anon):0kB isolated(file):0kB mapped:22548kB dirty:92kB writeback:0kB shmem:14484kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:1161216kB writeback_tmp:0kB kernel_stack:9232kB pagetables:32124kB sec_pagetables:0kB all_unreclaimable? no
+Jan 02 21:44:31 tuan kernel: Node 0 DMA free:37760kB boost:12288kB min:23876kB low:26772kB high:29668kB reserved_highatomic:0KB active_anon:20kB inactive_anon:1052824kB active_file:2700kB inactive_file:4776kB unevictable:0kB writepending:0kB present:2031616kB managed:1965952kB mlocked:0kB bounce:0kB free_pcp:104kB local_pcp:0kB free_cma:0kB
+Jan 02 21:44:31 tuan kernel: lowmem_reserve[]: 0 0 5543 5543 5543
+Jan 02 21:44:31 tuan kernel: Node 0 Normal free:64108kB boost:75288kB min:108752kB low:117116kB high:125480kB reserved_highatomic:0KB active_anon:2764kB inactive_anon:3119556kB active_file:5472kB inactive_file:12840kB unevictable:28020kB writepending:92kB present:6018688kB managed:5699132kB mlocked:0kB bounce:0kB free_pcp:164kB local_pcp:0kB free_cma:0kB
+Jan 02 21:44:31 tuan kernel: lowmem_reserve[]: 0 0 0 0 0
+Jan 02 21:44:31 tuan kernel: Node 0 DMA: 731*4kB (UME) 461*8kB (UME) 455*16kB (UME) 416*32kB (UME) 121*64kB (UM) 25*128kB (UM) 1*256kB (U) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 38404kB
+Jan 02 21:44:31 tuan kernel: Node 0 Normal: 2579*4kB (UMEC) 1093*8kB (UMEC) 292*16kB (UME) 1163*32kB (UME) 51*64kB (UME) 4*128kB (M) 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 64724kB
+Jan 02 21:44:31 tuan kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+Jan 02 21:44:31 tuan kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+Jan 02 21:44:31 tuan kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+Jan 02 21:44:31 tuan kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+Jan 02 21:44:31 tuan kernel: 17191 total pagecache pages
+Jan 02 21:44:31 tuan kernel: 0 pages in swap cache
+Jan 02 21:44:31 tuan kernel: Free swap  = 0kB
+Jan 02 21:44:31 tuan kernel: Total swap = 0kB
+Jan 02 21:44:31 tuan kernel: 2012576 pages RAM
+Jan 02 21:44:31 tuan kernel: 0 pages HighMem/MovableOnly
+Jan 02 21:44:31 tuan kernel: 96305 pages reserved
+Jan 02 21:44:31 tuan kernel: 65536 pages cma reserved
+Jan 02 21:44:31 tuan kernel: 0 pages hwpoisoned
+Jan 02 21:44:31 tuan kernel: Tasks state (memory values in pages):
+Jan 02 21:44:31 tuan kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Jan 02 21:44:31 tuan kernel: [    215]     0   215    31080      421      320      101         0   241664        0          -250 systemd-journal
+Jan 02 21:44:31 tuan kernel: [    278]     0   278     7201     1568     1184      384         0    73728        0         -1000 systemd-udevd
+Jan 02 21:44:31 tuan kernel: [    313]     0   313     2412      160       64       96         0    57344        0             0 nv-tee-supplica
+Jan 02 21:44:31 tuan kernel: [    318]     0   318    21321       64        0       64         0    49152        0             0 tee-supplicant
+Jan 02 21:44:31 tuan kernel: [    321]   998   321     6079      352      256       96         0    86016        0             0 systemd-network
+Jan 02 21:44:31 tuan kernel: [    493]   992   493     5538      768      672       96         0    81920        0             0 systemd-resolve
+Jan 02 21:44:31 tuan kernel: [    494]     0   494     2816      161       33      128         0    49152        0         -1000 auditd
+Jan 02 21:44:31 tuan kernel: [    497]   997   497    41171      320      192      128         0    98304        0             0 systemd-timesyn
+Jan 02 21:44:31 tuan kernel: [    502]     0   502     2078     1183     1151       32         0    57344        0             0 haveged
+Jan 02 21:44:31 tuan kernel: [    576]   112   576     2176      160       64       96         0    61440        0             0 avahi-daemon
+Jan 02 21:44:31 tuan kernel: [    577]   101   577     2868      768      576      192         0    65536        0          -900 dbus-daemon
+Jan 02 21:44:31 tuan kernel: [    583]   983   583    92518      788      640      148         0   184320        0             0 gnome-remote-de
+Jan 02 21:44:31 tuan kernel: [    668]     0   668     2412      192       64      128         0    61440        0             0 nvmemwarning.sh
+Jan 02 21:44:31 tuan kernel: [    728]   991   728    97354     2320     2129      191         0   126976        0             0 polkitd
+Jan 02 21:44:31 tuan kernel: [    761]     0   761    78578      256      160       96         0   118784        0             0 power-profiles-
+Jan 02 21:44:31 tuan kernel: [    793]     0   793      571       64        0       64         0    45056        0             0 seatd
+Jan 02 21:44:31 tuan kernel: [    809]     0   809    78509      289      160      129         0   114688        0             0 accounts-daemon
+Jan 02 21:44:31 tuan kernel: [    815]     0   815     2337      160       32      128         0    57344        0             0 cron
+Jan 02 21:44:31 tuan kernel: [    827]     0   827    77664      160       96       64         0   106496        0             0 switcheroo-cont
+Jan 02 21:44:31 tuan kernel: [    886]     0   886     4489      512      320      192         0    77824        0             0 systemd-logind
+Jan 02 21:44:31 tuan kernel: [    919]     0   919   118221      795      576      219         0   151552        0             0 udisksd
+Jan 02 21:44:31 tuan kernel: [   1019]   103  1019    55769      544      448       96         0    81920        0             0 rsyslogd
+Jan 02 21:44:31 tuan kernel: [   1117]   112  1117     2128      196       68      128         0    61440        0             0 avahi-daemon
+Jan 02 21:44:31 tuan kernel: [   1148]     0  1148   304660     1403     1248      155         0   253952        0             0 NetworkManager
+Jan 02 21:44:31 tuan kernel: [   1161]     0  1161     4442      512      352      160         0    77824        0             0 wpa_supplicant
+Jan 02 21:44:31 tuan kernel: [   1377]     0  1377    99698      620      448      172         0   147456        0             0 ModemManager
+Jan 02 21:44:31 tuan kernel: [   1423]     0  1423      663      160       32      128         0    49152        0             0 nvfancontrol
+Jan 02 21:44:31 tuan kernel: [   1746]     0  1746     2067     1088      928      160         0    53248        0             0 dhcpd
+Jan 02 21:44:31 tuan kernel: [   1852]     0  1852     3454      224      128       96         0    69632        0             0 bluetoothd
+Jan 02 21:44:31 tuan kernel: [   2036]     0  2036   521728     4416     4352       64         0   294912        0          -999 containerd
+Jan 02 21:44:31 tuan kernel: [   2077]     0  2077    79075      288      192       96         0   122880        0             0 gdm3
+Jan 02 21:44:31 tuan kernel: [   2101]     0  2101    61257      320      224       96         0   114688        0             0 gdm-session-wor
+Jan 02 21:44:31 tuan kernel: [   2139]     0  2139     3013      416      256      160         0    69632        0         -1000 sshd
+Jan 02 21:44:31 tuan kernel: [   2143]     0  2143   550355     6648     6552       96         0   401408        0          -500 dockerd
+Jan 02 21:44:31 tuan kernel: [   2147]     0  2147     1973       64        0       64         0    53248        0             0 agetty
+Jan 02 21:44:31 tuan kernel: [   2151]     0  2151    47323     1312     1216       96         0   176128        0             0 nvargus-daemon
+Jan 02 21:44:31 tuan kernel: [   2154]   111  2154     3345      203      107       96         0    65536        0             0 kerneloops
+Jan 02 21:44:31 tuan kernel: [   2161]   111  2161     3345      267      107      160         0    73728        0             0 kerneloops
+Jan 02 21:44:31 tuan kernel: [   2166]   122  2166     5187      832      640      192         0    81920        0           100 systemd
+Jan 02 21:44:31 tuan kernel: [   2173]   122  2173     5725      466      370       96         0    86016        0           100 (sd-pam)
+Jan 02 21:44:31 tuan kernel: [   2318]   122  2318    28424      736      608      128         0   114688        0           200 pipewire
+Jan 02 21:44:31 tuan kernel: [   2320]   122  2320    24510      256      160       96         0    81920        0           200 pipewire
+Jan 02 21:44:31 tuan kernel: [   2322]   122  2322   103347     1664     1536      128         0   163840        0           200 wireplumber
+Jan 02 21:44:31 tuan kernel: [   2323]   122  2323    28285      512      416       96         0   118784        0           200 pipewire-pulse
+Jan 02 21:44:31 tuan kernel: [   2336]   122  2336     2408      160       96       64         0    61440        0           200 dbus-daemon
+Jan 02 21:44:31 tuan kernel: [   2442]   117  2442     5713      128       64       64         0    61440        0             0 rtkit-daemon
+Jan 02 21:44:31 tuan kernel: [   2464]   122  2464    59049      160       96       64         0    98304        0             0 gdm-wayland-ses
+Jan 02 21:44:31 tuan kernel: [   2471]   122  2471     1574      128       32       96         0    49152        0             0 dbus-run-sessio
+Jan 02 21:44:31 tuan kernel: [   2473]   122  2473     2515      256      160       96         0    53248        0             0 dbus-daemon
+Jan 02 21:44:31 tuan kernel: [   2479]   122  2479   131904      768      608      160         0   200704        0             0 gnome-session-b
+Jan 02 21:44:31 tuan kernel: [   2498]   122  2498  1017653    27526    27302      224         0  1396736        0             0 gnome-shell
+Jan 02 21:44:31 tuan kernel: [   2551]     0  2551     7224     1650     1298      352         0    65536        0             0 (udev-worker)
+Jan 02 21:44:31 tuan kernel: [   2574]   122  2574    96151      256      160       96         0   114688        0             0 at-spi-bus-laun
+Jan 02 21:44:31 tuan kernel: [   2580]   122  2580     2405      192       96       96         0    61440        0             0 dbus-daemon
+Jan 02 21:44:31 tuan kernel: [   2581]   122  2581    94597     6863     6706      157         0   557056        0             0 Xwayland
+Jan 02 21:44:31 tuan kernel: [   2583]   122  2583    59436      224      160       64         0    98304        0             0 at-spi2-registr
+Jan 02 21:44:31 tuan kernel: [   2584]   120  2584    80476     1169     1088       81         0   131072        0             0 colord
+Jan 02 21:44:31 tuan kernel: [   2616]   122  2616    77471      160       96       64         0   106496        0             0 xdg-permission-
+Jan 02 21:44:31 tuan kernel: [   2625]   122  2625   685295     1277     1149      128         0   253952        0             0 gjs
+Jan 02 21:44:31 tuan kernel: [   2626]     0  2626    79361      512      352      160         0   118784        0             0 upowerd
+Jan 02 21:44:31 tuan kernel: [   2634]   122  2634   136419      704      544      160         0   163840        0             0 gsd-sharing
+Jan 02 21:44:31 tuan kernel: [   2637]   122  2637   104910      928      768      160         0   192512        0             0 gsd-wacom
+Jan 02 21:44:31 tuan kernel: [   2641]   122  2641   104983      845      672      160        13   192512        0             0 gsd-color
+Jan 02 21:44:31 tuan kernel: [   2651]   122  2651   104588      736      640       96         0   188416        0             0 gsd-keyboard
+Jan 02 21:44:31 tuan kernel: [   2655]   122  2655    81556      480      288      192         0   143360        0             0 gsd-print-notif
+Jan 02 21:44:31 tuan kernel: [   2665]   122  2665   133071      224      128       96         0   131072        0             0 gsd-rfkill
+Jan 02 21:44:31 tuan kernel: [   2671]   122  2671   115305      320      192      128         0   131072        0             0 gsd-smartcard
+Jan 02 21:44:31 tuan kernel: [   2678]   122  2678   137238     4026     3917      109         0   397312        0             0 gsd-xsettings
+Jan 02 21:44:31 tuan kernel: [   2687]   122  2687   108770      384      288       96         0   163840        0             0 gsd-datetime
+Jan 02 21:44:31 tuan kernel: [   2692]   122  2692   169065     1011      832      160        19   249856        0             0 gsd-media-keys
+Jan 02 21:44:31 tuan kernel: [   2703]   122  2703    77576      192       96       96         0   102400        0             0 gsd-screensaver
+Jan 02 21:44:31 tuan kernel: [   2712]   122  2712    99133      384      256      128         0   139264        0             0 gsd-sound
+Jan 02 21:44:31 tuan kernel: [   2716]   122  2716    96171      224      128       96         0   114688        0             0 gsd-a11y-settin
+Jan 02 21:44:31 tuan kernel: [   2719]   122  2719    96634      352      160      192         0   114688        0             0 gsd-housekeepin
+Jan 02 21:44:31 tuan kernel: [   2730]   122  2730   151227     1089      896      160        33   233472        0             0 gsd-power
+Jan 02 21:44:31 tuan kernel: [   2757]   122  2757   105748      544      448       96         0   180224        0             0 gsd-printer
+Jan 02 21:44:31 tuan kernel: [   2851]   122  2851   213946     6624     6560       64         0   696320        0             0 mutter-x11-fram
+Jan 02 21:44:31 tuan kernel: [   2852]   122  2852   115859     1330     1234       96         0   131072        0             0 ibus-daemon
+Jan 02 21:44:31 tuan kernel: [   2870]   122  2870    59365      224      128       96         0    90112        0             0 ibus-memconf
+Jan 02 21:44:31 tuan kernel: [   2872]   122  2872    68289     1699     1606       93         0   172032        0             0 ibus-x11
+Jan 02 21:44:31 tuan kernel: [   2879]   122  2879    77826      224      128       96         0   110592        0             0 ibus-portal
+Jan 02 21:44:31 tuan kernel: [   2881]   122  2881   666849     1428     1300      128         0   258048        0             0 gjs
+Jan 02 21:44:31 tuan kernel: [   2917]   122  2917    59364      256      128      128         0    94208        0             0 ibus-engine-sim
+Jan 02 21:44:31 tuan kernel: [   2937]   122  2937    68306     1716     1615      101         0   180224        0             0 ibus-x11
+Jan 02 21:44:31 tuan kernel: [   6661]     0  6661   102677     2798     2377      421         0   253952        0             0 fwupd
+Jan 02 21:44:31 tuan kernel: [   8085]     0  8085     1973       64        0       64         0    61440        0             0 agetty
+Jan 02 21:44:31 tuan kernel: [  11697]  1000 11697     5189      832      640      192         0    81920        0           100 systemd
+Jan 02 21:44:31 tuan kernel: [  11706]  1000 11706     5725      466      370       96         0    86016        0           100 (sd-pam)
+Jan 02 21:44:31 tuan kernel: [  11718]  1000 11718    28346      640      576       64         0   102400        0           200 pipewire
+Jan 02 21:44:31 tuan kernel: [  11719]  1000 11719    24510      224      160       64         0    86016        0           200 pipewire
+Jan 02 21:44:31 tuan kernel: [  11720]  1000 11720   103354     1759     1600      159         0   163840        0           200 wireplumber
+Jan 02 21:44:31 tuan kernel: [  11722]  1000 11722    28144      384      320       64         0   114688        0           200 pipewire-pulse
+Jan 02 21:44:31 tuan kernel: [  11727]  1000 11727     2405      192       96       96         0    61440        0           200 dbus-daemon
+Jan 02 21:44:31 tuan kernel: [  11854]     0 11854     4247      448      352       96         0    77824        0             0 sshd
+Jan 02 21:44:31 tuan kernel: [  11891]  1000 11891     4312      540      412      128         0    77824        0             0 sshd
+Jan 02 21:44:31 tuan kernel: [  11892]  1000 11892     2739      512      384      128         0    53248        0             0 bash
+Jan 02 21:44:31 tuan kernel: [  76626]  1000 76626     2445      224       64      160         0    53248        0             0 jetson_v2.sh
+Jan 02 21:44:31 tuan kernel: [  77515]     0 77515     4247      544      352      192         0    81920        0             0 sshd
+Jan 02 21:44:31 tuan kernel: [  77552]  1000 77552     4486      721      561      160         0    81920        0             0 sshd
+Jan 02 21:44:31 tuan kernel: [  77553]  1000 77553     3725     1744     1744        0         0   245760        0             0 orx-host-8290f1
+Jan 02 21:44:31 tuan kernel: [  87444]  1000 87444 18851489   736841   684407    52434         0  2580480        0             0 llama-server
+Jan 02 21:44:31 tuan kernel: [  87476]  1000 87476  2950955   293920   290048     3872         0  5996544        0             0 python
+Jan 02 21:44:31 tuan kernel: [  95820]  1000 95820     1119       96       32       64         0    36864        0             0 orx-host-8290f1
+Jan 02 21:44:31 tuan kernel: [  95825]  1000 95825     1008      192       32      160         0    45056        0             0 bash
+Jan 02 21:44:31 tuan kernel: [  95826]  1000 95826     1045      224       64      160         0    45056        0             0 bash
+Jan 02 21:44:31 tuan kernel: [  95990]  1000 95990  2132326   183084   182894      190         0  4034560        0             0 python3
+Jan 02 21:44:31 tuan kernel: [  97086]  1000 97086  3004046   460746   377034    83712         0  5439488        0             0 trtexec
+Jan 02 21:44:31 tuan kernel: [  97382]     0 97382     1965      128        0      128         0    57344        0             0 sleep
+Jan 02 21:44:31 tuan kernel: [  97925]  1000 97925      741      128       32       96         0    45056        0             0 tegrastats
+Jan 02 21:44:31 tuan kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-498.scope,task=llama-server,pid=87444,uid=1000
+Jan 02 21:44:31 tuan kernel: Out of memory: Killed process 87444 (llama-server) total-vm:75405956kB, anon-rss:2737628kB, file-rss:209736kB, shmem-rss:0kB, UID:1000 pgtables:2520kB oom_score_adj:0

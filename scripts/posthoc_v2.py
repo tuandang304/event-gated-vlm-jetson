@@ -144,6 +144,16 @@ def main():
     mdef("abl@gate@fa", g["fa"]); mdef("abl@nodet@fa", nd["fa"]); mdef("abl@nossim@fa", M[(P, "abl_no_ssim")]["fa"])
     mdef("abl@gate@calls", int(g["calls"])); mdef("abl@nodet@calls", int(nd["calls"])); mdef("abl@nossim@calls", int(M[(P, "abl_no_ssim")]["calls"]))
     mdef("abl@nodet@red", f"{nd['call_reduction_pct']:.0f}")
+    for b in ("abl_no_detect", "abl_no_ssim"):  # report stores gate - ablation; print ablation - gate
+        d, lo, hi = rep["rules"][P]["ci_vs"][b]
+        mdef(f"abl@{b}@d", f"${-d:+.3f}$ [${-hi:+.3f}$, ${-lo:+.3f}$]")
+    gain = [a["detected"] - b["detected"] for a, b in zip(per(P, "abl_no_detect"), cg)]
+    mdef("abl@nodet@gain", sum(gain)); mdef("abl@nodet@top", max(gain))
+    mdef("abl@nodet@perm", f"{perm_p(per(P, 'abl_no_detect'), cg, 'onset_f1', greater=True):.3f}")  # one-sided, 2^12 swaps
+    for m, cs in (("gate", cg), ("periodic_2s", c2)):  # action accuracy by regime (regime mix of scored alerts)
+        for x in "ABC":
+            s = pooled([c for c, r in zip(cs, reg) if r == x])
+            mdef(f"accreg@{m}@{x}", f"{s['sem_ok']}/{s['sem_n']}")
     dA, gA, pA = RG[("novlm", "detector_only", "A")], RG[(P, "gate", "A")], RG[(P, "periodic_5s", "A")]
     mdef("A@det@f1", f"{dA['onset_f1']:.2f}"); mdef("A@det@recall", f"{dA['recall']:.2f}")
     mdef("A@p5@f1", f"{pA['onset_f1']:.2f}"); mdef("A@gate@f1", f"{gA['onset_f1']:.2f}")

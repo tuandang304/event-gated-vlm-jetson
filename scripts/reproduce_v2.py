@@ -271,9 +271,10 @@ def report(out, test, dev, ec, pr):
     st = {}
     for f in sorted(out.glob("stability_cache*.jsonl")):
         L = [json.loads(x) for x in f.read_text().splitlines() if x.strip()]
+        ok = [x for x in L if not x["err"]]  # completed requests; a failed one marks the server's death
         rss = [x["rss_kib"] for x in L if x["rss_kib"]]
         sysm = [x["mem_used_mib"] for x in L if x.get("mem_used_mib")]
-        st[f.stem] = {"requests": len(L), "minutes": L[-1]["t"] / 60 if L else 0, "rss_first_mib": rss[0] / 1024 if rss else None,
+        st[f.stem] = {"requests": len(ok), "minutes": ok[-1]["t"] / 60 if ok else 0, "rss_first_mib": rss[0] / 1024 if rss else None,
                       "rss_max_mib": max(rss) / 1024 if rss else None, "rss_last_mib": rss[-1] / 1024 if rss else None,
                       "sys_min_mib": min(sysm) if sysm else None, "sys_max_mib": max(sysm) if sysm else None,
                       "died": any(x["err"] for x in L) or (L and not L[-1]["rss_kib"])}

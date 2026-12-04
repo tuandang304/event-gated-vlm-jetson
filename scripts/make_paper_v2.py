@@ -139,7 +139,7 @@ def main():
             r = M.get((v if m != "detector_only" else "novlm", m))
             if r:
                 rows.append([VLMN[v] if m == MAIN[0] else "", MN[m], f"{f(r['recall'])} ({ci(r, 'recall_ci')})",
-                             f"{f(r['alert_precision'])} ({ci(r, 'alert_precision_ci')})", f"{f(r['action_acc'])} ({ci(r, 'action_acc_ci')})"])
+                             f"{f(r['alert_precision'])} ({ci(r, 'alert_precision_ci')})", "n/a" if m == "detector_only" else f"{f(r['action_acc'])} ({ci(r, 'action_acc_ci')})"])
     tex_table(out / "tab_ci.tex", ["VLM", "Method", "Recall (95\\% CP)", "Alert precision (95\\% CP)", "Action acc. (95\\% CP)"], rows, "llCCC")
     reg = {(x["vlm"], x["method"], x["regime"]): x for x in rep["regimes"]}
     rows = []
