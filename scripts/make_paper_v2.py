@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Liberation Sans", "Arial", "DejaVu Sans"],
                      "font.size": 7, "axes.linewidth": 0.6, "pdf.fonttype": 42})
-W = 16.0 / 2.54
+W = 12.2 / 2.54  # LNCS/CCIS text width (TAIMMA 2027)
 VLMN = {"qwen25vl3b": "Qwen2.5-VL-3B", "qwen2vl2b": "Qwen2-VL-2B", "smolvlm2": "SmolVLM2-2.2B", "novlm": "no VLM"}
 MN = {"periodic_1s": "Periodic 1 s", "periodic_2s": "Periodic 2 s", "periodic_5s": "Periodic 5 s",
       "periodic_matched": "Periodic (matched)", "diff_only": "Diff-only", "hist_only": "Hist-only",
@@ -163,39 +163,52 @@ def main():
     tex_table(out / "tab_rules.tex", ["VLM", "P1 calls", "P2 non-inferior", "P3 beats matched (A+B)", "P4 J/detected", "P5 FA vs diff (A+B)"], rows, "lCCCCC")
 
     # ---- figures
-    # (1) test scenes
-    fig, ax = plt.subplots(3, 4, figsize=(W, 3.9))
-    for k, (g, gp) in enumerate(sorted(zip(G, gts), key=lambda x: (x[0]["regime"], x[1].stem))):
+    # (1) test scenes: one frame per clip, rows = regimes, labels inside the image
+    REG = {"A": "A: sparse", "B": "B: medium", "C": "C: dense"}
+    clips = sorted(zip(G, gts), key=lambda x: (x[0]["regime"], x[1].stem))
+    fig = plt.figure(figsize=(W, W * 0.43))
+    gs = fig.add_gridspec(3, 4, left=0.045, right=1, top=1, bottom=0, wspace=0.015, hspace=0.03)
+    for k, (g, gp) in enumerate(clips):
         c = cv2.VideoCapture(str(gp.with_suffix(".avi")))
         c.set(cv2.CAP_PROP_POS_FRAMES, 4500)
         ok, fr = c.read()
         c.release()
-        x = ax[k // 4, k % 4]
-        x.imshow(cv2.cvtColor(cv2.resize(fr, (320, 180)), cv2.COLOR_BGR2RGB))
-        x.set_title(f"{g['regime']}: {gp.stem.split('.')[-2]} {gp.stem.split('.')[-1]}, {len(g['events'])} inst.", fontsize=6, loc="left")
-        x.axis("off")
-    fig.tight_layout(pad=0.2)
+        x = fig.add_subplot(gs[k // 4, k % 4])
+        x.imshow(cv2.cvtColor(cv2.resize(fr, (384, 216)), cv2.COLOR_BGR2RGB), aspect="auto")
+        site, cam = gp.stem.split(".")[-2:]
+        x.text(4, 6, f"{site} {cam} · {len(g['events'])} inst.", fontsize=5.5, color="white", va="top",
+               bbox=dict(facecolor="black", alpha=0.6, pad=1.2, linewidth=0))
+        x.set_xticks([]); x.set_yticks([])
+        for sp in x.spines.values():
+            sp.set_visible(False)
+        if k % 4 == 0:
+            x.set_ylabel(REG[g["regime"]], fontsize=6.5, labelpad=2)
     fig.savefig(out / "figs/scenes.pdf")
-    fig.savefig(out / "figs/scenes.png", dpi=160)
+    fig.savefig(out / "figs/scenes.png", dpi=200)
     plt.close(fig)
-    # (2) Pareto: call reduction vs onset-F1, per VLM
-    fig, axs = plt.subplots(1, len(vlms), figsize=(W, 2.7), sharey=True, squeeze=False)
+    # (2) detection quality vs VLM calls per hour (log x), per VLM; periodic schedules joined as the reference curve
+    fig, axs = plt.subplots(1, len(vlms), figsize=(W, 2.35), sharey=True, squeeze=False)
+    T_h = lambda r: r["wall_s"] / r["rtf"] / 3600  # observed video hours
     for x, v in zip(axs[0], vlms):
+        per_ = [M[(v, m)] for m in ("periodic_1s", "periodic_2s", "periodic_5s", "periodic_matched") if (v, m) in M]
+        x.plot([r["calls"] / T_h(r) for r in per_], [r["onset_f1"] for r in per_], color="#bdbdbd", lw=0.8, zorder=1)
         for m in MAIN:
             r = M.get((v, m))
             if r:
                 roi = m == "gate_roi"  # same calls as the gate by construction: hollow ring so both stay visible
-                x.scatter(r["call_reduction_pct"], r["onset_f1"], s=46 if roi else 22, label=MN[m].replace("$-$", "-"),
+                x.scatter(r["calls"] / T_h(r), r["onset_f1"], s=40 if roi else 20, label=MN[m].replace("$-$", "-"), zorder=3,
                           facecolors="none" if roi else COL[m], edgecolors=COL[m], linewidths=1.0 if roi else 0,
                           marker="o" if m.startswith("gate") else ("s" if m.startswith("periodic") else "^"))
+        x.set_xscale("log")
         x.set_title(VLMN[v], fontsize=7)
-        x.set_xlabel("Call reduction vs periodic 1 s (%)")
+        x.set_xlabel("VLM calls per hour (log)")
+        x.grid(alpha=0.25, lw=0.4)
     axs[0][0].set_ylabel("Onset-F1 (test)")
     h_, l_ = axs[0][0].get_legend_handles_labels()
-    fig.legend(h_, l_, fontsize=5.8, frameon=False, ncol=4, loc="lower center")
-    fig.tight_layout(rect=(0, 0.16, 1, 1))
+    fig.legend(h_, l_, fontsize=5.8, frameon=False, ncol=4, loc="lower center", handletextpad=0.2, columnspacing=1.2)
+    fig.tight_layout(rect=(0, 0.14, 1, 1), w_pad=0.4)
     fig.savefig(out / "figs/pareto.pdf")
-    fig.savefig(out / "figs/pareto.png", dpi=160)
+    fig.savefig(out / "figs/pareto.png", dpi=200)
     plt.close(fig)
     # (3) regime bars (primary VLM): onset-F1 and FA/h
     ms = [m for m in MAIN + ["detector_only"] if ((P if m != "detector_only" else "novlm"), m, "A") in reg]
