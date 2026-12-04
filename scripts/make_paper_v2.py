@@ -121,9 +121,19 @@ def main():
             r = M.get((v if m != "detector_only" else "novlm", m))
             if r:
                 rows.append([VLMN[v] if m == MAIN[0] else "", MN[m], f(r["call_lat_p50"]), f(r["rtf"]), f(r["peak_ram_mb"], 0),
-                             f(r["energy_j"], 0), f(r["window_j"], 0), f(r["j_per_detected"], 0), f(r["j_per_correct"], 0)])
+                             f(r["energy_j"], 0), f(r["window_j"], 0), f(r["j_per_detected"], 0), "n/a" if m == "detector_only" else f(r["j_per_correct"], 0)])
     tex_table(out / "tab_cost.tex", ["VLM", "Method", "Call lat. (s)", "Wall/video", "Peak RAM (MiB)", "Loop E (J)",
                                      "Window E (J)", "J/detected", "J/correct"], rows, "ll" + "C" * 7)
+    # Clopper-Pearson intervals of the reported proportions (PROTOCOL_v2 section 7)
+    ci = lambda r, k: (f"{r[k][0]:.2f}--{r[k][1]:.2f}" if r.get(k) and r[k][0] == r[k][0] else "n/a")
+    rows = []
+    for v in vlms:
+        for m in MAIN + (["detector_only"] if v == P else []):
+            r = M.get((v if m != "detector_only" else "novlm", m))
+            if r:
+                rows.append([VLMN[v] if m == MAIN[0] else "", MN[m], f"{f(r['recall'])} ({ci(r, 'recall_ci')})",
+                             f"{f(r['alert_precision'])} ({ci(r, 'alert_precision_ci')})", f"{f(r['action_acc'])} ({ci(r, 'action_acc_ci')})"])
+    tex_table(out / "tab_ci.tex", ["VLM", "Method", "Recall (95\\% CP)", "Alert precision (95\\% CP)", "Action acc. (95\\% CP)"], rows, "llCCC")
     reg = {(x["vlm"], x["method"], x["regime"]): x for x in rep["regimes"]}
     rows = []
     for m in MAIN + ["detector_only"] + [k for k in MN if k.startswith("abl_")]:
@@ -136,7 +146,7 @@ def main():
     for v in vlms:
         ru = rep["rules"][v]
         rows.append([VLMN[v], f"{'pass' if ru['P1'] else 'fail'} ({ru['P1_value']:.1f}\\%)",
-                     f"{'pass' if ru['P2'] else 'fail'} ({ru['P2_diff_ci'][1]:+.3f}; p={ru['P2_p_holm']:.3f})",
+                     f"{'pass' if ru['P2'] else 'fail'} ({ru['P2_diff_ci'][0]:+.3f} [{ru['P2_diff_ci'][1]:+.3f}, {ru['P2_diff_ci'][2]:+.3f}]; p={ru['P2_p_holm']:.3f})",
                      f"{'pass' if ru['P3'] else 'fail'} ({ru['P3_diff']:+.3f}; p={ru['P3_p_holm']:.3f})",
                      f"{'pass' if ru['P4'] else 'fail'} ({ru['P4_values'][0]:.0f} vs {ru['P4_values'][1]:.0f} J)",
                      f"{'pass' if ru['P5'] else 'fail'} (p={ru['P5_p_holm']:.3f})"])

@@ -153,3 +153,16 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    written rule, not a deviation; it is listed here so the paper reports it.
 4. (operational) The full run was started by an on-board script after the dev-only run exited; it re-entered the dev
    phase, which resumed from the saved outputs and selected the same points (`selected.json` unchanged).
+5. (operational, Qwen2-VL-2B test phase) The first pass of the Qwen2-VL-2B test phase wrote periodic 1 s, 2 s and 5 s and was
+   then killed: the kernel out-of-memory handler terminated the llama-server process (pid 87444; `dmesg`: anon-rss 2.7 GB,
+   file-rss 0.2 GB, so the pressure came from the rest of the unified-memory system, not from the server heap; the prompt cache was
+   already disabled). The phase was re-run with the identical command after SmolVLM2 and the two stability tests had finished
+   (`rerun_2b.sh`; resume is per clip and atomic). Pass 1 wrote no gate-family clip; pass 2 wrote gate, gate_roi, diff_only,
+   hist_only and periodic_matched. No result directory mixes the two passes. The Qwen2-VL-2B periodic cost rows come from pass 1,
+   a degraded state (median call latency 2.70 s for 5 s against 2.42 s for 1 s/2 s; system RAM rising to 6.5 GB), and are flagged in the paper.
+6. (post-hoc, after the test) An independent cross-review (`results/review_v2.md`) found claims in the first manuscript draft that
+   the numbers do not support; they were corrected in the paper. All funnel, per-regime, ablation-interval and action-accuracy
+   counts in Section 5 marked "post-hoc" were computed after the test and are exploratory.
+7. (post-hoc measurement corrections) The SmolVLM2-2.2B idle-power log was taken while the board was still busy after the Qwen2 crash
+   (CPU 55-100 %, 6.26 W against 4.6 W for the other two). It is re-measured (`idle_SmolVLM2-2.2B-Instruct_remeasure.log`), and cache-disabled
+   45-minute stability tests are added for Qwen2-VL-2B and SmolVLM2-2.2B. These are measurement corrections; no method, metric, split or rule changes.
