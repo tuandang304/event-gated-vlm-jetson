@@ -227,7 +227,7 @@ def main():
     fig.savefig(out / "figs/regimes.png", dpi=160)
     plt.close(fig)
     # (4) energy per detected instance, per VLM
-    fig, ax = plt.subplots(figsize=(W * 0.75, 2.3))
+    fig, ax = plt.subplots(figsize=(W * 0.49, 2.2))  # half text width in the LNCS paper
     for i, v in enumerate(vlms):
         ms_ = [m for m in MAIN if (v, m) in M]
         ax.bar(np.arange(len(ms_)) + i * 0.27, [M[(v, m)]["j_per_detected"] for m in ms_], 0.27, label=VLMN[v])
@@ -280,7 +280,7 @@ def main():
     fig.savefig(out / "figs/latency.png", dpi=160)
     plt.close(fig)
     # (7) qualitative: gate key-frames (+ ROI crops) with records, one per regime, primary VLM
-    fig, ax = plt.subplots(2, 3, figsize=(W, 2.45), gridspec_kw={"height_ratios": [1.3, 0.55]})
+    fig, ax = plt.subplots(2, 3, figsize=(W, 1.85), gridspec_kw={"height_ratios": [1.0, 0.75], "wspace": 0.06, "hspace": 0.08})
     for j, rg in enumerate("ABC"):
         gp = next(p for g, p in zip(G, gts) if g["regime"] == rg)
         g = json.loads(gp.read_text())
@@ -295,10 +295,10 @@ def main():
         ax[0, j].set_title(f"regime {rg} @ {r['timestamp']:.1f} s", fontsize=6.5, loc="left")
         ax[0, j].axis("off")
         near = [e["action"] for e in g["events"] if e["t_start"] - 1 <= r["timestamp"] <= e["t_end"] + 1]
-        ax[1, j].text(0, 1, f"VLM: {r['action']}; {', '.join(r['objects'][:3])}\n" + textwrap.fill(r["description"], 42) +
-                      "\nGT: " + textwrap.fill(", ".join(sorted(set(near))[:3]) or "(none)", 42), va="top", fontsize=5.6)
+        ax[1, j].text(0, 1, f"VLM: {r['action']}; {', '.join(r['objects'][:3])}\n" + textwrap.fill(r["description"], 40) +
+                      "\nGT: " + textwrap.fill(", ".join(sorted(set(near))[:3]) or "(none)", 40), va="top", fontsize=5.6)
         ax[1, j].axis("off")
-    fig.tight_layout(pad=0.3)
+    fig.subplots_adjust(left=0.005, right=0.995, top=0.93, bottom=0.0)
     fig.savefig(out / "figs/qualitative.pdf")
     fig.savefig(out / "figs/qualitative.png", dpi=160)
     plt.close(fig)
@@ -330,8 +330,8 @@ def main():
         for s_ in ("top", "right"):
             x.spines[s_].set_visible(False)
     axs[-1].set_xlabel("Video time (s)")
-    fig.tight_layout(pad=0.3, rect=(0, 0.04, 1, 1))
-    fig.text(0.01, 0.005, "Green: annotated instances. Ticks at record time: coloured = alert inside an instance window, "
+    fig.tight_layout(pad=0.3, rect=(0, 0.07, 1, 1))
+    fig.text(0.01, 0.005, "Green: annotated instances. Ticks at record time: coloured = alert inside an instance window,\n"
              "black = false alarm, grey = record answered 'none' (no alert).", fontsize=5.6)
     fig.savefig(out / "figs/timeline.pdf")
     fig.savefig(out / "figs/timeline.png", dpi=160)
@@ -354,13 +354,13 @@ def main():
     for s in stg:
         mdef(f"stage@{s}@ms", f(1000 * secs[s] / max(runs_[s], 1), 1))
         mdef(f"stage@{s}@share", f(100 * runs_[s] / max(sum(a["frames"] for a in agg.values()), 1), 1))
-    fig, ax = plt.subplots(figsize=(W * 0.62, 2.0))
+    fig, ax = plt.subplots(figsize=(W * 0.49, 2.2))  # half text width in the LNCS paper
     keys = [("frames", "sampled"), ("ssim", "reach SSIM"), ("detect", "reach detector"), ("fired", "fire"), ("calls", "VLM calls")]
     for i, rg in enumerate("ABC"):
         ax.plot(range(len(keys)), [max(agg[rg][k], 0.8) for k, _ in keys], marker="o", ms=3, lw=1,
                 label=f"Regime {rg}", color=["#1f77b4", "#ff7f0e", "#9467bd"][i])
     ax.set_yscale("log")
-    ax.set_xticks(range(len(keys)), [l for _, l in keys])
+    ax.set_xticks(range(len(keys)), [l for _, l in keys], rotation=30, ha="right")
     ax.set_ylabel("Frames / calls (4 clips)")
     ax.legend(fontsize=6, frameon=False)
     fig.tight_layout()

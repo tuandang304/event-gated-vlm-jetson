@@ -1,0 +1,194 @@
+% TAIMMA 2027 (Springer CCIS, LNCS format) -- condensed from paper_v2.tex
+\documentclass[runningheads]{llncs}
+\usepackage{lmodern}
+\usepackage{graphicx,xcolor,amsmath,amssymb,tabularx,booktabs,marvosym}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\providecommand{\tablesize}[1]{#1}
+% Every number below comes from paper/v2/numbers2.tex and paper/v2/posthoc.tex, written by
+% scripts/make_paper_v2.py and scripts/posthoc_v2.py from the run outputs.
+% Until those files exist, each number prints as a red "pending" marker.
+\newcommand{\pending}[1]{\textcolor{red}{[pending: #1]}}
+\IfFileExists{paper/v2/numbers2.tex}{\input{paper/v2/numbers2.tex}}{}
+\IfFileExists{paper/v2/posthoc.tex}{\input{paper/v2/posthoc.tex}}{}
+\providecommand{\N}[1]{\pending{\detokenize{#1}}}
+\newcommand{\inputorpending}[2]{\IfFileExists{#1}{\input{#1}}{\pending{#2}}}
+\newcommand{\figorpending}[3]{\IfFileExists{#1}{\includegraphics[width=#2]{#1}}{\fbox{\parbox{0.9\linewidth}{\centering\pending{#3}}}}}
+% wide generated tables: typeset at a wider measure, then scale to the LNCS text width
+\newcommand{\widetable}[3]{\resizebox{\textwidth}{!}{\begin{minipage}{#1}\scriptsize\inputorpending{#2}{#3}\end{minipage}}}
+
+\begin{document}
+\title{Event-Gated Invocation of Small Vision-Language Models on a Jetson Orin Nano: A Pre-Registered Evaluation on Multi-Regime Surveillance Video}
+\titlerunning{Event-Gated Small VLMs on a Jetson Orin Nano}
+\author{Thanh Tuan Dang\inst{1}\orcidID{0009-0000-9761-628X} \and
+Thanh Tri Pham\inst{2}\orcidID{0009-0008-8858-347X} \and
+Phu-Nguyen Le\inst{3}\textsuperscript{(\Letter)}\orcidID{0000-0001-6773-6336}}
+\authorrunning{T. T. Dang et al.}
+\institute{Department of Information Technology, FPT University, Ho Chi Minh City, Vietnam\\
+\email{tuandtse196418@fpt.edu.vn} \and
+Department of Software Engineering, FPT University, Ho Chi Minh City, Vietnam\\
+\email{tript9@fe.edu.vn} \and
+Faculty of Electrical and Electronics Engineering, Vietnam Aerospace University, Ho Chi Minh City, Vietnam\\
+\email{nguyenlp@vaa.edu.vn}}
+\maketitle
+
+\begin{abstract}
+Small vision-language models (VLMs) can describe what a camera sees, but on an 8~GB edge board a call takes seconds and costs joules. We test an event-gated invocation pipeline for the NVIDIA Jetson Orin Nano (frame differencing, SSIM, then YOLO-nano with ByteTrack) against periodic schedules, single-cue triggers and a detector-only baseline, under a protocol frozen before the held-out test: \N{nTest} static-camera MEVA clips (\N{nInst} activity instances, three regimes) and three local VLMs. The gate removes \N{qwen25vl3b@gate@call_reduction_pct}\% of VLM calls and, against periodic 5~s (the densest schedule that runs in real time), uses \N{ph@loopratio} times less loop energy and \N{ph@winratio} times less window energy. But its onset-F1 is only \N{qwen25vl3b@gate@onset_f1}, against \N{qwen25vl3b@periodic_5s@onset_f1} for periodic 5~s, \N{qwen25vl3b@periodic_matched@onset_f1} for a call-matched periodic schedule and \N{qwen25vl3b@diff_only@onset_f1} for frame differencing alone. The pre-registered rules for non-inferiority to periodic sampling, for beating the matched schedule and for fewer false alarms than diff-only fail for every VLM; only the call-reduction and energy-per-detection rules pass. A post-hoc funnel analysis locates the recall loss in the detector stage. Key-frame records have a higher point estimate of action accuracy, but the paired difference is not significant. With the llama.cpp prompt cache at its default size the primary VLM's server was killed after \N{st@stability_cache8192@minutes}~minutes of continuous requests; with the cache disabled all three servers stayed flat in memory for 45~minutes.
+\keywords{Vision-language models \and Edge computing \and Event-driven inference \and Video surveillance \and Jetson Orin Nano \and Energy efficiency}
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+A vision-language model (VLM) of two to three billion parameters, quantised to four bits, now runs on an 8~GB embedded board such as the NVIDIA Jetson Orin Nano and can turn a camera frame into a short structured description without sending video off the device. Each call is expensive: the median call of a 3B model on one 448-pixel frame takes \N{qwen25vl3b@periodic_5s@call_lat_p50}~s on our board (Section~\ref{sec:res-cost}). A camera that queries the model every second pays this cost whether or not anything happens, and in fixed-camera surveillance the scene is often empty or unchanged.
+
+Video analytics answers this with cheap filters in front of the expensive model~\cite{kang2017noscope,li2020reducto,canel2019filterforward}. Those systems gate convolutional detectors that answer a fixed query. A generative VLM is asked an open question, returns text that must be parsed, and costs far more per call than a small detector. Whether the filtering recipe carries over, and at what loss in what the system reports, is an empirical question that depends on the scene: a filter that saves most calls in a quiet corridor may save nothing in a busy hall.
+
+We measure that trade-off on the target hardware under a protocol fixed before the test data were processed. We compare periodic invocation of a local VLM (every 1, 2 or 5~s) with an event gate (adaptive frame difference, grid-pooled SSIM, then YOLOv8-nano with ByteTrack) that sends one key-frame per event to the VLM. We evaluate on twelve five-minute clips from twelve MEVA cameras~\cite{corona2021meva} covering sparse, distractor and dense regimes, scoring both when the system alerts and whether its description names the right kind of activity. We ask (Q1) how many calls, joules and seconds the gate saves; (Q2) what this costs in detected instances, false alarms and description quality against periodic, call-matched periodic and single-cue triggers; and (Q3) which components matter and whether the result holds for three VLMs.
+
+\textbf{Contributions.} (i) An offline, configuration-driven pipeline for the Jetson Orin Nano with pluggable local VLM back-ends and JSON-schema-constrained output; (ii) an evaluation protocol with an instance-level detection metric, a fixed semantic rubric, an event-to-alert latency model checked against real-time runs, and pass rules with multiple-comparison correction written before the test run; (iii) measurements on 60~minutes of held-out video with three VLMs, two custom baselines, three simpler triggers and a component ablation; (iv) long-duration memory tests of the serving stack. The cascade is built from standard components and is not claimed as a new algorithm; what is new is a measured answer, reported against rules the results could fail, and it is largely negative.
+
+\section{Related Work}\label{sec:related}
+\textbf{Filtering and cascades.} Spending an expensive model only where cheap evidence calls for it goes back to the attentional cascade of Viola and Jones~\cite{viola2001cascade}. NoScope~\cite{kang2017noscope} places difference detectors and specialised models before a reference network; Focus~\cite{hsieh2018focus} indexes video with cheap CNNs at ingest; FilterForward~\cite{canel2019filterforward} runs microclassifiers on edge nodes; Reducto~\cite{li2020reducto} filters frames on the camera by low-level differencing; Glimpse~\cite{chen2015glimpse} sends trigger frames to a server and tracks locally in between. VideoStorm~\cite{zhang2017videostorm}, Chameleon~\cite{jiang2018chameleon}, AWStream~\cite{zhang2018awstream} and DDS~\cite{du2020dds} adapt configuration, bitrate or quality instead; Xu et al.~\cite{xu2023evasurvey} survey the area. In all of them the expensive stage is a discriminative network.
+
+\textbf{Change detection, detection and tracking.} Our cheap stages follow shot-boundary detection~\cite{zhang1993partitioning}, background modelling~\cite{zivkovic2004gmm}, SSIM~\cite{wang2004ssim}, which we pool over a grid because its global mean hides small changes, and robust median/MAD thresholds~\cite{leys2013mad}. The last stage uses a one-stage detector~\cite{redmon2016yolo,jocher2023ultralytics} with tracking-by-detection~\cite{bewley2016sort}; ByteTrack~\cite{zhang2022bytetrack} also associates low-confidence boxes. A detector with a tracker can emit events on its own, so we include it as a baseline, but its labels are a closed set and it does not describe actions.
+
+\textbf{Small VLMs and streaming video.} We use Qwen2-VL~\cite{wang2024qwen2vl}, Qwen2.5-VL~\cite{bai2025qwen25vl} and SmolVLM2~\cite{marafioti2025smolvlm,hf2025smolvlm2}. Token pruning and merging~\cite{chen2024fastv,bolya2023tome,yang2025visionzip} make each call cheaper, and keyframe sampling~\cite{tang2025aks} picks frames within a clip; neither decides whether a call is needed on a live stream. Streaming video LLMs~\cite{chen2024videollmonline,xu2025streamingvlm} decide when to respond inside the model. Event-VStream~\cite{guo2026eventvstream} is closest: it generates language only at motion or semantic event boundaries with a keep-alive update, but runs an 8B backbone on a workstation GPU and is not evaluated on surveillance annotations. BLUE~\cite{baid2026blue} estimates, rather than measures, a 53\% call reduction for fixed-camera VLM captioning from packet sizes.
+
+\textbf{Edge measurement.} Liao et al.~\cite{liao2026seeing} measure energy, latency and thermals of Qwen2-VL-2B served by llama.cpp~\cite{llamacpp} on a Raspberry Pi~5 and a Jetson Orin Nano Super; Duan et al.~\cite{duan2026edgevlm} find that visual prefill dominates energy under continuous perception on Jetson boards. Both characterise individual calls or a fixed call rate. We instead fix model and stack, vary \emph{when} calls are made, and measure end-to-end, on the same board and videos, instance-level detection of annotated activities, semantic correctness of records, and calls, latency, energy and memory. We did not find a prior study of this setting.
+
+\section{Method}\label{sec:method}
+Figure~\ref{fig:pipeline} shows the pipeline. Frames are sampled at $f_g = 5$~Hz and resized to 320~px wide for the gate, a chain of stages each enabled by configuration; on each frame the enabled stages run in order and the chain stops at the first stage that does not fire, so expensive stages see only frames that passed cheap ones.
+
+\begin{figure}[t]
+\centering
+\figorpending{paper/v2/figs/pipeline.pdf}{\textwidth}{pipeline figure}
+\caption{Event-gated pipeline on real frames. Frames sampled at 5~Hz pass, in order, an adaptive frame-difference test, a grid-pooled SSIM test and YOLOv8-nano with ByteTrack; a stage that does not fire ends the evaluation of that frame. Fired frames are grouped into events, and each event sends its highest-scoring key-frame (optionally cropped to the triggering tracks) to a local VLM whose output is constrained to a JSON record. Periodic baselines send one frame every $T$~s to the same server. Example from test clip bus G505 with the ROI variant: panels (a)--(f) replay the frozen gate on the Jetson and reproduce the test run's first call (key-frame at 12.4~s, call at 14.0~s); (h) is the record Qwen2.5-VL-3B returned for it in that run.}
+\label{fig:pipeline}
+\end{figure}
+
+\textbf{Stages.} Let $g_t$ be the grey gate frame and $g_{t^-}$ the previous sampled frame. \emph{Stage~0} (colour histogram, baseline only) fires if the Bhattacharyya distance between $16\times8$ hue--saturation histograms is at least $\theta_h$~\cite{zhang1993partitioning}. \emph{Stage~1} (adaptive frame difference): with $d = |g_t - g_{t^-}|$, a pixel is changed if
+\begin{equation}
+ d > \tau = \max\bigl(\tau_p,\; \mathrm{med}(d) + k \cdot 1.4826\, \mathrm{MAD}(d)\bigr),
+ \label{eq:adaptive}
+\end{equation}
+with $\tau_p = 25$, $k = 3$~\cite{leys2013mad}; the stage fires if the changed fraction $c_t \geq \theta_d$. Whole-frame noise or illumination change raises the threshold; a person entering a static scene does not. In a post-hoc check the adaptive term exceeded $\tau_p$ on only \N{ph@adapt@over} of \N{ph@adapt@n} test clips, and the ``$-$adaptive'' ablation ($k=0$) has the same calls, detections and false alarms as the full gate. \emph{Stage~2} (grid SSIM): the SSIM map~\cite{wang2004ssim} ($11\times11$ Gaussian, $\sigma = 1.5$) is averaged over an $8\times8$ grid and the stage fires if the smallest cell mean $s_t < \theta_s$. \emph{Stage~3} (detection and tracking): YOLOv8-nano~\cite{jocher2023ultralytics} (320~px, confidence 0.3, person and vehicle classes) feeds ByteTrack~\cite{zhang2022bytetrack}; a track is confirmed after 2 sightings, and the stage fires when a track is confirmed or a confirmed track has moved since its last trigger (centre displacement over $0.02$ of the frame diagonal, or box area changed by a factor over 1.5). The tracker sees only frames that passed stages 1 and 2.
+
+\textbf{Events and key-frames.} A frame passing all enabled stages gets the score $e_t = \min(c_t/4\theta_d, 1) + (1 - s_t) + n_t$, with $n_t$ the number of triggering tracks (terms of disabled stages dropped). Fired frames are grouped into events that close after 1.5~s without firing or 10~s after they began; the highest-scoring frame of a closed event goes to the VLM and stamps the record. An optional heartbeat every $H$ s calls the VLM while confirmed tracks are present and no event is open ($H \in \{0, 10, 30\}$~s swept). The \emph{gate + ROI} variant crops the key-frame to the triggering tracks' boxes (plus a margin); it changes only what the VLM sees, not when it is called.
+
+\textbf{VLM back-end.} Models are served by llama.cpp~\cite{llamacpp} with decoding constrained to one JSON schema for all models and methods (fields \textit{timestamp, objects, action, description, confidence}; at most five objects, 30-character action, 160-character description), greedy decoding, and a prompt that asks for ``none'' when nothing moves. Unparsable output is stored as a no-event record.
+
+\textbf{Baselines.} All methods share server, prompt, schema, image size and scoring. \emph{Periodic} $T$ calls every $T \in \{1, 2, 5\}$~s. \emph{Periodic-matched} uses, per clip, the period giving the gate's call count, isolating \emph{when} calls are made at a fixed budget. \emph{Diff-only} is stage~1 alone with the same event grouping and its own development threshold. \emph{Hist-only} is stage~0 alone. \emph{Detector-only} alerts from stage-3 tracks without a VLM and is scored for detection only.
+
+\section{Experimental Setup}\label{sec:setup}
+\textbf{Data and regimes.} MEVA~\cite{corona2021meva} has five-minute static-camera clips from four sites with frame-level annotation of 37 activity types. A seeded script assigns six of 29 cameras to development and the rest to test, and draws one clip per camera from annotations and metadata only: regime~A (sparse; activity occupancy $\le 20\%$), B (distractor; outdoor, 20--60\%) and C (dense; $\ge 60\%$). The test set has \N{nTest} clips (four per regime, 60~min) with \N{nInst} instances (A: \N{instA}, B: \N{instB}, C: \N{instC}) of \N{nTypes} types (Fig.~\ref{fig:scenes}); the development set has \N{nDev} clips with \N{nDevInst} instances. MEVA annotates actors only when they take part in an annotated activity, so some alerts counted as false alarms may show real but unannotated people.
+
+\begin{figure}[t]
+\centering
+\figorpending{paper/v2/figs/scenes.pdf}{\textwidth}{test-scene mosaic}
+\caption{The twelve held-out MEVA test clips, one frame each (at 150~s), grouped by regime (A sparse, B distractor, C dense), with site, camera and number of annotated activity instances.}
+\label{fig:scenes}
+\end{figure}
+
+\textbf{Metrics.} An \emph{alert} is a VLM record with confidence $\ge 0.3$ and a non-empty action that is not a ``nothing happening'' word; its time is the key-frame time. Instance $i$ with span $[t_i^0, t_i^1]$ is \emph{detected} if an alert lies in $[t_i^0 - 1, t_i^1 + 1]$~s; an alert in no window is a \emph{false alarm}. With $D$ of $N$ instances detected and $F$ false alarms,
+\begin{equation}
+ \text{onset-F1} = 2D / \bigl(2D + (N - D) + F\bigr),
+ \label{eq:f1}
+\end{equation}
+which counts each instance once. We also report recall, timely recall (alert in $[t_i^0 - 1, t_i^0 + 5]$~s), false alarms per hour and macro F1. \emph{Event-to-alert latency} runs a first-in-first-out queue over measured call latencies, $a_j = \max(t_j^{\text{issue}}, a_{j-1}) + \ell_j$, minus $t_i^0$; it is checked with real-time runs that pace the loop to the video clock and drop frames while busy (three clips pre-registered, all twelve post-hoc). \emph{Description quality} uses a fixed rubric: objects are mapped to \{person, vehicle, bicycle, object\} and compared with the actor types of overlapping instances (object F1), and action plus description are matched by regular expressions to nine activity groups (action accuracy); the rubric has not been validated against human judgments. \emph{Cost}: call reduction $\rho$ relative to periodic 1~s, per-call latency, and \texttt{tegrastats} power and memory at 200~ms. Loop energy is mean board power times loop wall time; \emph{window energy} adds the idle power with the server resident (\N{idle@qwen25vl3b}, \N{idle@qwen2vl2b} and \N{idle@smolvlm2}~W) for the rest of the clip, so methods are compared over the same observation time.
+
+\textbf{Operating-point selection.} Thresholds were chosen on development clips by replaying cached stage values, with a rule written before the sweep: among points with pooled development onset-F1 $\ge 0.8$, take the largest call reduction; otherwise take the highest development F1. The primary VLM's selection is used for all three VLMs.
+
+\textbf{Pass rules and statistics.} Fixed before the test and evaluated per VLM for the full gate: \textbf{P1} call reduction $\ge 80\%$; \textbf{P2} onset-F1 non-inferior to periodic 2~s with margin 0.10 (lower bound of the 95\% clip-level paired bootstrap, resampled within regimes, $\ge -0.10$); \textbf{P3} higher onset-F1 than periodic-matched on the eight A and B clips (exact one-sided paired permutation test over $2^8$ swaps); \textbf{P4} lower window energy per detected instance than periodic-matched; \textbf{P5} fewer false alarms per hour than diff-only on the A and B clips (same permutation test), with recall at most 0.10 lower. The $p$-values of P2, P3 and P5 are Holm-corrected within each VLM~\cite{holm1979}; the P2 bootstrap tail share is not a calibrated $p$-value, a weakness of the protocol that changes no verdict here. Proportions carry Clopper--Pearson intervals~\cite{clopper1934}, which ignore clustering within clips and describe counting uncertainty only; comparisons rest on the clip-level tests. Regime-level results (four clips each) are exploratory. Decoding is deterministic, so each VLM is run once; the primary VLM's gate, periodic-matched and periodic 5~s cost runs are repeated three times.
+
+\textbf{Hardware.} One Jetson Orin Nano 8~GB (MAXN\_SUPER, offline). Qwen2.5-VL-3B-Instruct (primary), Qwen2-VL-2B-Instruct and SmolVLM2-2.2B-Instruct, Q4\_K\_M with Q8\_0 vision projector, served by one llama.cpp build fully on GPU (2048-token context, prompt cache disabled; Section~\ref{sec:res-stability}). The detector runs in the evaluation process; one server is resident at a time.
+
+\section{Results}\label{sec:results}
+All numbers are generated from the raw outputs by scripts; analyses added after the test are marked post-hoc.
+
+\textbf{Development selection.} No point in any sweep reached the pre-registered development F1 of 0.8, so the fallback rule applied to all three (gate: changed fraction \N{sel@gate@min_changed_frac}, SSIM \N{sel@gate@threshold}, no heartbeat; diff-only \N{sel@diff_only@min_changed_frac}; histogram \N{sel@hist_only@threshold}). Live development F1 matched replay (gate \N{devlive@gate} against \N{devreplay@gate}; diff-only \N{devlive@diff_only} against \N{devreplay@diff_only}). But the stage-1 threshold sits at the grid edge, the stage-3 thresholds were never swept, and \N{ph@dev@maxclip} of the \N{nDevInst} development instances lie in one clip, so the development score did not predict the test score and the selected point is fragile.
+
+\begin{table}[t]
+\caption{Held-out test (\N{nTest} clips, \N{nInst} instances), pooled over clips. F1: onset-F1 (Eq.~\ref{eq:f1}); Timely: timely recall; FA/h: false alarms per hour; Red.: call reduction relative to periodic 1~s; Lat.: median event-to-alert latency (FIFO model). Periodic 1~s and 2~s are slower than real time on this board, so their detection scores are upper bounds.}
+\label{tab:main}
+\widetable{15.2cm}{paper/v2/tab_main.tex}{main table}
+\end{table}
+
+\textbf{Detection and calls.} On the primary VLM the gate issues \N{qwen25vl3b@gate@calls} calls, \N{qwen25vl3b@gate@call_reduction_pct}\% fewer than periodic 1~s, but its onset-F1 is \N{qwen25vl3b@gate@onset_f1} (recall \N{qwen25vl3b@gate@recall}, timely recall \N{qwen25vl3b@gate@timely_recall}) against \N{qwen25vl3b@periodic_2s@onset_f1} for periodic 2~s and \N{qwen25vl3b@periodic_5s@onset_f1} for periodic 5~s (Table~\ref{tab:main}, Fig.~\ref{fig:pareto}). Over all clips it beats the call-matched schedule (\N{qwen25vl3b@periodic_matched@onset_f1}), but the pre-registered P3 test on the A and B clips is not significant (difference \N{rule@qwen25vl3b@P3diff}, raw $p = \N{rule@qwen25vl3b@P3_p}$, Holm $p = \N{rule@qwen25vl3b@P3_p_holm}$); a post-hoc comparison over all twelve clips gives \N{ph@matched12@diff} (95\% interval \N{ph@matched12@ci}, permutation $p = \N{ph@matched12@p}$), exploratory only. Plain frame differencing is clearly stronger in F1 (\N{qwen25vl3b@diff_only@onset_f1}) because it fires more often (\N{qwen25vl3b@diff_only@calls} calls), and the detector alone, without any VLM, reaches \N{novlm@detector_only@onset_f1} with \N{novlm@detector_only@calls} alerts. SmolVLM2-2.2B shows the same ordering; for Qwen2-VL-2B the gate (\N{qwen2vl2b@gate@onset_f1}) is level with diff-only (\N{qwen2vl2b@diff_only@onset_f1}) and below hist-only (\N{qwen2vl2b@hist_only@onset_f1}).
+
+\begin{figure}[t]
+\centering
+\figorpending{paper/v2/figs/pareto.pdf}{\textwidth}{pareto figure}
+\caption{Onset-F1 against call reduction relative to periodic 1~s on the held-out test set, one panel per VLM. Squares: periodic schedules; triangles: single-cue triggers; circles: the gate (filled) and its ROI variant (ring), which make the same calls. The gate saves the most calls but sits below periodic 5~s and diff-only in F1.}
+\label{fig:pareto}
+\end{figure}
+
+\textbf{Description quality.} The detector gives no action label (action accuracy \N{novlm@detector_only@action_acc}); the gate's records reach \N{qwen25vl3b@gate@action_acc} (ROI \N{qwen25vl3b@gate_roi@action_acc}) against \N{qwen25vl3b@periodic_2s@action_acc} for periodic 2~s and \N{qwen25vl3b@periodic_matched@action_acc} for matched. This is a higher point estimate, not a demonstrated advantage: \N{ph@acc@gate@ok} of \N{ph@acc@gate@n} scored alerts (Clopper--Pearson \N{ph@acc@gate@cp}), and the paired clip-level difference to periodic 2~s is \N{ph@acc@gate@vs2s} (95\% interval \N{ph@acc@gate@vs2s@lo} to \N{ph@acc@gate@vs2s@hi}; post-hoc). Part of it is regime mix: by regime the gate scores \N{ph@accreg@gate@A}, \N{ph@accreg@gate@B}, \N{ph@accreg@gate@C} against \N{ph@accreg@periodic_2s@A}, \N{ph@accreg@periodic_2s@B}, \N{ph@accreg@periodic_2s@C} for periodic 2~s (A, B, C), and more of the gate's alerts fall in the sparse regime. It does not hold for SmolVLM2 (gate \N{ph@acc@smol@gate} against \N{ph@acc@smol@periodic_matched} for matched, tiny denominators), and per annotated instance the gate describes only \N{ph@corr@gate} of \N{nInst} correctly against \N{ph@corr@periodic_2s} for periodic 2~s, because it produces far fewer records. Absolute action accuracy is low for every method.
+
+\begin{figure}[t]
+\centering
+\figorpending{paper/v2/figs/timeline.pdf}{\textwidth}{timeline figure}
+\caption{Annotated activity instances (green) and the VLM records of three methods on the first test clip of each regime, primary VLM; each tick is one record at its key-frame time. The gate's records are sparse even when activity is continuous.}
+\label{fig:timeline}
+\end{figure}
+
+\begin{table}[t]
+\caption{Pre-registered pass rules per VLM for the full gate (Holm-adjusted $p$; P2 interval is the 95\% clip-level bootstrap of the F1 difference to periodic 2~s). Only the two cost rules pass.}
+\label{tab:rules}
+\widetable{13cm}{paper/v2/tab_rules.tex}{pass-rule table}
+\end{table}
+
+\textbf{Pass rules.} P2, P3 and P5 fail for all three VLMs (Table~\ref{tab:rules}). Some tests could not have passed whatever the effect: for SmolVLM2-2.2B only \N{ph@smol@nzclips} of the \N{ph@smol@nab} A and B clips have non-zero F1 in either arm, so the smallest attainable raw P3 $p$ is \N{ph@smol@P3minp}, and its P5 compares \N{ph@P5fa@smolvlm2@gate} with \N{ph@P5fa@smolvlm2@diff_only} false alarms (Qwen2-VL-2B: \N{ph@P5fa@qwen2vl2b@gate} with \N{ph@P5fa@qwen2vl2b@diff_only}). P4 is a ratio result: on the primary VLM the gate's absolute window energy (\N{qwen25vl3b@gate@window_j}~J) is slightly higher than periodic-matched (\N{qwen25vl3b@periodic_matched@window_j}~J), and P4 passes because periodic-matched detects fewer instances (\N{ph@det@matched} against \N{ph@det@gate}); the three-repeat means give the same ordering (\N{ph@rep@gate@jpd} against \N{ph@rep@periodic_matched@jpd}~J per detection).
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[b]{0.48\textwidth}\centering
+\figorpending{paper/v2/figs/funnel.pdf}{\linewidth}{funnel figure}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.48\textwidth}\centering
+\figorpending{paper/v2/figs/energy.pdf}{\linewidth}{energy figure}
+\end{minipage}
+\caption{Left: frames reaching each gate stage and the resulting VLM calls, summed over the four test clips of each regime (full gate, primary VLM; log axis); stage~3 passes few frames even in the dense regime. Right: window energy per detected instance for each method and VLM (log axis).}
+\label{fig:funnel}
+\end{figure}
+
+\textbf{Where the recall is lost (post-hoc, exploratory).} Gate recall is low in every regime (A: \N{ph@reg@A@det}/\N{ph@reg@A@inst}, B: \N{ph@reg@B@det}/\N{ph@reg@B@inst}, C: \N{ph@reg@C@det}/\N{ph@reg@C@inst}) with fewer calls than instances in each (\N{ph@reg@A@calls}, \N{ph@reg@B@calls}, \N{ph@reg@C@calls}); instances are short (median \N{ph@span@p50}~s), so long overlapping activities do not explain it. The funnel (Fig.~\ref{fig:funnel}, left) shows stage~3 as the bottleneck: in regime C it runs on \N{ph@funC@detect} frames and passes \N{ph@funC@fired}, which become \N{ph@funC@calls} calls, about \N{ph@funC@firesec}~s of firing in \N{ph@funC@sec}~s of dense video. Removing the detector changes onset-F1 by \N{ph@abl@abl_no_detect@d}, the only ablation whose bootstrap interval excludes zero, and only narrowly: the exact permutation test over twelve clips gives one-sided $p = \N{ph@abl@nodet@perm}$, and \N{ph@abl@nodet@top} of the \N{ph@abl@nodet@gain} extra detections come from one dense clip; false alarms rise from \N{ph@abl@gate@fa} to \N{ph@abl@nodet@fa} and calls from \N{ph@abl@gate@calls} to \N{ph@abl@nodet@calls} (still \N{ph@abl@nodet@red}\% reduction). Removing SSIM changes F1 by \N{ph@abl@abl_no_ssim@d}, nothing measurable. In regime A the detector alone (\N{ph@A@det@f1}) and periodic 5~s (\N{ph@A@p5@f1}) both beat the gate (\N{ph@A@gate@f1}); the gate's only advantage there is fewer false alarms (\N{ph@A@gate@fah} against \N{ph@A@det@fah} and \N{ph@A@p5@fah} per hour), resting on \N{ph@A@gate@fa} false alarms in \N{ph@A@min} minutes.
+
+\begin{table}[t]
+\caption{Cost on the Jetson Orin Nano: median call latency, wall time per video second, system-wide peak RAM, loop and window energy, and window energy per detected and per correctly described instance. Qwen2-VL-2B periodic rows come from a degraded first pass (Section~\ref{sec:discussion}).}
+\label{tab:cost}
+\widetable{16cm}{paper/v2/tab_cost.tex}{cost table}
+\end{table}
+
+\textbf{Cost.}\label{sec:res-cost} Periodic 1~s and 2~s do not run in real time (wall time per video second \N{qwen25vl3b@periodic_1s@rtf} and \N{qwen25vl3b@periodic_2s@rtf} on the primary VLM; Table~\ref{tab:cost}), so the feasible comparison is periodic 5~s: the gate needs \N{ph@loopratio} times less loop energy (\N{qwen25vl3b@gate@energy_j} against \N{qwen25vl3b@periodic_5s@energy_j}~J) and \N{ph@winratio} times less window energy, the latter shrinking less because the idle board dominates. Diff-only needs fewer joules per detected instance than the gate on the primary VLM (\N{qwen25vl3b@diff_only@j_per_detected} against \N{qwen25vl3b@gate@j_per_detected}~J) and on SmolVLM2, not on Qwen2-VL-2B (Fig.~\ref{fig:funnel}, right). The ROI crop shortens call latency (\N{qwen25vl3b@gate_roi@call_lat_p50} against \N{qwen25vl3b@gate@call_lat_p50}~s). The latency model is only approximately right: in the pre-registered real-time runs on \N{ph@rt@gate@clips} clips the gate detected \N{ph@rt@gate@measn} instances against \N{ph@rt@gate@modn} modelled, with median latency \N{rt@gate@meas}~s against \N{rt@gate@mod}~s, while periodic 5~s agreed (\N{rt@periodic_5s@meas} against \N{rt@periodic_5s@mod}~s). The post-hoc extension to all \N{rtall@gate@clips} clips confirms this: periodic 5~s matches in detections (\N{rtall@periodic_5s@measn} against \N{rtall@periodic_5s@modn}), and the live gate detects more than the offline gate (\N{rtall@gate@measn} against \N{rtall@gate@modn}) with lower median latency (\N{rtall@gate@meas} against \N{rtall@gate@mod}~s), so the offline gate results are, if anything, slightly pessimistic for detections and latency; live runs were not scored for false alarms. Peak RAM is system-wide and depends on run order.
+
+\begin{figure}[t]
+\centering
+\figorpending{paper/v2/figs/qualitative.pdf}{\textwidth}{qualitative figure}
+\caption{Example gate key-frames (one per regime, primary VLM) with the VLM's JSON record and the annotated activities overlapping its time. Records are copied verbatim from the run outputs.}
+\label{fig:qualitative}
+\end{figure}
+
+\textbf{Long-duration memory.}\label{sec:res-stability} With the prompt cache at its default size, the primary VLM's server memory rose from \N{st@stability_cache8192@rss_first_mib} to \N{st@stability_cache8192@rss_max_mib}~MiB and the process was killed after \N{st@stability_cache8192@requests} requests (\N{st@stability_cache8192@minutes}~min). With the cache disabled it answered \N{st@stability_cache0@requests} requests in \N{st@stability_cache0@minutes}~min at flat memory (\N{st@stability_cache0@rss_first_mib} to \N{st@stability_cache0@rss_max_mib}~MiB), so all experiments ran with the cache disabled. Post-hoc 45-minute repeats kept Qwen2-VL-2B (\N{st@stability_cache0_qwen2vl2b@requests} requests, \N{st@stability_cache0_qwen2vl2b@rss_first_mib} to \N{st@stability_cache0_qwen2vl2b@rss_max_mib}~MiB) and SmolVLM2-2.2B (\N{st@stability_cache0_smolvlm2@requests} requests, \N{st@stability_cache0_smolvlm2@rss_first_mib} to \N{st@stability_cache0_smolvlm2@rss_max_mib}~MiB) flat as well; each was run once. Disabling the cache did not make every run safe: the Qwen2-VL-2B server was killed by the kernel out-of-memory handler during its first test pass with the server itself at 2.7~GB, so the pressure came from the rest of the unified-memory system. Every out-of-memory kill we saw with the cache disabled happened while other processes shared the board.
+
+\section{Discussion and Limitations}\label{sec:discussion}
+\textbf{The hypothesis was not supported in its strong form.} P2, P3 and P5 fail for all three VLMs, and for some VLMs P3 and P5 could not have passed. The rules that pass (P1, P4) concern cost, and P4 is a ratio result. The gate is cheap and a post-hoc twelve-clip comparison favours it over the call-matched schedule, but it misses most annotated instances. The post-hoc funnel and ablation point to the detector stage, although the ablation gain is not robust across tests; the stage-3 thresholds were fixed before the run and never tuned, so this concerns our frozen configuration, not detector gating in general. The adaptive threshold and SSIM stage did nothing measurable, so the distractor-rejection claims that motivate them are untested by this data (little illumination change or foliage motion).
+
+\textbf{Limitations.} Twelve clips from one dataset give wide intervals, and regime results are exploratory. Ground truth is MEVA's annotation, not audited by a second annotator, and the action rubric is generous (``door'' also matches car doors) and unvalidated. The operating-point sweep never reached the target development F1 (pre-registered fallback), and the development set is small and unbalanced. Latency was modelled and checked live for two methods only, and for the gate live and offline disagree. Idle power, hence window energy, depends on the measurement taken when each server started; the first SmolVLM2 idle log (\N{idle@smolvlm2@orig}~W) was taken while the board was busy after a crash and was replaced by a re-measurement, as was Qwen2-VL-2B's (\N{idle@qwen2vl2b@orig}~W). The Qwen2-VL-2B first test pass was killed by the out-of-memory handler after the three periodic schedules and re-run with per-clip resumption; no result directory mixes the passes, but its periodic cost rows come from the degraded first pass: a post-hoc re-run on a quiet board gave \N{recost@qwen2vl2b@periodic_5s@call_lat_p50}~s median latency and \N{recost@qwen2vl2b@periodic_5s@energy_j}~J loop energy for periodic 5~s against \N{qwen2vl2b@periodic_5s@energy_j}~J in Table~\ref{tab:cost}, so that row overstates its cost, while the gate and periodic-matched reproduced within about 1\% (\N{recost@qwen2vl2b@gate@energy_j} against \N{qwen2vl2b@gate@energy_j}~J). The board was also shared with another project's TensorRT jobs during some post-hoc runs; the affected measurements (a SmolVLM2 idle and stability test, an early cost and real-time attempt) were quarantined and repeated with a guard that waits until no foreign job has run, and the numbers above come from the guarded runs. The detector-only window energy uses the primary server's idle power and is slightly overstated.
+
+\textbf{Practical guidance.} On an 8~GB board, disable the server prompt cache for long runs and keep other jobs off the board. Use a gate to bound energy when the stream is sparse, but do not expect a multi-stage cascade to beat a single frame-difference trigger on recall without further work on the detector stage.
+
+\section{Conclusion}\label{sec:conclusions}
+Under a pre-registered protocol, event-gated invocation of three small VLMs on a Jetson Orin Nano reduces VLM calls by \N{qwen25vl3b@gate@call_reduction_pct}\% and, against the densest real-time periodic schedule, loop energy by \N{ph@loopratio} times and window energy by \N{ph@winratio} times. It does not match the detection quality of periodic triggering at the operating point selected on development data, it trails diff-only triggering on the primary VLM and SmolVLM2-2.2B (level on Qwen2-VL-2B), and three of the five pre-registered rules fail for every VLM. The cost advantage is real but modest, the action-accuracy advantage is not statistically supported, and the recall loss lies in the detector stage, the target for future work together with a finer development grid and a larger multi-site test set. The llama.cpp prompt cache must be disabled for long runs on this board; with it disabled, server memory stayed flat for all three VLMs, though the rest of the system can still exhaust the 8~GB.
+
+\begin{credits}
+\subsubsection{\ackname} The authors thank the Vietnam Aerospace University for supporting this research during the 2026--2027 academic year. Experiments were run and tracked with OpenResearch~\cite{openresearch}. This study received no specific funding. AI coding and writing assistants were used to develop the pipeline and draft the text; the authors reviewed the content and are responsible for it, and every number and figure is generated by a script from the recorded run outputs.
+
+\subsubsection{Author contributions.} T.~T. Dang: conceptualization, methodology, software, validation, formal analysis, investigation, data curation, visualization, writing (original draft). T.~T. Pham: validation, project administration, writing (review \& editing). P.-N. Le: conceptualization, supervision, writing (review \& editing).
+
+\subsubsection{Data availability.} MEVA videos and annotations are public (CC BY 4.0). Code, the frozen protocol, the deviation log and raw run outputs are at \url{https://github.com/tuandang304/event-gated-vlm-jetson}; every table and figure is regenerated by script.
+
+\subsubsection{\discintname} The authors have no competing interests to declare that are relevant to the content of this article.
+\end{credits}
+
+\input{paper/taimma_refs.tex}
+
+\end{document}
