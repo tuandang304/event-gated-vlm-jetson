@@ -184,5 +184,5 @@ All entries below were made after the freeze commit (0d12ff8). None changes a me
    09:56:15 and were quarantined; the 12-clip real-time run produced no clip. All of these are redone by `e4.sh`, which waits until no
    foreign job has run for 5 minutes and logs foreign processes every 5 s (`results_v2/logs/foreign_e4.log`). The main test
    (board-days 2-3, before 07:13) has no recorded foreign job, and its per-clip mean power is tight for every periodic schedule
-   (spread at most 1.2 W over 12 clips), which a concurrent engine build would not leave; the unidentified 0.7 GB `python3` at the
+   (spread at most about 1.2 W over 12 clips), which a concurrent engine build would not leave; the unidentified 0.7 GB `python3` at the
    first Qwen2-VL-2B kill (entry 5) remains unexplained.
