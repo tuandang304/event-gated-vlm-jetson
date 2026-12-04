@@ -2876,6 +2876,7 @@
    ]
   }
  },
+ "recost": {},
  "realtime": {
   "realtime_qwen25vl3b/gate": {
    "measured_p50": 8.23456291733504,

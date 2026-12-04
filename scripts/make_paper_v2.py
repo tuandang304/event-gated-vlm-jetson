@@ -97,8 +97,13 @@ def main():
         for k, (mu, sd, n) in v.items():
             mdef(f"rep@{m}@{k}", f"{mu:.0f} $\\pm$ {sd:.0f}" if k in ("energy_j", "window_j", "peak_ram_mb") else f"{mu:.2f} $\\pm$ {sd:.2f}")
     for k, v in rep["realtime"].items():
-        mdef(f"rt@{k.split('/')[1]}@meas", f(v["measured_p50"], 1)); mdef(f"rt@{k.split('/')[1]}@mod", f(v["modelled_p50"], 1))
-        mdef(f"rt@{k.split('/')[1]}@drop", v["dropped_frames"])
+        t = ("rt@" if k.startswith("realtime_") else "rtall@") + k.split('/')[1]
+        mdef(f"{t}@meas", f(v["measured_p50"], 1)); mdef(f"{t}@mod", f(v["modelled_p50"], 1)); mdef(f"{t}@drop", v["dropped_frames"])
+        mdef(f"{t}@measn", v["measured_n"]); mdef(f"{t}@modn", v["modelled_n"]); mdef(f"{t}@clips", len(v["clips"]))
+    for vlm, ms in rep.get("recost", {}).items():
+        for m, r in ms.items():
+            for k in ("call_lat_p50", "rtf", "energy_j", "window_j", "peak_ram_mb"):
+                mdef(f"recost@{vlm}@{m}@{k}", f(r[k], 2 if k in ("call_lat_p50", "rtf") else 0))
     for k, v in rep["idle_w"].items():
         mdef(f"idle@{k}", f(v)); mdef(f"idle@{k}@orig", f(rep["idle_w_original"][k]))
     for k, v in rep["stability"].items():

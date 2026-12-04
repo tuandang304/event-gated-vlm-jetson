@@ -67,6 +67,7 @@ def main():
     ap.add_argument("--config", default="configs/v2.yaml")
     ap.add_argument("--vlm", default=PRIMARY, choices=list(VLMS))
     ap.add_argument("--ablate", action="store_true")
+    ap.add_argument("--all-clips", action="store_true", help="realtime: all test clips (post-hoc extension) into realtimeall_<vlm>")
     ap.add_argument("--set", nargs="*")
     a = ap.parse_args()
     cfg = C.load(a.config, C.parse_set(a.set))
@@ -148,7 +149,8 @@ def main():
             reg = {v.stem: json.loads(v.with_suffix(".json").read_text())["regime"] for v in videos(test)}
             clips = [c for c in (next((k for k, r in sorted(reg.items()) if r == g), None) for g in "ABC") if c]  # first clip per regime
             for tag, m, c in [("gate", "gate", mc["gate"]), ("periodic_5s", "periodic:5", cfg)]:
-                go(tag, m, c, root=out / f"realtime_{a.vlm}", realtime=True, only=set(clips))
+                go(tag, m, c, root=out / (f"realtimeall_{a.vlm}" if a.all_clips else f"realtime_{a.vlm}"), realtime=True,
+                   only=None if a.all_clips else set(clips))
 
     elif a.phase == "novlm":  # detector-only baseline, run while no VLM server is resident
         sel = json.loads((out / "selected.json").read_text())
@@ -250,13 +252,17 @@ def report(out, test, dev, ec, pr):
             rp[meth] = {k: [float(np.mean([x[k] for x in ks])), float(np.std([x[k] for x in ks], ddof=1)) if len(ks) > 1 else 0.0, len(ks)]
                         for k in ("energy_j", "window_j", "wall_s", "call_lat_p50", "peak_ram_mb")}
     rep["repeats"] = rp
+    # post-hoc cost re-runs of other VLMs (PROTOCOL_v2 deviation 8): repeat1_<vlm> dirs, cost only
+    rep["recost"] = {vlm: {d.name: cost(d, vids, idle_w(out, VLMS[vlm])) for d in sorted((out / f"repeat1_{vlm}").iterdir())
+                           if all((d / f"{v.stem}.json").exists() for v in vids)}
+                     for vlm in VLMS if vlm != PRIMARY and (out / f"repeat1_{vlm}").is_dir()}
     # measured vs modelled event-to-alert latency on the real-time clips
     rt = {}
-    for d in sorted(out.glob("realtime_*/*")):
+    for d in sorted(out.glob("realtime*_*/*")):
         clips = [f.stem for f in d.glob("*.json")]
         sv = [v for v in vids if v.stem in clips]
         meas = [x for v in sv for x in counts(d, test, ec)[v.stem]["lat"]]
-        mod = [x for v in sv for x in counts(out / f"test_{d.parent.name[9:]}" / d.name, test, ec)[v.stem]["lat"]]
+        mod = [x for v in sv for x in counts(out / f"test_{d.parent.name.split('_', 1)[1]}" / d.name, test, ec)[v.stem]["lat"]]
         drop = sum(json.loads(f.read_text())["dropped"] for f in d.glob("*.json"))
         rt[f"{d.parent.name}/{d.name}"] = {"measured_p50": float(np.median(meas)) if meas else None,
                                            "modelled_p50": float(np.median(mod)) if mod else None,
